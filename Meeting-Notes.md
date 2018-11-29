@@ -10,4 +10,5 @@ Meeting Summary 11/20/2018
 Action Items
 * Community plan previously put forward by A. Burrell was unintentionally sidelined. Project needs to be resuscitated.
 * Create wiki - R. Stoneback (already late)
+* Workshop report - R. Stoneback
 * Continue with assigned issues (all)
