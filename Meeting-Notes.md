@@ -7,4 +7,7 @@ Meeting Summary 11/20/2018
   - nDCube is a data format intended for scientific study of images. It includes coordinates as part of the format, along with uncertainty and a mask. If nDCube incorporates a DateTime index as in pandas then pysat could also use nDCube. Could be very good for all sky cameras and other instruments in pysat's area. Make request to nDCube.
   - project report and standards document in progress
 
+Action Items
 * Community plan previously put forward by A. Burrell was unintentionally sidelined. Project needs to be resuscitated.
+* Create wiki - R. Stoneback (already late)
+* Continue with assigned issues (all)
