@@ -1,0 +1,5 @@
+General Philosophy
+- In general, version restrictions should be applied when we know things break.  
+- In the develop branch, top-level restrictions currently apply to pandas and xarray for python 2.7 tests.  Otherwise, Travis CI will run the latest version, which is not necessarily 2.7 compatible.
+- Top-level restrictions are not currently used on python 3.6 tests so that developers can automatically use the latest versions and stay ahead of future warning notices and potential breaking changes in the code.  Breaking changes may require a top-level restriction and creation of an issue.
+- Before releasing a new version, the development team will discuss whether to add top-level version restrictions for the master branch.  Decisions will be made based on Travis CI reports as well as knowledge of future development of required packages.
