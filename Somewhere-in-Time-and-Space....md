@@ -1,7 +1,8 @@
 Agenda
 - The Road to 2.0.0
-  - pull request template modifications?
-  - setup.cfg?
+  - pull request template modifications
+  - setup.cfg
+  - COSMIC scintillation upgrade
 - Scope Definition
 - Versioning Philosophy
   - [draft](https://github.com/rstoneback/pysat/wiki/Versioning-Philosophy)
