@@ -1,5 +1,7 @@
 Agenda
 - The Road to 2.0.0
+  - pull request template modifications?
+  - setup.cfg?
 - Scope Definition
 - Versioning Philosophy
   - [draft](https://github.com/rstoneback/pysat/wiki/Versioning-Philosophy)
