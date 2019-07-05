@@ -1,7 +1,7 @@
 Agenda
 - The Road to 2.0.0
-  - pull request template modifications
-  - setup.cfg
+  - pull request template modifications - Jeff will update
+  - setup.cfg - no
   - COSMIC scintillation upgrade
 - Scope Definition
 - Versioning Philosophy
