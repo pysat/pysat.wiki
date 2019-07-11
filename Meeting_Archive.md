@@ -1,6 +1,8 @@
 [Next Meeting](https://github.com/rstoneback/pysat/wiki/Somewhere-in-Time-and-Space...)
 
-[2019-04-26](https://github.com/rstoneback/pysat/wiki/2019_04_26) (Last Meeting)
+[2019-07-05](https://github.com/rstoneback/pysat/wiki/2019_07_05) (Last Meeting)
+
+[2019-04-26](https://github.com/rstoneback/pysat/wiki/2019_04_26)
 
 [2019-03-15](https://github.com/rstoneback/pysat/wiki/2019_03_15)
 
