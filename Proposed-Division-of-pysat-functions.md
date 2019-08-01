@@ -90,7 +90,7 @@
       - Not currently used in code
       - Could be kept in core
     - `scale_units`
-      - Used in `model_utils
+      - Used in `model_utils`
       - Could be part of model_utils or core
     - `geodetic_to_geocentric`
       - Used only in `geodetic_to_geocentric_horizontal`
