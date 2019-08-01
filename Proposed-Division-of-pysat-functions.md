@@ -82,7 +82,7 @@
   - `computational_form`
     - Used only in ssnl, could be moved there
 - `utils.coords`
-  - Mostly functions for the end user.  Some uses in instruments.
+  - Mostly functions for the end user.  Some uses in instruments.  Only `numpy` and `pandas` required.
     - `adjust_cyclic_data` 
       - Not currently used in code
       - Could be kept in core
