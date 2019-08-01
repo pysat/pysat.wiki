@@ -9,7 +9,7 @@
   - `methods.testing`
   - `pysat_testing` (add flag to toggle between pandas and xarray)
   - `pysat_testing2d` (add flag to toggle between pandas and xarray)
-- Test Constellation objects
+- Test constellation objects
 - `utils._core`
   - `set_data_dir`
   - `load_netcdf4`
