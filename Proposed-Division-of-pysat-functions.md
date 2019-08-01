@@ -7,8 +7,8 @@
 - `_orbits`
 - Test instruments (needed for unit tests)
   - `methods.testing`
-  - `pysat_testing` (add flag to toggle between pandas and xarray
-  - `pysat_testing2d` (add flag to toggle between pandas and xarray
+  - `pysat_testing` (add flag to toggle between pandas and xarray)
+  - `pysat_testing2d` (add flag to toggle between pandas and xarray)
   - Constellation tests
 - `utils._core`
   - `set_data_dir`
