@@ -79,20 +79,16 @@
 
 
 ### TDB ###
-- `utils._core`
-  - `computational_form`
-    - Used only in ssnl, could be moved there
 - `utils.coords`
+  - Keep in core for now
   - Mostly functions for the end user.  Some uses in instruments.  Only `numpy` and `pandas` required.
     - `adjust_cyclic_data` 
       - Not currently used in code
-      - Could be kept in core
     - `update_longitude` 
       - Not currently used in code
-      - Could be kept in core
     - `scale_units`
       - Used in `model_utils`
-      - Could be part of model_utils or core
+      - Move to utils._core.py
     - `geodetic_to_geocentric`
       - Used only in `geodetic_to_geocentric_horizontal`
     - `geodetic_to_geocentric_horizontal`
@@ -105,7 +101,9 @@
       - Used in `jro_isr`
   - `utils.stats`
     - `nan_circmean` and `nan_circstd` propose to `scipy`
+      - leave here for now until approval, add deprecation warning
     - `Median1d` is deprecated, delete
   - `utils.time`
     - `calc_freq`
       - used only in sw instruments, could be moved there
+      - leaving in core
