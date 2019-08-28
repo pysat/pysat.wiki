@@ -25,8 +25,10 @@ Tentative Agenda
    
  
 Actions
-  JK - work on code (move some modules to make reorg easy). Add some deprecation warnings
+  JK - work on code (move some modules to make reorg easy). Add some deprecation warnings.
+
   RS - work on organization name - see if we can get it from GitHub. Work on open pulls.
+
   AB - 
 
 - Open Issues and Milestones
