@@ -13,11 +13,26 @@
 - `utils._core`
   - `set_data_dir`
   - `load_netcdf4`
+- `utils.coords`
+  - Keep in core for now
+  - Mostly functions for the end user.  Some uses in instruments.  Only `numpy` and `pandas` required.
+    - `scale_units`
+      - Used in `model_utils`
+      - Move to utils._core.py
+- `utils.stats`
+  - all functions here will have deprecation warnings, module to be removed in future versions
+    - `nan_circmean` and `nan_circstd` proposed to `scipy`
+      - leave here for now until approval and merge, add deprecation warning
+    - `Median1d` is deprecated, will delete
 - `utils.time`
   - `get_yrdoy` (used in instrument.py, cosmic_gps.py)
   - `parse_date` (used in _files.py, multiple instruments, should remain in core)
   - `season_date_range` (used in _instrument.py) -- rename to `create_date_range`
   - `create_datetime_index` (used in _files.py, multiple instruments)
+  - `calc_freq`
+    - used only in sw instruments for now, but useful for other instruments
+    - leaving in core
+
 - Estimated Travis CI time (without instruments): ~15 min
 - Requirements
   - `numpy`
@@ -77,33 +92,3 @@
   - `xarray` (replaces deprecated `pandas.Panel`)
   - `pysat`
 
-
-### TDB ###
-- `utils.coords`
-  - Keep in core for now
-  - Mostly functions for the end user.  Some uses in instruments.  Only `numpy` and `pandas` required.
-    - `adjust_cyclic_data` 
-      - Not currently used in code
-    - `update_longitude` 
-      - Not currently used in code
-    - `scale_units`
-      - Used in `model_utils`
-      - Move to utils._core.py
-    - `geodetic_to_geocentric`
-      - Used only in `geodetic_to_geocentric_horizontal`
-    - `geodetic_to_geocentric_horizontal`
-      - Not currently used in code
-    - `spherical_to_cartesian`
-      - Not currently used in code
-    - `global_to_local_cartesian`
-      - Not currently used in code
-    - `local_horizontal_to_global_geo`
-      - Used in `jro_isr`
-  - `utils.stats`
-    - `nan_circmean` and `nan_circstd` propose to `scipy`
-      - leave here for now until approval, add deprecation warning
-    - `Median1d` is deprecated, delete
-  - `utils.time`
-    - `calc_freq`
-      - used only in sw instruments, could be moved there
-      - leaving in core
