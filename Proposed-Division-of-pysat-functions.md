@@ -16,7 +16,7 @@
 - `utils.time`
   - `get_yrdoy` (used in instrument.py, cosmic_gps.py)
   - `parse_date` (used in _files.py, multiple instruments, should remain in core)
-  - `season_date_range` (used in _instrument.py)
+  - `season_date_range` (used in _instrument.py) -- rename to `date_range`
   - `create_datetime_index` (used in _files.py, multiple instruments)
 - Estimated Travis CI time (without instruments): ~15 min
 - Requirements
