@@ -24,5 +24,9 @@ Tentative Agenda
          - AGB has proposed the methods to scipy. Add deprecation warning to current methods.
    
  
-   
+Actions
+  JK - work on code (move some modules to make reorg easy). Add some deprecation warnings
+  RS - work on organization name - see if we can get it from GitHub. Work on open pulls.
+  AB - 
+
 - Open Issues and Milestones
