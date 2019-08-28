@@ -58,19 +58,19 @@
   - apexpy methods
   - aacgmv2 methods
 - Open Questions
-  - What is the best naming convention for these method files?
+  - What is the best naming convention for these method files?  Should they be a separate package?
   - Since this is very heavy on dependencies and likely for advanced users, this could not be part of the standard install but installed with a flag
 - Requirements
- - `matplotlib`
- - `numpy`
- - `pandas`
- - `apexpy`
- - `aacgmv2`
- - `ephem`
- - `sgp4`
- - `pyglow`
- - `pysat`
- - `pysatMagVect`
+  - `matplotlib`
+  - `numpy`
+  - `pandas`
+  - `apexpy`
+  - `aacgmv2`
+  - `ephem`
+  - `sgp4`
+  - `pyglow`
+  - `pysat`
+  - `pysatMagVect`
 
 ### pysat_model_utils ###
 - Self-contained, easy to spin off
