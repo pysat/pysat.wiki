@@ -77,11 +77,6 @@
   - `xarray` (replaces deprecated `pandas.Panel`)
   - `pysat`
 
-### pysat_ml ###
-Machine learning interface for pysat
-
-Carving this out for future discussions. Going to start cataloguing requirements for interfacing with ML toolkits. 
-
 
 ### TDB ###
 - `utils._core`
