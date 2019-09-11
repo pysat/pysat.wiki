@@ -50,6 +50,7 @@
     - cdaweb methods
   - `lxml`
     - cdaweb methods
+- Suggestion:  set up automated weekly test in CI to check that instrument downloads are functional
 
 ### pysat_mission_planning ###
 - Currently (develop) just the pysat_sgp4 instrument.  Will be broken into multiple method files.
