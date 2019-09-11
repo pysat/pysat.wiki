@@ -1,6 +1,8 @@
 [Next Meeting](https://github.com/rstoneback/pysat/wiki/Somewhere-in-Time-and-Space...)
 
-[2019-07-31](https://github.com/rstoneback/pysat/wiki/Notes-for-pysat_toolbox-migration) (Last Meeting)
+[2019-08-28](https://github.com/rstoneback/pysat/wiki/Proposed-Reorganization-Meeting-August-28,-2019)
+
+[2019-07-31](https://github.com/rstoneback/pysat/wiki/Notes-for-pysat_toolbox-migration)
 
 [2019-07-05](https://github.com/rstoneback/pysat/wiki/2019_07_05)
 
