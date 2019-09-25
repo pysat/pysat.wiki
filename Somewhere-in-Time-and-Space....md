@@ -1,6 +1,7 @@
 Agenda
 - The Road to 3.0.0
   - Milestone review and update
+  - Open Issue: pull requests and forks - #295
   - Updates on Instrument packages
     - Open question: How to best test all instruments?
   - Updates on three spinoff packages
