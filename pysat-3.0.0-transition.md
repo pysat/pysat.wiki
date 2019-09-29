@@ -1,0 +1,21 @@
+Proposed pathways
+- pysatModelUtils, pysatSeasons versioned and pip-installable
+- transition period (2.x)
+  - model_utils and ssnl:  Path A
+    - Remove model_utils, ssnl from pysat
+    - Add new packages as dependencies
+      - import pysatSeasons as ssnl, etc
+    - Deprecation warnings?
+  - model_utils and ssnl:  Path B
+    - Leave structure as is
+    - Add deprecation warnings to model_utils, ssnl
+  - pysat_sgp4
+    - Option A
+      - pysatMissionPlanning versioned and pip-installable
+      - replace pysat_sgp4 in pysat with single deprecation warning pointing to new package
+      - remove pyglow, etc from dependencies
+    - Option B
+      - Do not remove code, just point to new package with deprecation warning.  
+      - Dependencies maintained until 3.0?
+- 3.0.0
+  - Scrub old dependencies?
