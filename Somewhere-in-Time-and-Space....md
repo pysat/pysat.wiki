@@ -11,6 +11,7 @@ Agenda
   - Updates on three spinoff packages
     - Open question: How to handle integration into pysat during transition?
       - https://github.com/pysat/pysat/wiki/pysat-3.0.0-transition
+      - Jeff will work on pull to simplify
     - Open question: Use of no_sgp4 branch as a temporary fix
       - Need to release a version without these dependencies
 - Open Pull Request Review
