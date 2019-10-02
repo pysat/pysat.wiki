@@ -10,3 +10,5 @@ Agenda
     - Open question: Use of no_sgp4 branch as a temporary fix
 - Open Pull Request Review
 - Open Issue Review
+- pysat Design Philosophy Document
+- Next Meeting
