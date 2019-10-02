@@ -13,6 +13,11 @@ Agenda
   - 297: Logging
     - Print to screen optional, information goes to warn
     - Documentation to explain how users can suppress or retain output info
+  - 291/269: Multi-instrument
+    - Needs updated documentation
+    - Passing through `inst_module` to register new instruments
+      - Logs user instruments as modules
+    - Currently two ways of registering instrument
 - Open Issue Review
 - pysat Design Philosophy Document
 - pysatCDF installation issues
