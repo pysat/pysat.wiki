@@ -5,10 +5,14 @@ Agenda
     - Jeff will rerun test.  Maybe fixed, but travis tests are timing out.
   - Updates on Instrument packages
     - Open question: How to best test all instruments?
+      - RAS: Can import instrument test modules to other packages
+      - AP: Can we import and test submodules
+  - RAS: Issues where instruments can be rewritten
   - Updates on three spinoff packages
     - Open question: How to handle integration into pysat during transition?
       - https://github.com/pysat/pysat/wiki/pysat-3.0.0-transition
     - Open question: Use of no_sgp4 branch as a temporary fix
+      - Need to release a version without these dependencies
 - Open Pull Request Review
   - 297: Logging
     - Print to screen optional, information goes to warn
@@ -20,8 +24,10 @@ Agenda
       - AGB: Can setup.py add model instruments?
         - Have submodules automatically add new instruments
     - Currently two ways of registering instrument
-      - RAS: drop the string instatiation
+      - RAS: drop the string instantiation
 - Open Issue Review
+  - MetaData issues
+    - RAS: most attributes are assigned at the instrument attributes, meta attributes added later.  This creates rewriting issues.
 - pysat Design Philosophy Document
 - pysatCDF installation issues
 - pysatMagVect pull request coming very soon. Review appreciated. May include Brian on ICON.
