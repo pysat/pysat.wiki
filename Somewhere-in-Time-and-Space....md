@@ -17,7 +17,10 @@ Agenda
     - Needs updated documentation
     - Passing through `inst_module` to register new instruments
       - Logs user instruments as modules
+      - AGB: Can setup.py add model instruments?
+        - Have submodules automatically add new instruments
     - Currently two ways of registering instrument
+      - RAS: drop the string instatiation
 - Open Issue Review
 - pysat Design Philosophy Document
 - pysatCDF installation issues
