@@ -11,4 +11,5 @@ Agenda
 - Open Pull Request Review
 - Open Issue Review
 - pysat Design Philosophy Document
+- pysatCDF installation issues
 - Next Meeting
