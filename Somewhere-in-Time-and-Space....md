@@ -2,6 +2,7 @@ Agenda
 - The Road to 3.0.0
   - Milestone review and update
   - Open Issue: pull requests and forks - #295
+    - Jeff will rerun test.  Maybe fixed, but travis tests are timing out.
   - Updates on Instrument packages
     - Open question: How to best test all instruments?
   - Updates on three spinoff packages
@@ -9,6 +10,9 @@ Agenda
       - https://github.com/pysat/pysat/wiki/pysat-3.0.0-transition
     - Open question: Use of no_sgp4 branch as a temporary fix
 - Open Pull Request Review
+  - 297: Logging
+    - Print to screen optional, information goes to warn
+    - Documentation to explain how users can suppress or retain output info
 - Open Issue Review
 - pysat Design Philosophy Document
 - pysatCDF installation issues
