@@ -12,4 +12,5 @@ Agenda
 - Open Issue Review
 - pysat Design Philosophy Document
 - pysatCDF installation issues
+- pysatMagVect pull request coming very soon. Review appreciated. May include Brian on ICON.
 - Next Meeting
