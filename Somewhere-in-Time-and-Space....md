@@ -20,4 +20,5 @@ Agenda
    - Instrument Independence
    - Remove ssnl and model_utils?
    - File tracking (#48)?
+   - Monthly / yearly data (#58)?
 
