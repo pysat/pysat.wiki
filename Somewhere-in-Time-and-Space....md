@@ -1,6 +1,8 @@
-Agenda
+Agenda: Angeline, Jeff, Russell, and Asher present.
  - Big Picture
-   - HDEE updates?
+   - HDEE updates: 
+     - Johnathan Smith was selected for adding ground based instruments to pysat
+     - Jeff Klenzing was on a proposal that was selected related to GEMINI
    - 2.1.0 vs 3.0.0
      - separate development branches
    - Logging (2.1 or 3.0?)
