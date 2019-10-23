@@ -1,6 +1,10 @@
 Agenda
  - Big Picture
-   - What happens the first time someone runs pysat?
+   - HDEE updates?
+   - 2.1.0 vs 3.0.0
+     - separate development branches
+   - Logging (2.1 or 3.0?)
+     - What happens the first time someone runs pysat?
  - The Road to 2.1.0
    - Goals
      - Push out bug fixes for multiple instruments
@@ -13,8 +17,6 @@ Agenda
    - Extent of Deprecation Warnings?
    - Instrument updates - #123 and #183, #292 to 3.0.0?
  - The Road to 3.0.0
-   - New develop-3 branch
    - Instrument Independence
-   - Logging (2.1 or 3.0?)
    - Remove ssnl and model_utils?
 
