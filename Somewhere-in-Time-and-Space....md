@@ -15,6 +15,6 @@ Agenda
  - The Road to 3.0.0
    - New develop-3 branch
    - Instrument Independence
-   - Logging
+   - Logging (2.1 or 3.0?)
    - Remove ssnl and model_utils?
 
