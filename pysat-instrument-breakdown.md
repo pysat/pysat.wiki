@@ -1,33 +1,42 @@
-Current instruments
-- champ_star
-- cnofs_ivm (pysatNASA)
-- cnofs_plp (pysatNASA)
-- cnofs_vefi (pysatNASA)
-- cosmic_gps
-- demeter_iap
-- dmsp_ivm (pysatNASA)
-- icon_ivm (pysatNASA)
-- icon_euv (pysatNASA)
-- icon_fuv (pysatNASA)
-- icon_mighti (pysatNASA)
-- iss_fpmu (pysatNASA)
-- jro_isr
-- omni_hro (pysatNASA)
-- rocsat1_ivm (pysatNASA)
-- sport_ivm  (pysatNASA)
-- superdarn_grdex
-- supermag_magnetometer
-- sw_dst
-- sw_kp
-- sw_f107
-- timed_saber (pysatNASA)
-- timed_see (pysatNASA)
-- ucar_tiegcm (pysatModels)
+| Current instruments | Home in 3.0.0 | Status |
+|-----|------|------|
+| champ_star | | |
+| cnofs_ivm | pysatNASA | |
+| cnofs_plp | pysatNASA | |
+| cnofs_vefi | pysatNASA | |
+| cosmic_gps | | |
+| demeter_iap | | |
+| dmsp_ivm | pysatNASA | |
+| icon_ivm | pysatNASA | |
+| icon_euv | pysatNASA | |
+| icon_fuv | pysatNASA | |
+| icon_mighti | pysatNASA | |
+| iss_fpmu | pysatNASA | |
+| jro_isr | | |
+| omni_hro | pysatNASA | |
+| rocsat1_ivm  | pysatNASA | |
+| sport_ivm   | pysatNASA | |
+| superdarn_grdex | | |
+| supermag_magnetometer | | |
+| sw_dst | | |
+| sw_kp | | |
+| sw_f107 | | |
+| timed_saber  | pysatNASA | |
+| timed_see  | pysatNASA | |
+| ucar_tiegcm |pysatModels | Migrated |
+
+| Instruments in Development | Home in pysat 3.0.0 | status |
+|---|---|---|
+| de2 | pysatNASA | trouble-shooting load for some instruments |
+| erg |  | Need to transition to xarray |
+| gold | pysatNASA | Need to fix loading of 4D data |
+| maven_ngims | pysatNASA | Needs to structure data better |
 
 Proposed packages:
 - pysatModels
   - In development, will include models and tools
 - pysatNASA
   - Will include NASA instruments through CDAWeb and PDS
+  - Should this include JAXA data (ie, ERG) xthat uses same methods?
 - pysatSpaceWeather (pysatSWx?)
   - Space Weather indices?
