@@ -1,4 +1,4 @@
-| Current instruments | Home in 3.0.0 | Status |
+| Current Instruments | Home in 3.0.0 | Status |
 |-----|------|------|
 | champ_star | | |
 | cnofs_ivm | pysatNASA | |
@@ -31,6 +31,10 @@
 | erg |  | Need to transition to xarray |
 | gold | pysatNASA | Need to fix loading of 4D data |
 | maven_ngims | pysatNASA | Needs to structure data better |
+
+| Removed Instruments | Home in 3.0.0 | Status |
+|-----|------|------|
+| pysat_sgp4 | pysatMissions | Migrated |
 
 Proposed packages:
 - pysatModels
