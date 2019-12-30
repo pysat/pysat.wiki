@@ -1,0 +1,33 @@
+Current instruments
+- champ_star
+- cnofs_ivm (pysatNASA)
+- cnofs_plp (pysatNASA)
+- cnofs_vefi (pysatNASA)
+- cosmic_gps
+- demeter_iap
+- dmsp_ivm (pysatNASA)
+- icon_ivm (pysatNASA)
+- icon_euv (pysatNASA)
+- icon_fuv (pysatNASA)
+- icon_mighti (pysatNASA)
+- iss_fpmu (pysatNASA)
+- jro_isr
+- omni_hro (pysatNASA)
+- rocsat1_ivm (pysatNASA)
+- sport_ivm  (pysatNASA)
+- superdarn_grdex
+- supermag_magnetometer
+- sw_dst
+- sw_kp
+- sw_f107
+- timed_saber (pysatNASA)
+- timed_see (pysatNASA)
+- ucar_tiegcm (pysatModels)
+
+Proposed packages:
+- pysatModels
+  - In development, will include models and tools
+- pysatNASA
+  - Will include NASA instruments through CDAWeb and PDS
+- pysatSpaceWeather (pysatSWx?)
+  - Space Weather indices?
