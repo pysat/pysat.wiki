@@ -37,6 +37,6 @@ Proposed packages:
   - In development, will include models and tools
 - pysatNASA
   - Will include NASA instruments through CDAWeb and PDS
-  - Should this include JAXA data (ie, ERG) xthat uses same methods?
+  - Should this include JAXA data (ie, ERG) that uses same methods?
 - pysatSpaceWeather (pysatSWx?)
   - Space Weather indices?
