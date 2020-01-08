@@ -4,7 +4,7 @@
 | cnofs_ivm | pysatNASA | |
 | cnofs_plp | pysatNASA | |
 | cnofs_vefi | pysatNASA | |
-| cosmic_gps | | |
+| cosmic_gps | pysatCDAAC | |
 | demeter_iap | | |
 | dmsp_ivm | pysatNASA | |
 | icon_ivm | pysatNASA | |
