@@ -18,9 +18,9 @@
 | sport_ivm   | pysatNASA | |
 | superdarn_grdex | pysatPolar | |
 | supermag_magnetometer | pysatPolar | |
-| sw_dst | | |
-| sw_kp | | |
-| sw_f107 | | |
+| sw_dst | pysatIndices | |
+| sw_kp | pysatIndices | |
+| sw_f107 | pysatIndices | |
 | timed_saber  | pysatNASA | |
 | timed_see  | pysatNASA | |
 | ucar_tiegcm |pysatModels | Migrated |
