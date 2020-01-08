@@ -6,18 +6,18 @@
 | cnofs_vefi | pysatNASA | |
 | cosmic_gps | pysatCDAAC | |
 | demeter_iap | | |
-| dmsp_ivm | pysatNASA (data comes from Madrigal, not NASA funded) | |
+| dmsp_ivm | pysatNASA (data comes from Madrigal, not NASA funded) pysatMadrigal | |
 | icon_ivm | pysatNASA | |
 | icon_euv | pysatNASA | |
 | icon_fuv | pysatNASA | |
 | icon_mighti | pysatNASA | |
 | iss_fpmu | pysatNASA | |
-| jro_isr | | |
+| jro_isr | pysatMadrigal | |
 | omni_hro | pysatNASA | |
 | rocsat1_ivm  | pysatNASA | |
 | sport_ivm   | pysatNASA | |
-| superdarn_grdex | | |
-| supermag_magnetometer | | |
+| superdarn_grdex | pysatPolar | |
+| supermag_magnetometer | pysatPolar | |
 | sw_dst | | |
 | sw_kp | | |
 | sw_f107 | | |
