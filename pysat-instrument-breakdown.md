@@ -6,7 +6,7 @@
 | cnofs_vefi | pysatNASA | |
 | cosmic_gps | pysatCDAAC | |
 | demeter_iap | | |
-| dmsp_ivm | pysatNASA | |
+| dmsp_ivm | pysatNASA (data comes from Madrigal, not NASA funded) | |
 | icon_ivm | pysatNASA | |
 | icon_euv | pysatNASA | |
 | icon_fuv | pysatNASA | |
