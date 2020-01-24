@@ -1,4 +1,4 @@
-[Next Meeting](https://github.com/pysat/pysat/wiki/2020_01_21)
+[Next Meeting](https://github.com/pysat/pysat/wiki/2020_01_28)
 
 [2020-01-08](https://github.com/pysat/pysat/wiki/2020_01_08)
 
