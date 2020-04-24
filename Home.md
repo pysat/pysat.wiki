@@ -10,4 +10,4 @@ Welcome to the pysat wiki!
 
 [Proposed Reorganization](https://github.com/rstoneback/pysat/wiki/Proposed-Division-of-pysat-functions)
 
-Splitting off repositories
+[Splitting off repositories](Splitting off repositories)
