@@ -1,3 +1,5 @@
+This page is deprecated.  See Tracker at https://github.com/pysat/pysat/projects/15
+
 | Current Instruments | Home in 3.0.0 | Status |
 |-----|------|------|
 | champ_star | | |
