@@ -1,0 +1,34 @@
+pysat
+=====
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - Travis CI
+     - Coveralls
+     - ReadTheDocs
+   * - master
+     - .. image:: https://travis-ci.org/pysat/pysat.svg?branch=master
+         :target: https://travis-ci.org/pysat/pysat
+     - .. image:: https://coveralls.io/repos/github/pysat/pysat/badge.svg?branch=master
+         :target: https://coveralls.io/github/pysat/pysat?branch=master
+     - .. image:: https://readthedocs.org/projects/pysat/badge/?version=master
+         :target: http://pysat.readthedocs.io/en/master/
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysat.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysat
+     - .. image:: https://coveralls.io/repos/github/pysat/pysat/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysat?branch=develop
+     - .. image:: https://readthedocs.org/projects/pysat/badge/?version=develop
+         :target: http://pysat.readthedocs.io/en/develop/
+   * - develop-3
+     - .. image:: https://travis-ci.org/pysat/pysat.svg?branch=develop-3
+         :target: https://travis-ci.org/pysat/pysat
+     - .. image:: https://coveralls.io/repos/github/pysat/pysat/badge.svg?branch=develop-3
+         :target: https://coveralls.io/github/pysat/pysat?branch=develop-3
+     - .. image:: https://readthedocs.org/projects/pysat/badge/?version=develop-3
+         :target: http://pysat.readthedocs.io/en/develop-3
+
+
+
