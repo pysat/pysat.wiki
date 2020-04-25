@@ -124,6 +124,35 @@ pysatSeasons
 Instrument Suites
 =================
 
+pysatAMISR
+----------
+
+.. image:: https://img.shields.io/pypi/v/pysatAMISR.svg?style=flat
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysatAMISR
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - Travis CI
+     - Coveralls
+     - ReadTheDocs
+   * - master
+     - .. image:: https://travis-ci.com/pysat/pysatAMISR.svg?branch=master
+         :target: https://travis-ci.com/pysat/pysatAMISR
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatAMISR/badge.svg?branch=master
+         :target: https://coveralls.io/github/pysat/pysatAMISR?branch=master
+     - .. image:: https://readthedocs.org/projects/pysatAMISR/badge/?version=master
+         :target: http://pysatAMISR.readthedocs.io/en/master/
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatAMISR.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatAMISR
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatAMISR/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatAMISR?branch=develop
+     - .. image:: https://readthedocs.org/projects/pysatAMISR/badge/?version=develop
+         :target: http://pysatAMISR.readthedocs.io/en/develop/
+
 pysatMadrigal
 -------------
 
