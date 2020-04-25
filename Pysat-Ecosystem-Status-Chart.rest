@@ -31,4 +31,28 @@ pysat
          :target: http://pysat.readthedocs.io/en/develop-3
 
 
+pysatMissions
+=============
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - Travis CI
+     - Coveralls
+     - ReadTheDocs
+   * - master
+     - .. image:: https://travis-ci.org/pysat/pysatMissions.svg?branch=master
+         :target: https://travis-ci.org/pysat/pysatMissions
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatMissions/badge.svg?branch=master
+         :target: https://coveralls.io/github/pysat/pysatMissions?branch=master
+     - .. image:: https://readthedocs.org/projects/pysatMissions/badge/?version=master
+         :target: http://pysatMissions.readthedocs.io/en/master/
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatMissions.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatMissions
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatMissions/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatMissions?branch=develop
+     - .. image:: https://readthedocs.org/projects/pysatMissions/badge/?version=develop
+         :target: http://pysatMissions.readthedocs.io/en/develop/
 
