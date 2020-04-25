@@ -1,5 +1,10 @@
-pysat
+pysat 
 =====
+Latest Version: |Vpysat|
+
+.. |Vpysat| image:: https://img.shields.io/pypi/v/pysat.svg?style=flat
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysat
 
 .. list-table::
    :header-rows: 1
@@ -33,6 +38,11 @@ pysat
 
 pysatMissions
 =============
+Latest Version: |VpysatMissions|
+
+.. |VpysatMissions| image:: https://img.shields.io/pypi/v/pysatMissions.svg?style=flat
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysatMissions
 
 .. list-table::
    :header-rows: 1
@@ -55,4 +65,64 @@ pysatMissions
          :target: https://coveralls.io/github/pysat/pysatMissions?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatMissions/badge/?version=develop
          :target: http://pysatMissions.readthedocs.io/en/develop/
+
+pysatModels
+=============
+Latest Version: |VpysatModels|
+
+.. |VpysatModels| image:: https://img.shields.io/pypi/v/pysatModels.svg?style=flat
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysatModels
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - Travis CI
+     - Coveralls
+     - ReadTheDocs
+   * - master
+     - .. image:: https://travis-ci.org/pysat/pysatModels.svg?branch=master
+         :target: https://travis-ci.org/pysat/pysatModels
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatModels/badge.svg?branch=master
+         :target: https://coveralls.io/github/pysat/pysatModels?branch=master
+     - .. image:: https://readthedocs.org/projects/pysatModels/badge/?version=master
+         :target: http://pysatModels.readthedocs.io/en/master/
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatModels.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatModels
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatModels/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatModels?branch=develop
+     - .. image:: https://readthedocs.org/projects/pysatModels/badge/?version=develop
+         :target: http://pysatModels.readthedocs.io/en/develop/
+
+pysatSeasons
+============
+Latest Version: |VpysatSeasons|
+
+.. |VpysatSeasons| image:: https://img.shields.io/pypi/v/pysatSeasons.svg?style=flat
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysatSeasons
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - Travis CI
+     - Coveralls
+     - ReadTheDocs
+   * - master
+     - .. image:: https://travis-ci.org/pysat/pysatSeasons.svg?branch=master
+         :target: https://travis-ci.org/pysat/pysatSeasons
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatSeasons/badge.svg?branch=master
+         :target: https://coveralls.io/github/pysat/pysatSeasons?branch=master
+     - .. image:: https://readthedocs.org/projects/pysatSeasons/badge/?version=master
+         :target: http://pysatModels.readthedocs.io/en/master/
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatSeasons.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatSeasons
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatSeasons/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatSeasons?branch=develop
+     - .. image:: https://readthedocs.org/projects/pysatSeasons/badge/?version=develop
+         :target: http://pysatSeasons.readthedocs.io/en/develop/
 
