@@ -182,3 +182,64 @@ pysatMadrigal
      - .. image:: https://readthedocs.org/projects/pysatMadrigal/badge/?version=develop
          :target: http://pysatMadrigal.readthedocs.io/en/develop/
 
+Interface Codes
+===============
+
+pysatCDF
+--------
+
+.. image:: https://img.shields.io/pypi/v/pysatCDF.svg?style=flat
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysatCDF
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - Travis CI
+     - Coveralls
+     - ReadTheDocs
+   * - master
+     - .. image:: https://travis-ci.org/pysat/pysatCDF.svg?branch=master
+         :target: https://travis-ci.org/pysat/pysatCDF
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatCDF/badge.svg?branch=master
+         :target: https://coveralls.io/github/pysat/pysatCDF?branch=master
+     - .. image:: https://readthedocs.org/projects/pysatCDF/badge/?version=master
+         :target: http://pysatCDF.readthedocs.io/en/master/
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatCDF.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatCDF
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatCDF/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatCDF?branch=develop
+     - .. image:: https://readthedocs.org/projects/pysatCDF/badge/?version=develop
+         :target: http://pysatCDF.readthedocs.io/en/develop/
+
+pysatKamodo
+-----------
+
+.. image:: https://img.shields.io/pypi/v/pysatKamodo.svg?style=flat
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysatKamodo
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - Travis CI
+     - Coveralls
+     - ReadTheDocs
+   * - master
+     - .. image:: https://travis-ci.org/pysat/pysatKamodo.svg?branch=master
+         :target: https://travis-ci.org/pysat/pysatKamodo
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatKamodo/badge.svg?branch=master
+         :target: https://coveralls.io/github/pysat/pysatKamodo?branch=master
+     - .. image:: https://readthedocs.org/projects/pysatKamodo/badge/?version=master
+         :target: http://pysatKamodo.readthedocs.io/en/master/
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatKamodo.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatKamodo
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatKamodo/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatKamodo?branch=develop
+     - .. image:: https://readthedocs.org/projects/pysatKamodo/badge/?version=develop
+         :target: http://pysatKamodo.readthedocs.io/en/develop/
+
