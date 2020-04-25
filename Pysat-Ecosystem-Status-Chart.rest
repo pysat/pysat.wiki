@@ -1,8 +1,6 @@
 pysat 
 =====
-Latest Version: |Vpysat|
-
-.. |Vpysat| image:: https://img.shields.io/pypi/v/pysat.svg?style=flat
+.. image:: https://img.shields.io/pypi/v/pysat.svg?style=flat
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysat
 
@@ -35,12 +33,12 @@ Latest Version: |Vpysat|
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=develop-3
          :target: http://pysat.readthedocs.io/en/develop-3
 
+Analysis Codes
+==============
 
 pysatMissions
-=============
-Latest Version: |VpysatMissions|
-
-.. |VpysatMissions| image:: https://img.shields.io/pypi/v/pysatMissions.svg?style=flat
+-------------
+.. image:: https://img.shields.io/pypi/v/pysatMissions.svg?style=flat
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysatMissions
 
@@ -67,10 +65,8 @@ Latest Version: |VpysatMissions|
          :target: http://pysatMissions.readthedocs.io/en/develop/
 
 pysatModels
-=============
-Latest Version: |VpysatModels|
-
-.. |VpysatModels| image:: https://img.shields.io/pypi/v/pysatModels.svg?style=flat
+-----------
+.. image:: https://img.shields.io/pypi/v/pysatModels.svg?style=flat
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysatModels
 
@@ -97,10 +93,9 @@ Latest Version: |VpysatModels|
          :target: http://pysatModels.readthedocs.io/en/develop/
 
 pysatSeasons
-============
-Latest Version: |VpysatSeasons|
+------------
 
-.. |VpysatSeasons| image:: https://img.shields.io/pypi/v/pysatSeasons.svg?style=flat
+.. image:: https://img.shields.io/pypi/v/pysatSeasons.svg?style=flat
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysatSeasons
 
@@ -125,4 +120,36 @@ Latest Version: |VpysatSeasons|
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatSeasons/badge/?version=develop
          :target: http://pysatSeasons.readthedocs.io/en/develop/
+
+Instrument Suites
+=================
+
+pysatMadrigal
+-------------
+
+.. image:: https://img.shields.io/pypi/v/pysatMadrigal.svg?style=flat
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysatMadrigal
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - Travis CI
+     - Coveralls
+     - ReadTheDocs
+   * - master
+     - .. image:: https://travis-ci.org/pysat/pysatMadrigal.svg?branch=master
+         :target: https://travis-ci.org/pysat/pysatMadrigal
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatMadrigal/badge.svg?branch=master
+         :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=master
+     - .. image:: https://readthedocs.org/projects/pysatMadrigal/badge/?version=master
+         :target: http://pysatMadrigal.readthedocs.io/en/master/
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatMadrigal.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatMadrigal
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatMadrigal/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=develop
+     - .. image:: https://readthedocs.org/projects/pysatMadrigal/badge/?version=develop
+         :target: http://pysatMadrigal.readthedocs.io/en/develop/
 
