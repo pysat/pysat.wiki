@@ -121,67 +121,6 @@ pysatSeasons
      - .. image:: https://readthedocs.org/projects/pysatSeasons/badge/?version=develop
          :target: http://pysatSeasons.readthedocs.io/en/develop/
 
-Instrument Suites
-=================
-
-pysatAMISR
-----------
-
-.. image:: https://img.shields.io/pypi/v/pysatAMISR.svg?style=flat
-    :alt: PyPI Package latest release
-    :target: https://pypi.python.org/pypi/pysatAMISR
-
-.. list-table::
-   :header-rows: 1
-
-   * - branch
-     - Travis CI
-     - Coveralls
-     - ReadTheDocs
-   * - master
-     - .. image:: https://travis-ci.com/pysat/pysatAMISR.svg?branch=master
-         :target: https://travis-ci.com/pysat/pysatAMISR
-     - .. image:: https://coveralls.io/repos/github/pysat/pysatAMISR/badge.svg?branch=master
-         :target: https://coveralls.io/github/pysat/pysatAMISR?branch=master
-     - .. image:: https://readthedocs.org/projects/pysatAMISR/badge/?version=master
-         :target: http://pysatAMISR.readthedocs.io/en/master/
-   * - develop
-     - .. image:: https://travis-ci.org/pysat/pysatAMISR.svg?branch=develop
-         :target: https://travis-ci.org/pysat/pysatAMISR
-     - .. image:: https://coveralls.io/repos/github/pysat/pysatAMISR/badge.svg?branch=develop
-         :target: https://coveralls.io/github/pysat/pysatAMISR?branch=develop
-     - .. image:: https://readthedocs.org/projects/pysatAMISR/badge/?version=develop
-         :target: http://pysatAMISR.readthedocs.io/en/develop/
-
-pysatMadrigal
--------------
-
-.. image:: https://img.shields.io/pypi/v/pysatMadrigal.svg?style=flat
-    :alt: PyPI Package latest release
-    :target: https://pypi.python.org/pypi/pysatMadrigal
-
-.. list-table::
-   :header-rows: 1
-
-   * - branch
-     - Travis CI
-     - Coveralls
-     - ReadTheDocs
-   * - master
-     - .. image:: https://travis-ci.com/pysat/pysatMadrigal.svg?branch=master
-         :target: https://travis-ci.com/pysat/pysatMadrigal
-     - .. image:: https://coveralls.io/repos/github/pysat/pysatMadrigal/badge.svg?branch=master
-         :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=master
-     - .. image:: https://readthedocs.org/projects/pysatMadrigal/badge/?version=master
-         :target: http://pysatMadrigal.readthedocs.io/en/master/
-   * - develop
-     - .. image:: https://travis-ci.org/pysat/pysatMadrigal.svg?branch=develop
-         :target: https://travis-ci.org/pysat/pysatMadrigal
-     - .. image:: https://coveralls.io/repos/github/pysat/pysatMadrigal/badge.svg?branch=develop
-         :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=develop
-     - .. image:: https://readthedocs.org/projects/pysatMadrigal/badge/?version=develop
-         :target: http://pysatMadrigal.readthedocs.io/en/develop/
-
 Interface Codes
 ===============
 
@@ -214,6 +153,38 @@ pysatCDF
      - .. image:: https://readthedocs.org/projects/pysatCDF/badge/?version=develop
          :target: http://pysatCDF.readthedocs.io/en/develop/
 
+Pre-release Codes
+=================
+
+pysatAMISR
+----------
+
+.. image:: https://img.shields.io/pypi/v/pysatAMISR.svg?style=flat
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysatAMISR
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - Travis CI
+     - Coveralls
+     - ReadTheDocs
+   * - master
+     - .. image:: https://travis-ci.com/pysat/pysatAMISR.svg?branch=master
+         :target: https://travis-ci.com/pysat/pysatAMISR
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatAMISR/badge.svg?branch=master
+         :target: https://coveralls.io/github/pysat/pysatAMISR?branch=master
+     - .. image:: https://readthedocs.org/projects/pysatAMISR/badge/?version=master
+         :target: http://pysatAMISR.readthedocs.io/en/master/
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatAMISR.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatAMISR
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatAMISR/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatAMISR?branch=develop
+     - .. image:: https://readthedocs.org/projects/pysatAMISR/badge/?version=develop
+         :target: http://pysatAMISR.readthedocs.io/en/develop/
+
 pysatKamodo
 -----------
 
@@ -242,4 +213,33 @@ pysatKamodo
          :target: https://coveralls.io/github/pysat/pysatKamodo?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatKamodo/badge/?version=develop
          :target: http://pysatKamodo.readthedocs.io/en/develop/
+
+pysatMadrigal
+-------------
+
+.. image:: https://img.shields.io/pypi/v/pysatMadrigal.svg?style=flat
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysatMadrigal
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - Travis CI
+     - Coveralls
+     - ReadTheDocs
+   * - master
+     - .. image:: https://travis-ci.com/pysat/pysatMadrigal.svg?branch=master
+         :target: https://travis-ci.com/pysat/pysatMadrigal
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatMadrigal/badge.svg?branch=master
+         :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=master
+     - .. image:: https://readthedocs.org/projects/pysatMadrigal/badge/?version=master
+         :target: http://pysatMadrigal.readthedocs.io/en/master/
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatMadrigal.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatMadrigal
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatMadrigal/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=develop
+     - .. image:: https://readthedocs.org/projects/pysatMadrigal/badge/?version=develop
+         :target: http://pysatMadrigal.readthedocs.io/en/develop/
 
