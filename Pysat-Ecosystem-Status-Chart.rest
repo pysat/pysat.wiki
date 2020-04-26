@@ -17,6 +17,7 @@ pysat
      - Travis CI
      - Coveralls
      - ReadTheDocs
+     - Commits
    * - master
      - .. image:: https://travis-ci.org/pysat/pysat.svg?branch=master
          :target: https://travis-ci.org/pysat/pysat
@@ -24,6 +25,7 @@ pysat
          :target: https://coveralls.io/github/pysat/pysat?branch=master
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=master
          :target: http://pysat.readthedocs.io/en/master/
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.1/master
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysat.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysat
@@ -31,6 +33,7 @@ pysat
          :target: https://coveralls.io/github/pysat/pysat?branch=develop
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=develop
          :target: http://pysat.readthedocs.io/en/develop/
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.1/develop
    * - develop-3
      - .. image:: https://travis-ci.org/pysat/pysat.svg?branch=develop-3
          :target: https://travis-ci.org/pysat/pysat
@@ -38,6 +41,8 @@ pysat
          :target: https://coveralls.io/github/pysat/pysat?branch=develop-3
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=develop-3
          :target: http://pysat.readthedocs.io/en/develop-3
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.1/develop-3
+
 
 
 Analysis Codes
