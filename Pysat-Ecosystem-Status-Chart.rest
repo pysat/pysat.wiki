@@ -3,8 +3,6 @@ pysat
 .. image:: https://img.shields.io/pypi/v/pysat.svg?style=flat
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysat
-.. image:: https://img.shields.io/pypi/pyversions/pysat
-    :target: https://pypi.python.org/pypi/pysat
 .. image:: https://img.shields.io/github/issues/pysat/pysat
     :target: https://github.com/pysat/pysat/issues
 .. image:: https://img.shields.io/github/issues-pr/pysat/pysat
@@ -52,8 +50,6 @@ pysatMissions
 -------------
 .. image:: https://img.shields.io/pypi/v/pysatMissions.svg?style=flat
     :alt: PyPI Package latest release
-    :target: https://pypi.python.org/pypi/pysatMissions
-.. image:: https://img.shields.io/pypi/pyversions/pysatMissions
     :target: https://pypi.python.org/pypi/pysatMissions
 .. image:: https://img.shields.io/github/issues/pysat/pysatMissions
     :target: https://github.com/pysat/pysatMissions/issues
@@ -118,8 +114,6 @@ pysatSeasons
 ------------
 .. image:: https://img.shields.io/pypi/v/pysatSeasons.svg?style=flat
     :alt: PyPI Package latest release
-    :target: https://pypi.python.org/pypi/pysatSeasons
-.. image:: https://img.shields.io/pypi/pyversions/pysatSeasons
     :target: https://pypi.python.org/pypi/pysatSeasons
 .. image:: https://img.shields.io/github/issues/pysat/pysatSeasons
     :target: https://github.com/pysat/pysatSeasons/issues
