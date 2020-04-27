@@ -37,8 +37,8 @@ pysat
          :target: https://travis-ci.org/pysat/pysat
      - .. image:: https://coveralls.io/repos/github/pysat/pysat/badge.svg?branch=develop-3
          :target: https://coveralls.io/github/pysat/pysat?branch=develop-3
-     - .. image:: https://readthedocs.org/projects/pysat/badge/?version=develop-3
-         :target: http://pysat.readthedocs.io/en/develop-3
+     - .. image:: https://readthedocs.org/projects/pysat/badge/?version=develop3
+         :target: http://pysat.readthedocs.io/en/develop_3
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.1/develop-3
 
 
@@ -69,16 +69,16 @@ pysatMissions
          :target: https://travis-ci.org/pysat/pysatMissions
      - .. image:: https://coveralls.io/repos/github/pysat/pysatMissions/badge.svg?branch=master
          :target: https://coveralls.io/github/pysat/pysatMissions?branch=master
-     - .. image:: https://readthedocs.org/projects/pysatMissions/badge/?version=master
-         :target: http://pysatMissions.readthedocs.io/en/master/
+     - .. image:: https://readthedocs.org/projects/pysatmissions/badge/?version=master
+         :target: http://pysatmissions.readthedocs.io/en/master/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/v0.2.0/master
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatMissions.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatMissions
      - .. image:: https://coveralls.io/repos/github/pysat/pysatMissions/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatMissions?branch=develop
-     - .. image:: https://readthedocs.org/projects/pysatMissions/badge/?version=develop
-         :target: http://pysatMissions.readthedocs.io/en/develop/
+     - .. image:: https://readthedocs.org/projects/pysatmissions/badge/?version=develop
+         :target: http://pysatmissions.readthedocs.io/en/develop/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/v0.2.0/develop
 
 pysatSeasons
@@ -104,16 +104,16 @@ pysatSeasons
          :target: https://travis-ci.org/pysat/pysatSeasons
      - .. image:: https://coveralls.io/repos/github/pysat/pysatSeasons/badge.svg?branch=master
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=master
-     - .. image:: https://readthedocs.org/projects/pysatSeasons/badge/?version=master
-         :target: http://pysatModels.readthedocs.io/en/master/
+     - .. image:: https://readthedocs.org/projects/pysatseasons/badge/?version=master
+         :target: http://pysatseasons.readthedocs.io/en/master/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.1/master
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatSeasons.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatSeasons
      - .. image:: https://coveralls.io/repos/github/pysat/pysatSeasons/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=develop
-     - .. image:: https://readthedocs.org/projects/pysatSeasons/badge/?version=develop
-         :target: http://pysatSeasons.readthedocs.io/en/develop/
+     - .. image:: https://readthedocs.org/projects/pysatseasons/badge/?version=develop
+         :target: http://pysatseasons.readthedocs.io/en/develop/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.1/develop
 
 Interface Codes
@@ -141,15 +141,15 @@ pysatCDF
          :target: https://travis-ci.org/pysat/pysatCDF
      - .. image:: https://coveralls.io/repos/github/pysat/pysatCDF/badge.svg?branch=master
          :target: https://coveralls.io/github/pysat/pysatCDF?branch=master
-     - .. image:: https://readthedocs.org/projects/pysatCDF/badge/?version=master
-         :target: http://pysatCDF.readthedocs.io/en/master/
+     - .. image:: https://readthedocs.org/projects/pysatcdf/badge/?version=master
+         :target: http://pysatcdf.readthedocs.io/en/master/
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatCDF.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatCDF
      - .. image:: https://coveralls.io/repos/github/pysat/pysatCDF/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatCDF?branch=develop
-     - .. image:: https://readthedocs.org/projects/pysatCDF/badge/?version=develop
-         :target: http://pysatCDF.readthedocs.io/en/develop/
+     - .. image:: https://readthedocs.org/projects/pysatcdf/badge/?version=develop
+         :target: http://pysatcdf.readthedocs.io/en/develop/
 
 Pre-release Codes
 =================
@@ -176,15 +176,15 @@ pysatAMISR
          :target: https://travis-ci.com/pysat/pysatAMISR
      - .. image:: https://coveralls.io/repos/github/pysat/pysatAMISR/badge.svg?branch=master
          :target: https://coveralls.io/github/pysat/pysatAMISR?branch=master
-     - .. image:: https://readthedocs.org/projects/pysatAMISR/badge/?version=master
-         :target: http://pysatAMISR.readthedocs.io/en/master/
+     - .. image:: https://readthedocs.org/projects/pysatamisr/badge/?version=master
+         :target: http://pysatamisr.readthedocs.io/en/master/
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatAMISR.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatAMISR
      - .. image:: https://coveralls.io/repos/github/pysat/pysatAMISR/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatAMISR?branch=develop
-     - .. image:: https://readthedocs.org/projects/pysatAMISR/badge/?version=develop
-         :target: http://pysatAMISR.readthedocs.io/en/develop/
+     - .. image:: https://readthedocs.org/projects/pysatamisr/badge/?version=develop
+         :target: http://pysatamisr.readthedocs.io/en/develop/
 
 pysatKamodo
 -----------
@@ -208,15 +208,15 @@ pysatKamodo
          :target: https://travis-ci.org/pysat/pysatKamodo
      - .. image:: https://coveralls.io/repos/github/pysat/pysatKamodo/badge.svg?branch=master
          :target: https://coveralls.io/github/pysat/pysatKamodo?branch=master
-     - .. image:: https://readthedocs.org/projects/pysatKamodo/badge/?version=master
-         :target: http://pysatKamodo.readthedocs.io/en/master/
+     - .. image:: https://readthedocs.org/projects/pysatkamodo/badge/?version=master
+         :target: http://pysatkamodo.readthedocs.io/en/master/
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatKamodo.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatKamodo
      - .. image:: https://coveralls.io/repos/github/pysat/pysatKamodo/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatKamodo?branch=develop
-     - .. image:: https://readthedocs.org/projects/pysatKamodo/badge/?version=develop
-         :target: http://pysatKamodo.readthedocs.io/en/develop/
+     - .. image:: https://readthedocs.org/projects/pysatkamodo/badge/?version=develop
+         :target: http://pysatkamodo.readthedocs.io/en/develop/
 
 pysatMadrigal
 -------------
@@ -240,15 +240,15 @@ pysatMadrigal
          :target: https://travis-ci.com/pysat/pysatMadrigal
      - .. image:: https://coveralls.io/repos/github/pysat/pysatMadrigal/badge.svg?branch=master
          :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=master
-     - .. image:: https://readthedocs.org/projects/pysatMadrigal/badge/?version=master
-         :target: http://pysatMadrigal.readthedocs.io/en/master/
+     - .. image:: https://readthedocs.org/projects/pysatmadrigal/badge/?version=master
+         :target: http://pysatmadrigal.readthedocs.io/en/master/
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatMadrigal.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatMadrigal
      - .. image:: https://coveralls.io/repos/github/pysat/pysatMadrigal/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=develop
-     - .. image:: https://readthedocs.org/projects/pysatMadrigal/badge/?version=develop
-         :target: http://pysatMadrigal.readthedocs.io/en/develop/
+     - .. image:: https://readthedocs.org/projects/pysatmadrigal/badge/?version=develop
+         :target: http://pysatmadrigal.readthedocs.io/en/develop/
 
 pysatModels
 -----------
@@ -272,13 +272,13 @@ pysatModels
          :target: https://travis-ci.org/pysat/pysatModels
      - .. image:: https://coveralls.io/repos/github/pysat/pysatModels/badge.svg?branch=master
          :target: https://coveralls.io/github/pysat/pysatModels?branch=master
-     - .. image:: https://readthedocs.org/projects/pysatModels/badge/?version=master
-         :target: http://pysatModels.readthedocs.io/en/master/
+     - .. image:: https://readthedocs.org/projects/pysatmodels/badge/?version=master
+         :target: http://pysatmodels.readthedocs.io/en/master/
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatModels.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatModels
      - .. image:: https://coveralls.io/repos/github/pysat/pysatModels/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatModels?branch=develop
-     - .. image:: https://readthedocs.org/projects/pysatModels/badge/?version=develop
-         :target: http://pysatModels.readthedocs.io/en/develop/
+     - .. image:: https://readthedocs.org/projects/pysatmodels/badge/?version=develop
+         :target: http://pysatmodels.readthedocs.io/en/develop/
 
