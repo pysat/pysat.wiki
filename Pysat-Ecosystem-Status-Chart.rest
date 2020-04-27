@@ -1,11 +1,11 @@
 pysat 
 =====
-.. image:: https://img.shields.io/pypi/v/pysat.svg?style=flat
+.. image:: https://img.shields.io/pypi/v/pysat.svg?style=for-the-badge
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysat
-.. image:: https://img.shields.io/github/issues/pysat/pysat
+.. image:: https://img.shields.io/github/issues/pysat/pysat?style=for-the-badge
     :target: https://github.com/pysat/pysat/issues
-.. image:: https://img.shields.io/github/issues-pr/pysat/pysat
+.. image:: https://img.shields.io/github/issues-pr/pysat/pysat?style=for-the-badge
     :target: https://github.com/pysat/pysat/pulls
 
 .. list-table::
@@ -48,12 +48,12 @@ Analysis Codes
 
 pysatMissions
 -------------
-.. image:: https://img.shields.io/pypi/v/pysatMissions.svg?style=flat
+.. image:: https://img.shields.io/pypi/v/pysatMissions.svg?style=for-the-badge
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysatMissions
-.. image:: https://img.shields.io/github/issues/pysat/pysatMissions
+.. image:: https://img.shields.io/github/issues/pysat/pysatMissions?style=for-the-badge
     :target: https://github.com/pysat/pysatMissions/issues
-.. image:: https://img.shields.io/github/issues-pr/pysat/pysatMissions
+.. image:: https://img.shields.io/github/issues-pr/pysat/pysatMissions?style=for-the-badge
     :target: https://github.com/pysat/pysatMissions/pulls
 
 .. list-table::
@@ -80,12 +80,12 @@ pysatMissions
 
 pysatModels
 -----------
-.. image:: https://img.shields.io/pypi/v/pysatModels.svg?style=flat
+.. image:: https://img.shields.io/pypi/v/pysatModels.svg?style=for-the-badge
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysatModels
-.. image:: https://img.shields.io/github/issues/pysat/pysatModels
+.. image:: https://img.shields.io/github/issues/pysat/pysatModels?style=for-the-badge
     :target: https://github.com/pysat/pysatModels/issues
-.. image:: https://img.shields.io/github/issues-pr/pysat/pysatModels
+.. image:: https://img.shields.io/github/issues-pr/pysat/pysatModels?style=for-the-badge
     :target: https://github.com/pysat/pysatModels/pulls
 
 .. list-table::
@@ -112,12 +112,12 @@ pysatModels
 
 pysatSeasons
 ------------
-.. image:: https://img.shields.io/pypi/v/pysatSeasons.svg?style=flat
+.. image:: https://img.shields.io/pypi/v/pysatSeasons.svg?style=for-the-badge
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysatSeasons
-.. image:: https://img.shields.io/github/issues/pysat/pysatSeasons
+.. image:: https://img.shields.io/github/issues/pysat/pysatSeasons?style=for-the-badge
     :target: https://github.com/pysat/pysatSeasons/issues
-.. image:: https://img.shields.io/github/issues-pr/pysat/pysatSeasons
+.. image:: https://img.shields.io/github/issues-pr/pysat/pysatSeasons?style=for-the-badge
     :target: https://github.com/pysat/pysatSeasons/pulls
 
 .. list-table::
@@ -147,12 +147,12 @@ Interface Codes
 
 pysatCDF
 --------
-.. image:: https://img.shields.io/pypi/v/pysatCDF.svg?style=flat
+.. image:: https://img.shields.io/pypi/v/pysatCDF.svg?style=for-the-badge
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysatCDF
-.. image:: https://img.shields.io/github/issues/pysat/pysatCDF
+.. image:: https://img.shields.io/github/issues/pysat/pysatCDF?style=for-the-badge
     :target: https://github.com/pysat/pysatCDF/issues
-.. image:: https://img.shields.io/github/issues-pr/pysat/pysatCDF
+.. image:: https://img.shields.io/github/issues-pr/pysat/pysatCDF?style=for-the-badge
     :target: https://github.com/pysat/pysatCDF/pulls
 
 .. list-table::
@@ -182,12 +182,12 @@ Pre-release Codes
 
 pysatAMISR
 ----------
-.. image:: https://img.shields.io/pypi/v/pysatAMISR.svg?style=flat
+.. image:: https://img.shields.io/pypi/v/pysatAMISR.svg?style=for-the-badge
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysatAMISR
-.. image:: https://img.shields.io/github/issues/pysat/pysatAMISR
+.. image:: https://img.shields.io/github/issues/pysat/pysatAMISR?style=for-the-badge
     :target: https://github.com/pysat/pysatAMISR/issues
-.. image:: https://img.shields.io/github/issues-pr/pysat/pysatAMISR
+.. image:: https://img.shields.io/github/issues-pr/pysat/pysatAMISR?style=for-the-badge
     :target: https://github.com/pysat/pysatAMISR/pulls
 
 .. list-table::
@@ -214,12 +214,12 @@ pysatAMISR
 
 pysatKamodo
 -----------
-.. image:: https://img.shields.io/pypi/v/pysat-kamodo.svg?style=flat
+.. image:: https://img.shields.io/pypi/v/pysat-kamodo.svg?style=for-the-badge
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysat-kamodo
-.. image:: https://img.shields.io/github/issues/pysat/pysatKamodo
+.. image:: https://img.shields.io/github/issues/pysat/pysatKamodo?style=for-the-badge
     :target: https://github.com/pysat/pysatKamodo/issues
-.. image:: https://img.shields.io/github/issues-pr/pysat/pysatKamodo
+.. image:: https://img.shields.io/github/issues-pr/pysat/pysatKamodo?style=for-the-badge
     :target: https://github.com/pysat/pysatKamodo/pulls
 
 .. list-table::
@@ -246,12 +246,12 @@ pysatKamodo
 
 pysatMadrigal
 -------------
-.. image:: https://img.shields.io/pypi/v/pysatMadrigal.svg?style=flat
+.. image:: https://img.shields.io/pypi/v/pysatMadrigal.svg?style=for-the-badge
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysatMadrigal
-.. image:: https://img.shields.io/github/issues/pysat/pysatMadrigal
+.. image:: https://img.shields.io/github/issues/pysat/pysatMadrigal?style=for-the-badge
     :target: https://github.com/pysat/pysatMadrigal/issues
-.. image:: https://img.shields.io/github/issues-pr/pysat/pysatMadrigal
+.. image:: https://img.shields.io/github/issues-pr/pysat/pysatMadrigal?style=for-the-badge
     :target: https://github.com/pysat/pysatMadrigal/pulls
 
 .. list-table::
