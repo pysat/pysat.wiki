@@ -63,6 +63,7 @@ pysatMissions
      - Travis CI
      - Coveralls
      - ReadTheDocs
+     - Commits
    * - master
      - .. image:: https://travis-ci.org/pysat/pysatMissions.svg?branch=master
          :target: https://travis-ci.org/pysat/pysatMissions
@@ -70,6 +71,7 @@ pysatMissions
          :target: https://coveralls.io/github/pysat/pysatMissions?branch=master
      - .. image:: https://readthedocs.org/projects/pysatMissions/badge/?version=master
          :target: http://pysatMissions.readthedocs.io/en/master/
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/v0.2.0/master
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatMissions.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatMissions
@@ -77,38 +79,7 @@ pysatMissions
          :target: https://coveralls.io/github/pysat/pysatMissions?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatMissions/badge/?version=develop
          :target: http://pysatMissions.readthedocs.io/en/develop/
-
-pysatModels
------------
-.. image:: https://img.shields.io/pypi/v/pysatModels.svg?style=for-the-badge
-    :alt: PyPI Package latest release
-    :target: https://pypi.python.org/pypi/pysatModels
-.. image:: https://img.shields.io/github/issues/pysat/pysatModels?style=for-the-badge
-    :target: https://github.com/pysat/pysatModels/issues
-.. image:: https://img.shields.io/github/issues-pr/pysat/pysatModels?style=for-the-badge
-    :target: https://github.com/pysat/pysatModels/pulls
-
-.. list-table::
-   :header-rows: 1
-
-   * - branch
-     - Travis CI
-     - Coveralls
-     - ReadTheDocs
-   * - master
-     - .. image:: https://travis-ci.org/pysat/pysatModels.svg?branch=master
-         :target: https://travis-ci.org/pysat/pysatModels
-     - .. image:: https://coveralls.io/repos/github/pysat/pysatModels/badge.svg?branch=master
-         :target: https://coveralls.io/github/pysat/pysatModels?branch=master
-     - .. image:: https://readthedocs.org/projects/pysatModels/badge/?version=master
-         :target: http://pysatModels.readthedocs.io/en/master/
-   * - develop
-     - .. image:: https://travis-ci.org/pysat/pysatModels.svg?branch=develop
-         :target: https://travis-ci.org/pysat/pysatModels
-     - .. image:: https://coveralls.io/repos/github/pysat/pysatModels/badge.svg?branch=develop
-         :target: https://coveralls.io/github/pysat/pysatModels?branch=develop
-     - .. image:: https://readthedocs.org/projects/pysatModels/badge/?version=develop
-         :target: http://pysatModels.readthedocs.io/en/develop/
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/v0.2.0/develop
 
 pysatSeasons
 ------------
@@ -127,6 +98,7 @@ pysatSeasons
      - Travis CI
      - Coveralls
      - ReadTheDocs
+     - Commits
    * - master
      - .. image:: https://travis-ci.org/pysat/pysatSeasons.svg?branch=master
          :target: https://travis-ci.org/pysat/pysatSeasons
@@ -134,6 +106,7 @@ pysatSeasons
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=master
      - .. image:: https://readthedocs.org/projects/pysatSeasons/badge/?version=master
          :target: http://pysatModels.readthedocs.io/en/master/
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.1/master
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatSeasons.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatSeasons
@@ -141,6 +114,7 @@ pysatSeasons
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatSeasons/badge/?version=develop
          :target: http://pysatSeasons.readthedocs.io/en/develop/
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.1/develop
 
 Interface Codes
 ===============
@@ -275,4 +249,36 @@ pysatMadrigal
          :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatMadrigal/badge/?version=develop
          :target: http://pysatMadrigal.readthedocs.io/en/develop/
+
+pysatModels
+-----------
+.. image:: https://img.shields.io/pypi/v/pysatModels.svg?style=for-the-badge
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysatModels
+.. image:: https://img.shields.io/github/issues/pysat/pysatModels?style=for-the-badge
+    :target: https://github.com/pysat/pysatModels/issues
+.. image:: https://img.shields.io/github/issues-pr/pysat/pysatModels?style=for-the-badge
+    :target: https://github.com/pysat/pysatModels/pulls
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - Travis CI
+     - Coveralls
+     - ReadTheDocs
+   * - master
+     - .. image:: https://travis-ci.org/pysat/pysatModels.svg?branch=master
+         :target: https://travis-ci.org/pysat/pysatModels
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatModels/badge.svg?branch=master
+         :target: https://coveralls.io/github/pysat/pysatModels?branch=master
+     - .. image:: https://readthedocs.org/projects/pysatModels/badge/?version=master
+         :target: http://pysatModels.readthedocs.io/en/master/
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatModels.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatModels
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatModels/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatModels?branch=develop
+     - .. image:: https://readthedocs.org/projects/pysatModels/badge/?version=develop
+         :target: http://pysatModels.readthedocs.io/en/develop/
 
