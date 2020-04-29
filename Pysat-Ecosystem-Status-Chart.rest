@@ -55,6 +55,9 @@ pysatMissions
     :target: https://github.com/pysat/pysatMissions/issues
 .. image:: https://img.shields.io/github/issues-pr-raw/pysat/pysatMissions?style=for-the-badge
     :target: https://github.com/pysat/pysatMissions/pulls
+.. image:: https://api.codeclimate.com/v1/badges/83011911691b9d2076e9/maintainability
+    :target: https://codeclimate.com/github/pysat/pysatMissions/maintainability
+
 
 .. list-table::
    :header-rows: 1
