@@ -270,8 +270,8 @@ pysatMadrigal (pre-release)
      - Coveralls
      - ReadTheDocs
    * - master
-     - .. image:: https://travis-ci.com/pysat/pysatMadrigal.svg?branch=master
-         :target: https://travis-ci.com/pysat/pysatMadrigal
+     - .. image:: https://travis-ci.org/pysat/pysatMadrigal.svg?branch=master
+         :target: https://travis-ci.org/pysat/pysatMadrigal
      - .. image:: https://coveralls.io/repos/github/pysat/pysatMadrigal/badge.svg?branch=master
          :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=master
      - .. image:: https://readthedocs.org/projects/pysatmadrigal/badge/?version=master
