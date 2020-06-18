@@ -269,6 +269,7 @@ pysatMadrigal (pre-release)
      - Travis CI
      - Coveralls
      - ReadTheDocs
+     - Commits
    * - master
      - .. image:: https://travis-ci.org/pysat/pysatMadrigal.svg?branch=master
          :target: https://travis-ci.org/pysat/pysatMadrigal
@@ -276,6 +277,7 @@ pysatMadrigal (pre-release)
          :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=master
      - .. image:: https://readthedocs.org/projects/pysatmadrigal/badge/?version=master
          :target: http://pysatmadrigal.readthedocs.io/en/master/
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/v0.0.3/master
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatMadrigal.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatMadrigal
@@ -283,4 +285,5 @@ pysatMadrigal (pre-release)
          :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatmadrigal/badge/?version=develop
          :target: http://pysatmadrigal.readthedocs.io/en/develop/
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/v0.0.3/develop
 
