@@ -1,4 +1,4 @@
-[Next Meeting](https://github.com/pysat/pysat/wiki/Somewhere in Time and Space...)
+[Next Meeting](https://github.com/pysat/pysat/wiki/Somewhere_in_Time_and_Space...)
 
 [2020-06-10](https://github.com/pysat/pysat/wiki/2020_06_10)
 
