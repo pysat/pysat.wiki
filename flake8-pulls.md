@@ -15,11 +15,12 @@
 - utils/time
 
 ### flake8-5
-52 / 46
+91 / 85
 - methods/sw
 - methods/testing
 - template_cdaweb
 - template_instrument
+- test_sw.py
 
 ### MAINT: icon
 - icon_euv
@@ -51,6 +52,5 @@
 -  pysat/tests/test_meta.py E128 E226 E231 E241 E302 E501 W504
 -  pysat/tests/test_omni_hro.py E226 E241 W504
 -  pysat/tests/test_orbits.py E226 W504
--  pysat/tests/test_sw.py E128 E226 E502 W504
 -  pysat/tests/test_utils.py E722
 -  pysat/utils/__init__.py F401
