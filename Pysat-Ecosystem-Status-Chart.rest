@@ -133,14 +133,14 @@ pysatMissions (pre-release)
      - Coveralls
      - ReadTheDocs
      - Commits
-   * - master
-     - .. image:: https://travis-ci.org/pysat/pysatMissions.svg?branch=master
+   * - main
+     - .. image:: https://travis-ci.org/pysat/pysatMissions.svg?branch=main
          :target: https://travis-ci.org/pysat/pysatMissions
-     - .. image:: https://coveralls.io/repos/github/pysat/pysatMissions/badge.svg?branch=master
-         :target: https://coveralls.io/github/pysat/pysatMissions?branch=master
-     - .. image:: https://readthedocs.org/projects/pysatmissions/badge/?version=master
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatMissions/badge.svg?branch=main
+         :target: https://coveralls.io/github/pysat/pysatMissions?branch=main
+     - .. image:: https://readthedocs.org/projects/pysatmissions/badge/?version=main
          :target: http://pysatmissions.readthedocs.io/en/master/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/v0.2.0/master
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/v0.2.0/main
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatMissions.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatMissions
