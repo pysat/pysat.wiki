@@ -140,7 +140,7 @@ pysatMissions (pre-release)
          :target: https://coveralls.io/github/pysat/pysatMissions?branch=main
      - .. image:: https://readthedocs.org/projects/pysatmissions/badge/?version=main
          :target: http://pysatmissions.readthedocs.io/en/master/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/v0.2.0/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/v0.2.1/main
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatMissions.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatMissions
@@ -148,7 +148,7 @@ pysatMissions (pre-release)
          :target: https://coveralls.io/github/pysat/pysatMissions?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatmissions/badge/?version=develop
          :target: http://pysatmissions.readthedocs.io/en/develop/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/v0.2.0/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/v0.2.1/develop
 
 pysatModels (pre-release)
 -----------
