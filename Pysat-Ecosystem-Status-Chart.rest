@@ -200,14 +200,14 @@ pysatSeasons (pre-release)
      - Coveralls
      - ReadTheDocs
      - Commits
-   * - master
-     - .. image:: https://travis-ci.org/pysat/pysatSeasons.svg?branch=master
+   * - main
+     - .. image:: https://travis-ci.org/pysat/pysatSeasons.svg?branch=main
          :target: https://travis-ci.org/pysat/pysatSeasons
-     - .. image:: https://coveralls.io/repos/github/pysat/pysatSeasons/badge.svg?branch=master
-         :target: https://coveralls.io/github/pysat/pysatSeasons?branch=master
-     - .. image:: https://readthedocs.org/projects/pysatseasons/badge/?version=master
-         :target: http://pysatseasons.readthedocs.io/en/master/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.1/master
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatSeasons/badge.svg?branch=main
+         :target: https://coveralls.io/github/pysat/pysatSeasons?branch=main
+     - .. image:: https://readthedocs.org/projects/pysatseasons/badge/?version=main
+         :target: http://pysatseasons.readthedocs.io/en/main/
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.1/main
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatSeasons.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatSeasons
