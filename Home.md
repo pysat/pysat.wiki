@@ -4,6 +4,8 @@ Welcome to the pysat wiki!
 
 [Guidelines for Data Sets](https://github.com/pysat/pysat/wiki/Guidelines-for-Data-Sets)
 
+[Release Notes]()
+
 [Archive of pysat meeting notes](https://github.com/rstoneback/pysat/wiki/Meeting_Archive)
 
 [Proposed Reorganization](https://github.com/rstoneback/pysat/wiki/Proposed-Division-of-pysat-functions)
