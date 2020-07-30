@@ -23,7 +23,7 @@ pysat
          :target: https://coveralls.io/github/pysat/pysat?branch=master
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=master
          :target: http://pysat.readthedocs.io/en/master/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.2.1/master
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.2/master
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysat.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysat
@@ -31,7 +31,7 @@ pysat
          :target: https://coveralls.io/github/pysat/pysat?branch=develop
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=develop
          :target: http://pysat.readthedocs.io/en/develop/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.2.1/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.2/develop
    * - develop-3
      - .. image:: https://travis-ci.org/pysat/pysat.svg?branch=develop-3
          :target: https://travis-ci.org/pysat/pysat
@@ -39,7 +39,7 @@ pysat
          :target: https://coveralls.io/github/pysat/pysat?branch=develop-3
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=develop3
          :target: http://pysat.readthedocs.io/en/develop_3
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.2.1/develop-3
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.2/develop-3
 
 
 Interface Codes
