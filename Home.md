@@ -4,7 +4,7 @@ Welcome to the pysat wiki!
 
 [Guidelines for Data Sets](https://github.com/pysat/pysat/wiki/Guidelines-for-Data-Sets)
 
-[Release Notes]()
+[Release Checklist](https://github.com/pysat/pysat/wiki/Checklist-for-Release)
 
 [Archive of pysat meeting notes](https://github.com/rstoneback/pysat/wiki/Meeting_Archive)
 
