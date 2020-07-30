@@ -167,13 +167,13 @@ pysatModels (pre-release)
      - Travis CI
      - Coveralls
      - ReadTheDocs
-   * - master
+   * - main
      - .. image:: https://travis-ci.org/pysat/pysatModels.svg?branch=master
          :target: https://travis-ci.org/pysat/pysatModels
-     - .. image:: https://coveralls.io/repos/github/pysat/pysatModels/badge.svg?branch=master
-         :target: https://coveralls.io/github/pysat/pysatModels?branch=master
-     - .. image:: https://readthedocs.org/projects/pysatmodels/badge/?version=master
-         :target: http://pysatmodels.readthedocs.io/en/master/
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatModels/badge.svg?branch=main
+         :target: https://coveralls.io/github/pysat/pysatModels?branch=main
+     - .. image:: https://readthedocs.org/projects/pysatmodels/badge/?version=main
+         :target: http://pysatmodels.readthedocs.io/en/main/
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatModels.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatModels
@@ -237,11 +237,11 @@ pysatAMISR (pre-release)
      - Travis CI
      - Coveralls
      - ReadTheDocs
-   * - master
-     - .. image:: https://travis-ci.com/pysat/pysatAMISR.svg?branch=master
+   * - main
+     - .. image:: https://travis-ci.com/pysat/pysatAMISR.svg?branch=main
          :target: https://travis-ci.com/pysat/pysatAMISR
-     - .. image:: https://coveralls.io/repos/github/pysat/pysatAMISR/badge.svg?branch=master
-         :target: https://coveralls.io/github/pysat/pysatAMISR?branch=master
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatAMISR/badge.svg?branch=main
+         :target: https://coveralls.io/github/pysat/pysatAMISR?branch=main
      - .. image:: https://readthedocs.org/projects/pysatamisr/badge/?version=master
          :target: http://pysatamisr.readthedocs.io/en/master/
    * - develop
