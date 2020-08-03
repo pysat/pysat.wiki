@@ -38,7 +38,7 @@ pysat
      - .. image:: https://coveralls.io/repos/github/pysat/pysat/badge.svg?branch=develop-3
          :target: https://coveralls.io/github/pysat/pysat?branch=develop-3
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=develop3
-         :target: http://pysat.readthedocs.io/en/develop_3
+         :target: http://pysat.readthedocs.io/en/develop-3
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.2/develop-3
 
 
