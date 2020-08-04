@@ -62,13 +62,13 @@ pysatCDF
      - Travis CI
      - Coveralls
      - ReadTheDocs
-   * - master
-     - .. image:: https://travis-ci.org/pysat/pysatCDF.svg?branch=master
+   * - main
+     - .. image:: https://travis-ci.org/pysat/pysatCDF.svg?branch=main
          :target: https://travis-ci.org/pysat/pysatCDF
-     - .. image:: https://coveralls.io/repos/github/pysat/pysatCDF/badge.svg?branch=master
-         :target: https://coveralls.io/github/pysat/pysatCDF?branch=master
-     - .. image:: https://readthedocs.org/projects/pysatcdf/badge/?version=master
-         :target: http://pysatcdf.readthedocs.io/en/master/
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatCDF/badge.svg?branch=main
+         :target: https://coveralls.io/github/pysat/pysatCDF?branch=main
+     - .. image:: https://readthedocs.org/projects/pysatcdf/badge/?version=main
+         :target: http://pysatcdf.readthedocs.io/en/main/
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatCDF.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatCDF
