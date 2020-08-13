@@ -28,13 +28,13 @@ git filter-repo --path README.md --path guides/ --path tools/releases --force
 git branch -D main
 git checkout -b main
 git branch | grep -ve " main$" | xargs git branch -D
-
-6. Create new repository on github
-7. Link to new repo and push
+```
+7. Create new repository on github
+8. Link to new repo and push
 ```
 git remote add origin https://etc
 git push --
 ```
-8. Add basic structure for packaging, copy test_instruments.py
-9. Remove files from branch of pysat and test.
-10. Version at 0.0.1
+9. Add basic structure for packaging, copy test_instruments.py
+10. Remove files from branch of pysat and test.
+11. Version at 0.0.1
