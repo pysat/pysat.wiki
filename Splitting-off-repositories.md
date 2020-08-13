@@ -37,8 +37,8 @@ git push --
 ```
 9. Add basic structure for packaging, copy test_instruments.py
 10. Remove files from branch of pysat and test.
-11. Version at 0.0.1
-12. Make sure to update the apps!
+11. Make sure to update the apps!
 - Travis CI
 - Coveralls
 - Zenodo
+12. Version at 0.0.1
