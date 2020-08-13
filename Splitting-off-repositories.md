@@ -23,6 +23,12 @@ git remote rm origin
 ```
 git filter-repo --path README.md --path guides/ --path tools/releases --force
 ```
+6. Adjust local branches (delete main, rename newest branch as main, delete everything else)
+```
+git branch -D main
+git checkout -b main
+git branch | grep -ve " main$" | xargs git branch -D
+
 6. Create new repository on github
 7. Link to new repo and push
 ```
