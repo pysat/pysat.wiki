@@ -31,4 +31,4 @@ git push --
 ```
 8. Add basic structure for packaging, copy test_instruments.py
 9. Remove files from branch of pysat and test.
-10. Version at 0.1.0
+10. Version at 0.0.1
