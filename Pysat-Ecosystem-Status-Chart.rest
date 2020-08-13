@@ -252,6 +252,33 @@ pysatAMISR (pre-release)
      - .. image:: https://readthedocs.org/projects/pysatamisr/badge/?version=develop
          :target: http://pysatamisr.readthedocs.io/en/develop/
 
+pysatCDAAC (pre-release)
+---------------------------
+.. image:: https://img.shields.io/pypi/v/pysatCDAAC.svg?style=for-the-badge
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysatCDAAC
+.. image:: https://img.shields.io/github/issues-raw/pysat/pysatCDAAC?style=for-the-badge
+    :target: https://github.com/pysat/pysatCDAAC/issues
+.. image:: https://img.shields.io/github/issues-pr-raw/pysat/pysatCDAAC?style=for-the-badge
+    :target: https://github.com/pysat/pysatCDAAC/pulls
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - Travis CI
+     - Coveralls
+   * - main
+     - .. image:: https://travis-ci.org/pysat/pysatCDAAC.svg?branch=main
+         :target: https://travis-ci.org/pysat/pysatCDAAC
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatCDAAC/badge.svg?branch=main
+         :target: https://coveralls.io/github/pysat/pysatCDAAC?branch=main
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatCDAAC.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatCDAAC
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatCDAAC/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatCDAAC?branch=develop
+
 pysatMadrigal (pre-release)
 ---------------------------
 .. image:: https://img.shields.io/pypi/v/pysatMadrigal.svg?style=for-the-badge
@@ -286,4 +313,88 @@ pysatMadrigal (pre-release)
      - .. image:: https://readthedocs.org/projects/pysatmadrigal/badge/?version=develop
          :target: http://pysatmadrigal.readthedocs.io/en/develop/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/v0.0.3/develop
+
+pysatNASA (pre-release)
+---------------------------
+.. image:: https://img.shields.io/pypi/v/pysatNASA.svg?style=for-the-badge
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysatNASA
+.. image:: https://img.shields.io/github/issues-raw/pysat/pysatNASA?style=for-the-badge
+    :target: https://github.com/pysat/pysatNASA/issues
+.. image:: https://img.shields.io/github/issues-pr-raw/pysat/pysatNASA?style=for-the-badge
+    :target: https://github.com/pysat/pysatNASA/pulls
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - Travis CI
+     - Coveralls
+   * - main
+     - .. image:: https://travis-ci.org/pysat/pysatNASA.svg?branch=main
+         :target: https://travis-ci.org/pysat/pysatNASA
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatNASA/badge.svg?branch=main
+         :target: https://coveralls.io/github/pysat/pysatNASA?branch=main
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatNASA.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatNASA
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatNASA/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatNASA?branch=develop
+
+pysatSpaceWeather (pre-release)
+---------------------------
+.. image:: https://img.shields.io/pypi/v/pysatSpaceWeather.svg?style=for-the-badge
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysatSpaceWeather
+.. image:: https://img.shields.io/github/issues-raw/pysat/pysatSpaceWeather?style=for-the-badge
+    :target: https://github.com/pysat/pysatSpaceWeather/issues
+.. image:: https://img.shields.io/github/issues-pr-raw/pysat/pysatSpaceWeather?style=for-the-badge
+    :target: https://github.com/pysat/pysatSpaceWeather/pulls
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - Travis CI
+     - Coveralls
+   * - main
+     - .. image:: https://travis-ci.org/pysat/pysatSpaceWeather.svg?branch=main
+         :target: https://travis-ci.org/pysat/pysatSpaceWeather
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatSpaceWeather/badge.svg?branch=main
+         :target: https://coveralls.io/github/pysat/pysatSpaceWeather?branch=main
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatSpaceWeather.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatSpaceWeather
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatSpaceWeather/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatSpaceWeather?branch=develop
+
+Development Area
+================
+
+pysatIncubator (pre-release)
+---------------------------
+.. image:: https://img.shields.io/pypi/v/pysatIncubator.svg?style=for-the-badge
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysatIncubator
+.. image:: https://img.shields.io/github/issues-raw/pysat/pysatIncubator?style=for-the-badge
+    :target: https://github.com/pysat/pysatCDAAC/issues
+.. image:: https://img.shields.io/github/issues-pr-raw/pysat/pysatIncubator?style=for-the-badge
+    :target: https://github.com/pysat/pysatIncubator/pulls
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - Travis CI
+     - Coveralls
+   * - main
+     - .. image:: https://travis-ci.org/pysat/pysatIncubator.svg?branch=main
+         :target: https://travis-ci.org/pysat/pysatIncubator
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatIncubator/badge.svg?branch=main
+         :target: https://coveralls.io/github/pysat/pysatIncubator?branch=main
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatIncubator.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatIncubator
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatIncubator/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatIncubator?branch=develop
 
