@@ -207,7 +207,7 @@ pysatSeasons (pre-release)
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=main
      - .. image:: https://readthedocs.org/projects/pysatseasons/badge/?version=main
          :target: http://pysatseasons.readthedocs.io/en/main/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.1/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.2/main
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatSeasons.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatSeasons
@@ -215,7 +215,7 @@ pysatSeasons (pre-release)
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatseasons/badge/?version=develop
          :target: http://pysatseasons.readthedocs.io/en/develop/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.1/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.2/develop
 
 Instrument Libraries
 ====================
@@ -280,7 +280,7 @@ pysatCDAAC (pre-release)
          :target: https://travis-ci.org/pysat/pysatCDAAC
      - .. image:: https://coveralls.io/repos/github/pysat/pysatCDAAC/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatCDAAC?branch=develop
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/v0.0.1/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/v0.0.1/develop
 
 pysatMadrigal (pre-release)
 ---------------------------
@@ -333,16 +333,19 @@ pysatNASA (pre-release)
    * - branch
      - Travis CI
      - Coveralls
+     - Commits
    * - main
      - .. image:: https://travis-ci.org/pysat/pysatNASA.svg?branch=main
          :target: https://travis-ci.org/pysat/pysatNASA
      - .. image:: https://coveralls.io/repos/github/pysat/pysatNASA/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatNASA?branch=main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatnasa/v0.0.1/main
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatNASA.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatNASA
      - .. image:: https://coveralls.io/repos/github/pysat/pysatNASA/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatNASA?branch=develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatnasa/v0.0.1/develop
 
 pysatSpaceWeather (pre-release)
 ---------------------------
@@ -360,16 +363,19 @@ pysatSpaceWeather (pre-release)
    * - branch
      - Travis CI
      - Coveralls
+     - Commits
    * - main
      - .. image:: https://travis-ci.org/pysat/pysatSpaceWeather.svg?branch=main
          :target: https://travis-ci.org/pysat/pysatSpaceWeather
      - .. image:: https://coveralls.io/repos/github/pysat/pysatSpaceWeather/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatSpaceWeather?branch=main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatspaceweather/v0.0.1/main
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatSpaceWeather.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatSpaceWeather
      - .. image:: https://coveralls.io/repos/github/pysat/pysatSpaceWeather/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatSpaceWeather?branch=develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatspaceweather/v0.0.1/develop
 
 Development Area
 ================
@@ -390,14 +396,17 @@ pysatIncubator (pre-release)
    * - branch
      - Travis CI
      - Coveralls
+     - Commits
    * - main
      - .. image:: https://travis-ci.org/pysat/pysatIncubator.svg?branch=main
          :target: https://travis-ci.org/pysat/pysatIncubator
      - .. image:: https://coveralls.io/repos/github/pysat/pysatIncubator/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatIncubator?branch=main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatincubator/v0.0.1/main
    * - develop
      - .. image:: https://travis-ci.org/pysat/pysatIncubator.svg?branch=develop
          :target: https://travis-ci.org/pysat/pysatIncubator
      - .. image:: https://coveralls.io/repos/github/pysat/pysatIncubator/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatIncubator?branch=develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatincubator/v0.0.1/develop
 
