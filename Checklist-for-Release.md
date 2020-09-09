@@ -11,9 +11,11 @@ The following tasks need to be performed before transitioning code in the develo
 9. Create a wiki page with the release text (name, summary of changes, changelog, etc.) and ensure items are consistent with Zenodo information
 10. A Release Candidate may not be merged into main branch and released until all principal developers agree
 11. Once merged:
+
   A. Verify that ReadTheDocs documentation has the most recent updates and is appropriate
   B. Verify that the Zenodo DOI is correct and all labels are appropriate
   C. From `main`, create a distribution using `python setup.py sdist`
   D. Create a GitHub release using the name `vX.X.X` where X.X.X is the version number and the describtion is the text from task (8)
+
 12. Merge `main` back into `develop`
 13. Email developers that a release has been created and updated
