@@ -1,8 +1,8 @@
 The following tasks need to be performed before transitioning code in the develop towards public release.
 
-1. Create a pull request for creating a Release Candidate (RC) from develop
+1. Create a Release Candidate (RC) branch from develop
 2. Update the version number
-3. Verify and update Zenodo information in zeondo.json (update location when file is there)
+3. Verify and update Zenodo information in .zeondo.json
 4. Ensure that all tests are run: unit tests and doctests
 5. From the RC branch, create a distribution using `python setup.py sdist`
 6. Upload the test distribution to the testPyPi server
@@ -17,3 +17,12 @@ The following tasks need to be performed before transitioning code in the develo
     * Create a GitHub release using the name `vX.X.X` where X.X.X is the version number and the describtion is the text from task (8)
 12. Merge `main` back into `develop`
 13. Email developers that a release has been created and updated
+
+For RC Pull Request, replace `- [ ] Make sure you are merging into the ``develop`` (not ``master``) branch` in PR checklist with:
+- [ ] Update the version number
+- [ ] Verify and update Zenodo information in .zeondo.json
+- [ ] doc tests pass locally
+- [ ] Upload the test distribution to the testPyPi server
+- [ ] Contacted developers and users about developers the future release
+- [ ] Performed integration tests with downstream packages (include list of these packages)
+- [ ] Create a wiki page with the release text (put link here)
