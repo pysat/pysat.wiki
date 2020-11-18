@@ -2,7 +2,7 @@ The following tasks need to be performed before transitioning code in the develo
 
 1. Create a Release Candidate (RC) branch from develop
 2. Update the version number
-3. Verify and update Zenodo information in .zeondo.json
+3. Verify and update Zenodo information in .zenodo.json
 4. Ensure that all tests are run: unit tests and doctests
 5. From the RC branch, create a distribution using `python setup.py sdist`
 6. Upload the test distribution to the testPyPi server
