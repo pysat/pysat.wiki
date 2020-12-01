@@ -18,7 +18,7 @@ The following tasks need to be performed before transitioning code in the develo
 12. Merge `main` back into `develop`
 13. Email developers that a release has been created and updated
 
-For RC Pull Request, replace `- [ ] Make sure you are merging into the ``develop`` (not ``master``) branch` in PR checklist with:
+For RC Pull Request, replace `- [ ] Make sure you are merging into the ``develop`` (not ``main``) branch` in PR checklist with:
 - [ ] Update the version number
 - [ ] Verify and update Zenodo information in .zeondo.json
 - [ ] doc tests pass locally
