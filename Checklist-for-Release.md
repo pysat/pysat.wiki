@@ -26,3 +26,4 @@ For RC Pull Request, replace `- [ ] Make sure you are merging into the ``develop
 - [ ] Contacted developers and users about the future release
 - [ ] Performed integration tests with downstream packages (include list of these packages)
 - [ ] Create a wiki page with the release text (put link here)
+- [ ] After approval, confirm all changes from the RC pull are listed in the wiki release text.
