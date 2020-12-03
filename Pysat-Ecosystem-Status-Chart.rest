@@ -17,29 +17,29 @@ pysat
      - ReadTheDocs
      - Commits
    * - main
-     - .. image:: https://travis-ci.org/pysat/pysat.svg?branch=main
-         :target: https://travis-ci.org/pysat/pysat
+     - .. image:: https://travis-ci.com/pysat/pysat.svg?branch=main
+         :target: https://travis-ci.com/pysat/pysat
      - .. image:: https://coveralls.io/repos/github/pysat/pysat/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysat?branch=main
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=main
          :target: http://pysat.readthedocs.io/en/main/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.2.1/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.2.2/main
    * - develop
-     - .. image:: https://travis-ci.org/pysat/pysat.svg?branch=develop
-         :target: https://travis-ci.org/pysat/pysat
+     - .. image:: https://travis-ci.com/pysat/pysat.svg?branch=develop
+         :target: https://travis-ci.com/pysat/pysat
      - .. image:: https://coveralls.io/repos/github/pysat/pysat/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysat?branch=develop
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=develop
          :target: http://pysat.readthedocs.io/en/develop/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.2.1/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.2.2/develop
    * - develop-3
-     - .. image:: https://travis-ci.org/pysat/pysat.svg?branch=develop-3
-         :target: https://travis-ci.org/pysat/pysat
+     - .. image:: https://travis-ci.com/pysat/pysat.svg?branch=develop-3
+         :target: https://travis-ci.com/pysat/pysat
      - .. image:: https://coveralls.io/repos/github/pysat/pysat/badge.svg?branch=develop-3
          :target: https://coveralls.io/github/pysat/pysat?branch=develop-3
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=develop-3
          :target: http://pysat.readthedocs.io/en/develop-3
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.2.1/develop-3
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.2.2/develop-3
 
 
 Interface Codes
@@ -134,8 +134,8 @@ pysatMissions (pre-release)
      - ReadTheDocs
      - Commits
    * - main
-     - .. image:: https://travis-ci.org/pysat/pysatMissions.svg?branch=main
-         :target: https://travis-ci.org/pysat/pysatMissions
+     - .. image:: https://travis-ci.com/pysat/pysatMissions.svg?branch=main
+         :target: https://travis-ci.com/pysat/pysatMissions
      - .. image:: https://coveralls.io/repos/github/pysat/pysatMissions/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatMissions?branch=main
      - .. image:: https://readthedocs.org/projects/pysatmissions/badge/?version=main
@@ -168,15 +168,15 @@ pysatModels (pre-release)
      - Coveralls
      - ReadTheDocs
    * - main
-     - .. image:: https://travis-ci.org/pysat/pysatModels.svg?branch=master
-         :target: https://travis-ci.org/pysat/pysatModels
+     - .. image:: https://travis-ci.com/pysat/pysatModels.svg?branch=master
+         :target: https://travis-ci.com/pysat/pysatModels
      - .. image:: https://coveralls.io/repos/github/pysat/pysatModels/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatModels?branch=main
      - .. image:: https://readthedocs.org/projects/pysatmodels/badge/?version=main
          :target: http://pysatmodels.readthedocs.io/en/main/
    * - develop
-     - .. image:: https://travis-ci.org/pysat/pysatModels.svg?branch=develop
-         :target: https://travis-ci.org/pysat/pysatModels
+     - .. image:: https://travis-ci.com/pysat/pysatModels.svg?branch=develop
+         :target: https://travis-ci.com/pysat/pysatModels
      - .. image:: https://coveralls.io/repos/github/pysat/pysatModels/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatModels?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatmodels/badge/?version=develop
@@ -201,16 +201,16 @@ pysatSeasons (pre-release)
      - ReadTheDocs
      - Commits
    * - main
-     - .. image:: https://travis-ci.org/pysat/pysatSeasons.svg?branch=main
-         :target: https://travis-ci.org/pysat/pysatSeasons
+     - .. image:: https://travis-ci.com/pysat/pysatSeasons.svg?branch=main
+         :target: https://travis-ci.com/pysat/pysatSeasons
      - .. image:: https://coveralls.io/repos/github/pysat/pysatSeasons/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=main
      - .. image:: https://readthedocs.org/projects/pysatseasons/badge/?version=main
          :target: http://pysatseasons.readthedocs.io/en/main/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.2/main
    * - develop
-     - .. image:: https://travis-ci.org/pysat/pysatSeasons.svg?branch=develop
-         :target: https://travis-ci.org/pysat/pysatSeasons
+     - .. image:: https://travis-ci.com/pysat/pysatSeasons.svg?branch=develop
+         :target: https://travis-ci.com/pysat/pysatSeasons
      - .. image:: https://coveralls.io/repos/github/pysat/pysatSeasons/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatseasons/badge/?version=develop
@@ -270,14 +270,14 @@ pysatCDAAC (pre-release)
      - Coveralls
      - Commits
    * - main
-     - .. image:: https://travis-ci.org/pysat/pysatCDAAC.svg?branch=main
-         :target: https://travis-ci.org/pysat/pysatCDAAC
+     - .. image:: https://travis-ci.com/pysat/pysatCDAAC.svg?branch=main
+         :target: https://travis-ci.com/pysat/pysatCDAAC
      - .. image:: https://coveralls.io/repos/github/pysat/pysatCDAAC/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatCDAAC?branch=main
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/v0.0.1/main
    * - develop
-     - .. image:: https://travis-ci.org/pysat/pysatCDAAC.svg?branch=develop
-         :target: https://travis-ci.org/pysat/pysatCDAAC
+     - .. image:: https://travis-ci.com/pysat/pysatCDAAC.svg?branch=develop
+         :target: https://travis-ci.com/pysat/pysatCDAAC
      - .. image:: https://coveralls.io/repos/github/pysat/pysatCDAAC/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatCDAAC?branch=develop
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/v0.0.1/develop
@@ -301,16 +301,16 @@ pysatMadrigal (pre-release)
      - ReadTheDocs
      - Commits
    * - main
-     - .. image:: https://travis-ci.org/pysat/pysatMadrigal.svg?branch=main
-         :target: https://travis-ci.org/pysat/pysatMadrigal
+     - .. image:: https://travis-ci.com/pysat/pysatMadrigal.svg?branch=main
+         :target: https://travis-ci.com/pysat/pysatMadrigal
      - .. image:: https://coveralls.io/repos/github/pysat/pysatMadrigal/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=main
      - .. image:: https://readthedocs.org/projects/pysatmadrigal/badge/?version=main
          :target: http://pysatmadrigal.readthedocs.io/en/master/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/v0.0.3/main
    * - develop
-     - .. image:: https://travis-ci.org/pysat/pysatMadrigal.svg?branch=develop
-         :target: https://travis-ci.org/pysat/pysatMadrigal
+     - .. image:: https://travis-ci.com/pysat/pysatMadrigal.svg?branch=develop
+         :target: https://travis-ci.com/pysat/pysatMadrigal
      - .. image:: https://coveralls.io/repos/github/pysat/pysatMadrigal/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatmadrigal/badge/?version=develop
@@ -335,14 +335,14 @@ pysatNASA (pre-release)
      - Coveralls
      - Commits
    * - main
-     - .. image:: https://travis-ci.org/pysat/pysatNASA.svg?branch=main
-         :target: https://travis-ci.org/pysat/pysatNASA
+     - .. image:: https://travis-ci.com/pysat/pysatNASA.svg?branch=main
+         :target: https://travis-ci.com/pysat/pysatNASA
      - .. image:: https://coveralls.io/repos/github/pysat/pysatNASA/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatNASA?branch=main
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatnasa/v0.0.1/main
    * - develop
-     - .. image:: https://travis-ci.org/pysat/pysatNASA.svg?branch=develop
-         :target: https://travis-ci.org/pysat/pysatNASA
+     - .. image:: https://travis-ci.com/pysat/pysatNASA.svg?branch=develop
+         :target: https://travis-ci.com/pysat/pysatNASA
      - .. image:: https://coveralls.io/repos/github/pysat/pysatNASA/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatNASA?branch=develop
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatnasa/v0.0.1/develop
@@ -365,14 +365,14 @@ pysatSpaceWeather (pre-release)
      - Coveralls
      - Commits
    * - main
-     - .. image:: https://travis-ci.org/pysat/pysatSpaceWeather.svg?branch=main
-         :target: https://travis-ci.org/pysat/pysatSpaceWeather
+     - .. image:: https://travis-ci.com/pysat/pysatSpaceWeather.svg?branch=main
+         :target: https://travis-ci.com/pysat/pysatSpaceWeather
      - .. image:: https://coveralls.io/repos/github/pysat/pysatSpaceWeather/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatSpaceWeather?branch=main
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatspaceweather/v0.0.1/main
    * - develop
-     - .. image:: https://travis-ci.org/pysat/pysatSpaceWeather.svg?branch=develop
-         :target: https://travis-ci.org/pysat/pysatSpaceWeather
+     - .. image:: https://travis-ci.com/pysat/pysatSpaceWeather.svg?branch=develop
+         :target: https://travis-ci.com/pysat/pysatSpaceWeather
      - .. image:: https://coveralls.io/repos/github/pysat/pysatSpaceWeather/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatSpaceWeather?branch=develop
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatspaceweather/v0.0.1/develop
@@ -398,14 +398,14 @@ pysatIncubator (pre-release)
      - Coveralls
      - Commits
    * - main
-     - .. image:: https://travis-ci.org/pysat/pysatIncubator.svg?branch=main
-         :target: https://travis-ci.org/pysat/pysatIncubator
+     - .. image:: https://travis-ci.com/pysat/pysatIncubator.svg?branch=main
+         :target: https://travis-ci.com/pysat/pysatIncubator
      - .. image:: https://coveralls.io/repos/github/pysat/pysatIncubator/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatIncubator?branch=main
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatincubator/v0.0.1/main
    * - develop
-     - .. image:: https://travis-ci.org/pysat/pysatIncubator.svg?branch=develop
-         :target: https://travis-ci.org/pysat/pysatIncubator
+     - .. image:: https://travis-ci.com/pysat/pysatIncubator.svg?branch=develop
+         :target: https://travis-ci.com/pysat/pysatIncubator
      - .. image:: https://coveralls.io/repos/github/pysat/pysatIncubator/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatIncubator?branch=develop
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatincubator/v0.0.1/develop
