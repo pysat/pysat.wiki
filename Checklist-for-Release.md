@@ -22,6 +22,7 @@ For RC Pull Request, replace `- [ ] Make sure you are merging into the ``develop
 - [ ] Update the version number
 - [ ] Verify and update Zenodo information in .zeondo.json
 - [ ] doc tests pass locally
+- [ ] activate this branch on readthedocs (include link here)
 - [ ] Upload the test distribution to the testPyPi server
 - [ ] Contacted developers and users about the future release
 - [ ] Performed integration tests with downstream packages (include list of these packages)
