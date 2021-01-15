@@ -13,7 +13,8 @@ The following tasks need to be performed before transitioning code in the develo
 11. Once merged:
     * Verify that ReadTheDocs documentation has the most recent updates and is appropriate
     * Verify that the Zenodo DOI is correct and all labels are appropriate
-    * From `main`, create a distribution using `python setup.py sdist`
+    * From `main`, remove your current `dist` directory (if present) and create a distribution using `python setup.py sdist`
+    * Upload the distribution to PyPi using twine: `python -m twine upload dist/*`
     * Create a GitHub release using the name `vX.X.X` where X.X.X is the version number and the describtion is the text from task (8)
 12. Merge `main` back into `develop`
 13. Email developers that a release has been created and updated
