@@ -386,7 +386,7 @@ pysatIncubator (pre-release)
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysatIncubator
 .. image:: https://img.shields.io/github/issues-raw/pysat/pysatIncubator?style=for-the-badge
-    :target: https://github.com/pysat/pysatCDAAC/issues
+    :target: https://github.com/pysat/pysatIncubator/issues
 .. image:: https://img.shields.io/github/issues-pr-raw/pysat/pysatIncubator?style=for-the-badge
     :target: https://github.com/pysat/pysatIncubator/pulls
 
