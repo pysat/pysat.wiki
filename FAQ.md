@@ -23,9 +23,11 @@ A. If a data set is not in the current list of instruments or on the develop
    https://github.com/pysat/pysat/blob/main/CONTRIBUTING.md
 
 **Q.  My question isn't listed here :(**
+
 A. Add it to the wiki FAQ: (here!), join
    the pysat slack channel, or email the development team at
    pysat.developers@gmail.com.
 
 **Q. Your question here**
+
 A. And an answer will eventually go here.
