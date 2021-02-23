@@ -20,6 +20,8 @@ The following tasks need to be performed before transitioning code in the develo
 13. Email developers that a release has been created and updated
 
 For RC Pull Request, replace `- [ ] Make sure you are merging into the ``develop`` (not ``main``) branch` in PR checklist with:
+
+```
 - [ ] Update the version number
 - [ ] Verify and update Zenodo information in .zeondo.json
 - [ ] doc tests pass locally
@@ -29,3 +31,4 @@ For RC Pull Request, replace `- [ ] Make sure you are merging into the ``develop
 - [ ] Performed integration tests with downstream packages (include list of these packages)
 - [ ] Create a wiki page with the release text (put link here)
 - [ ] After approval, confirm all changes from the RC pull are listed in the wiki release text.
+```
