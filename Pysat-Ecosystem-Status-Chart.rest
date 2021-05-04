@@ -142,8 +142,8 @@ pysatMissions (pre-release)
          :target: http://pysatmissions.readthedocs.io/en/main/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/v0.2.1/main
    * - develop
-     - .. image:: https://travis-ci.org/pysat/pysatMissions.svg?branch=develop
-         :target: https://travis-ci.org/pysat/pysatMissions
+     - .. image:: https://github.com/pysat/pysatMissions/actions/workflows/main.yml/badge.svg?branch=develop
+         :target: https://github.com/pysat/pysatMissions/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatMissions/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatMissions?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatmissions/badge/?version=develop
@@ -168,15 +168,15 @@ pysatModels (pre-release)
      - Coveralls
      - ReadTheDocs
    * - main
-     - .. image:: https://travis-ci.com/pysat/pysatModels.svg?branch=master
+     - .. image:: https://travis-ci.com/pysat/pysatModels.svg?branch=main
          :target: https://travis-ci.com/pysat/pysatModels
      - .. image:: https://coveralls.io/repos/github/pysat/pysatModels/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatModels?branch=main
      - .. image:: https://readthedocs.org/projects/pysatmodels/badge/?version=main
          :target: http://pysatmodels.readthedocs.io/en/main/
    * - develop
-     - .. image:: https://travis-ci.com/pysat/pysatModels.svg?branch=develop
-         :target: https://travis-ci.com/pysat/pysatModels
+     - .. image:: https://github.com/pysat/pysatModels/actions/workflows/main.yml/badge.svg?branch=develop
+         :target: https://github.com/pysat/pysatModels/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatModels/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatModels?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatmodels/badge/?version=develop
@@ -276,8 +276,8 @@ pysatCDAAC (pre-release)
          :target: https://coveralls.io/github/pysat/pysatCDAAC?branch=main
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/v0.0.1/main
    * - develop
-     - .. image:: https://travis-ci.com/pysat/pysatCDAAC.svg?branch=develop
-         :target: https://travis-ci.com/pysat/pysatCDAAC
+     - .. image:: https://github.com/pysat/pysatCDAAC/actions/workflows/main.yml/badge.svg?branch=develop
+         :target: https://github.com/pysat/pysatCDAAC/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatCDAAC/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatCDAAC?branch=develop
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/v0.0.1/develop
@@ -309,8 +309,8 @@ pysatMadrigal (pre-release)
          :target: http://pysatmadrigal.readthedocs.io/en/master/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/v0.0.3/main
    * - develop
-     - .. image:: https://travis-ci.com/pysat/pysatMadrigal.svg?branch=develop
-         :target: https://travis-ci.com/pysat/pysatMadrigal
+     - .. image:: https://github.com/pysat/pysatMadrigal/actions/workflows/main.yml/badge.svg?branch=develop
+         :target: https://github.com/pysat/pysatMadrigal/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatMadrigal/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatmadrigal/badge/?version=develop
