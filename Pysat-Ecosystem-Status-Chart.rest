@@ -309,8 +309,8 @@ pysatMadrigal (pre-release)
          :target: http://pysatmadrigal.readthedocs.io/en/master/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/v0.0.3/main
    * - develop
-     - .. image:: https://github.com/pysat/pysatMadrigal/actions/workflows/main.yml/badge.svg?branch=develop
-         :target: https://github.com/pysat/pysatMadrigal/actions/workflows/main.yml
+     - .. image:: https://travis-ci.com/pysat/pysatmadrigal.svg?branch=develop
+         :target: https://travis-ci.com/pysat/pysatmadrigal
      - .. image:: https://coveralls.io/repos/github/pysat/pysatMadrigal/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatmadrigal/badge/?version=develop
