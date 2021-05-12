@@ -25,8 +25,8 @@ pysat
          :target: http://pysat.readthedocs.io/en/main/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v3.0.0/main
    * - develop
-     - .. image:: https://travis-ci.com/pysat/pysat.svg?branch=develop
-         :target: https://travis-ci.com/pysat/pysat
+     - .. image:: https://github.com/pysat/pysat/actions/workflows/main.yml/badge.svg?branch=develop
+         :target: https://github.com/pysat/pysat/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysat/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysat?branch=develop
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=develop
