@@ -12,7 +12,7 @@ pysat
    :header-rows: 1
 
    * - branch
-     - Travis CI
+     - CI
      - Coveralls
      - ReadTheDocs
      - Commits
@@ -59,7 +59,7 @@ pysatCDF
    :header-rows: 1
 
    * - branch
-     - Travis CI
+     - CI
      - Coveralls
      - ReadTheDocs
    * - main
@@ -91,7 +91,7 @@ pysatKamodo (pre-release)
    :header-rows: 1
 
    * - branch
-     - Travis CI
+     - CI
      - Coveralls
      - ReadTheDocs
    * - master
@@ -129,7 +129,7 @@ pysatMissions (pre-release)
    :header-rows: 1
 
    * - branch
-     - Travis CI
+     - CI
      - Coveralls
      - ReadTheDocs
      - Commits
@@ -164,7 +164,7 @@ pysatModels (pre-release)
    :header-rows: 1
 
    * - branch
-     - Travis CI
+     - CI
      - Coveralls
      - ReadTheDocs
    * - main
@@ -196,7 +196,7 @@ pysatSeasons (pre-release)
    :header-rows: 1
 
    * - branch
-     - Travis CI
+     - CI
      - Coveralls
      - ReadTheDocs
      - Commits
@@ -209,8 +209,8 @@ pysatSeasons (pre-release)
          :target: http://pysatseasons.readthedocs.io/en/main/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.2/main
    * - develop
-     - .. image:: https://travis-ci.com/pysat/pysatSeasons.svg?branch=develop
-         :target: https://travis-ci.com/pysat/pysatSeasons
+     - .. image:: https://github.com/pysat/pysatSeasons/actions/workflows/main.yml/badge.svg?branch=develop
+         :target: https://github.com/pysat/pysatSeasons/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatSeasons/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatseasons/badge/?version=develop
@@ -234,7 +234,7 @@ pysatAMISR (pre-release)
    :header-rows: 1
 
    * - branch
-     - Travis CI
+     - CI
      - Coveralls
      - ReadTheDocs
    * - main
@@ -266,7 +266,7 @@ pysatCDAAC (pre-release)
    :header-rows: 1
 
    * - branch
-     - Travis CI
+     - CI
      - Coveralls
      - Commits
    * - main
@@ -296,7 +296,7 @@ pysatMadrigal (pre-release)
    :header-rows: 1
 
    * - branch
-     - Travis CI
+     - CI
      - Coveralls
      - ReadTheDocs
      - Commits
@@ -395,7 +395,7 @@ pysatIncubator (pre-release)
    :header-rows: 1
 
    * - branch
-     - Travis CI
+     - CI
      - Coveralls
      - Commits
    * - main
@@ -405,8 +405,8 @@ pysatIncubator (pre-release)
          :target: https://coveralls.io/github/pysat/pysatIncubator?branch=main
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatincubator/v0.0.1/main
    * - develop
-     - .. image:: https://travis-ci.com/pysat/pysatIncubator.svg?branch=develop
-         :target: https://travis-ci.com/pysat/pysatIncubator
+     - .. image:: https://github.com/pysat/pysatIncubator/actions/workflows/main.yml/badge.svg?branch=develop
+         :target: https://github.com/pysat/pysatIncubator/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatIncubator/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatIncubator?branch=develop
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatincubator/v0.0.1/develop
