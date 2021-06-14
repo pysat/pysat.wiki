@@ -201,13 +201,13 @@ pysatSeasons (pre-release)
      - ReadTheDocs
      - Commits
    * - main
-     - .. image:: https://travis-ci.com/pysat/pysatSeasons.svg?branch=main
-         :target: https://travis-ci.com/pysat/pysatSeasons
+     - .. image:: https://github.com/pysat/pysatSeasons/actions/workflows/main.yml/badge.svg?branch=main
+         :target: https://github.com/pysat/pysatSeasons/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatSeasons/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=main
      - .. image:: https://readthedocs.org/projects/pysatseasons/badge/?version=main
          :target: http://pysatseasons.readthedocs.io/en/main/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.2/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.3/main
    * - develop
      - .. image:: https://github.com/pysat/pysatSeasons/actions/workflows/main.yml/badge.svg?branch=develop
          :target: https://github.com/pysat/pysatSeasons/actions/workflows/main.yml
@@ -215,7 +215,7 @@ pysatSeasons (pre-release)
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatseasons/badge/?version=develop
          :target: http://pysatseasons.readthedocs.io/en/develop/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.2/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.3/develop
 
 Instrument Libraries
 ====================
