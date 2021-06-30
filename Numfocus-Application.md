@@ -24,26 +24,41 @@ Why do you want your project to join NumFOCUS? This question is required. *
  - The founder and lead developer is also leaving a tenure-track position to start a sole proprietorship. A planned proposal to the NSF, along with the pythonHeliophysics community, but led by pysat, is not currently possible without an associated non-profit entity capable of submitting NSF proposals.
  - While integration with the larger Numfocus community has been intended for several years, the previous pysat v2.x series contained all of the data sources and analysis tools within a single monolithic package. The transition to v3.0 has focused on making community adoption and use a priority. 
 
-Are you applying for Fiscal Sponsorship or Affiliation?This question is required. *
+Are you applying for Fiscal Sponsorship or Affiliation? This question is required. *
 For more information, see https://numfocus.org/projects-overview
+ - Fiscal Sponsorship
 
-How does your project relate to or integrate with the existing ecosystem of NumFOCUS tools?This question is required. *
+How does your project relate to or integrate with the existing ecosystem of NumFOCUS tools? This question is required. *
+ - Uses numpy, scipy, pandas, xarray.
+ - pysat incubated within the near-Earth space environment and direct work on satellite missions. Comes from a scientific group not currently represented by Astropy and Sunpy.
 
-Describe how your project furthers the NumFOCUS mission:This question is required. *
+Describe how your project furthers the NumFOCUS mission: This question is required. *
 https://numfocus.org/community/mission
 
-How many active contributors does your project currently have?This question is required. *
+ - pysat directly promotes the open development of software used when processing scientific measurements that form the basis of many publications. This ethos expressed in pysat publication. Cover article in top journal. Helped establish the publication of software as science. 
+
+How many active contributors does your project currently have? This question is required. *
+ - Four
 
 Any comments you’d like to make on the number of your active contributors:
+ - Contributions distributed across pysat itself as well as the penumbra of packages that provide pysat with data sources, or those that use pysat as an Instrument independent analysis tool.
 
-What is your project doing to attract and/or mentor new contributors and maintainers?This question is required. *
+What is your project doing to attract and/or mentor new contributors and maintainers? This question is required. *
+ - Snakes on a Spaceship, annual session part of CEDAR. Founded by the pysat team.
+ - One pysat member on session committee already replaced with a non-pysat developer.
+ - Seat just vacated with an open call made at last session (any takers?)
+ - 
 
 Where do you host conversations about project development and governance (e.g. mailing lists, forums, etc.), and how many participants do you have?
+ - GitHub wiki used to store meeting information and notes
+ - Slack channel
+ - ???
 
 What license(s) does your project currently use? This question is required. *
+ - BSD 3-Clause "New" or "Revised" License
 
 Does your project have a contributor Code of Conduct? This question is required. *
-Yes.
+ - Yes.
 
 Projects must adopt the NumFOCUS Code of Conduct or one similar in spirit. Please tell us how you plan to meet this requirement:
 https://numfocus.org/code-of-conduct
