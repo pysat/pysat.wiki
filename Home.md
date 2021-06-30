@@ -1,5 +1,7 @@
 Welcome to the pysat wiki!
 
+[Ecosystem Status Chart](https://github.com/pysat/pysat/wiki/Pysat-Ecosystem-Status-Chart)
+
 [Frequently Asked Questions](https://github.com/rstoneback/pysat/wiki/FAQ)
 
 [Guidelines for Data Sets](https://github.com/pysat/pysat/wiki/Guidelines-for-Data-Sets)
@@ -12,4 +14,3 @@ Welcome to the pysat wiki!
 
 [Splitting off repositories](https://github.com/pysat/pysat/wiki/Splitting-off-repositories)
 
-[Status Chart](https://github.com/pysat/pysat/wiki/Pysat-Ecosystem-Status-Chart)
