@@ -51,7 +51,7 @@ What is your project doing to attract and/or mentor new contributors and maintai
 
 Where do you host conversations about project development and governance (e.g. mailing lists, forums, etc.), and how many participants do you have?
  - GitHub wiki used to store meeting information and notes
- - Slack channel
+ - Slack channel, ours isn't really public at the moment since it isn't a simple as clicking a checkbox somewhere.
  - ???
 
 What license(s) does your project currently use? This question is required. *
@@ -64,6 +64,7 @@ Projects must adopt the NumFOCUS Code of Conduct or one similar in spirit. Pleas
 https://numfocus.org/code-of-conduct
 
 Your Name (First & Last): This question is required. *
+Russell Stoneback
 
 Your Email: This question is required. *
 
