@@ -10,24 +10,29 @@ Your project's website:
 (if applicable)
 
 Please provide a summary description of your project in a few sentences: This question is required. *
+
  - pysat is designed to make working with a variety of datasets easy by abstracting away all of the tedious file, data handling, and processing issues. While incubated in a space science environment, pysat is capable of interacting with the world's data. Further, pysat is capable of creating a functional metapackage from an almost arbitrary grouping of subpackages by functioning as a nexus, enabling high-level functionality from packages developed with no specific cross integration in mind.  
 
 Does your project have a logo? This question is required. *
+
  - Yes.
 
 Your project's Twitter handle or other social media handles/urls:
 (if applicable)
 
 Why do you want your project to join NumFOCUS? This question is required. *
+
  - pysat is currently part of the pythonHelioPhysics community, along with SunPy, with a focus on heliophysics space science. pysat includes space science as a primary data mission but is capable of operating within a larger data community. An association with Numfocus would help pysat achieve its mission of making loading, processing, and analyzing the world's data easier.
  - The founder and lead developer is also leaving a tenure-track position to start a sole proprietorship. A planned proposal to the NSF, along with the pythonHeliophysics community, but led by pysat, is not currently possible without an associated non-profit entity capable of submitting NSF proposals.
  - While integration with the larger Numfocus community has been intended for several years, the previous pysat v2.x series contained all of the data sources and analysis tools within a single monolithic package. The transition to v3.0 has focused on making community adoption and use a priority. 
 
 Are you applying for Fiscal Sponsorship or Affiliation? This question is required. *
 For more information, see https://numfocus.org/projects-overview
+
  - Fiscal Sponsorship
 
 How does your project relate to or integrate with the existing ecosystem of NumFOCUS tools? This question is required. *
+
  - Uses numpy, scipy, pandas, xarray.
  - pysat incubated within the near-Earth space environment and direct work on satellite missions. Comes from a scientific group not currently represented by Astropy and Sunpy.
  - The recent pysat v3.0 release enables pysat as a community building framework. 
@@ -38,33 +43,39 @@ https://numfocus.org/community/mission
  - pysat directly promotes the open development of software used when processing scientific measurements that form the basis of many publications. This ethos expressed in pysat publication. Cover article in top journal. Helped establish the publication of software as science. 
 
 How many active contributors does your project currently have? This question is required. *
+
  - Four
 
 Any comments you’d like to make on the number of your active contributors:
  - Contributions distributed across pysat itself as well as the penumbra of packages that provide pysat with data sources, or those that use pysat as an Instrument independent analysis tool.
 
 What is your project doing to attract and/or mentor new contributors and maintainers? This question is required. *
+
  - Snakes on a Spaceship, annual session part of CEDAR. Founded by the pysat team.
  - One pysat member on session committee already replaced with a non-pysat developer.
  - Seat just vacated with an open call made at last session (any takers?)
  - 
 
 Where do you host conversations about project development and governance (e.g. mailing lists, forums, etc.), and how many participants do you have?
+
  - GitHub wiki used to store meeting information and notes
  - Slack channel, ours isn't really public at the moment since it isn't a simple as clicking a checkbox somewhere.
  - Snakes on a Spaceship CEDAR session. Over 80 participants in the most recent meeting.
  - ???
 
 What license(s) does your project currently use? This question is required. *
+
  - BSD 3-Clause "New" or "Revised" License
 
 Does your project have a contributor Code of Conduct? This question is required. *
+
  - Yes.
 
 Projects must adopt the NumFOCUS Code of Conduct or one similar in spirit. Please tell us how you plan to meet this requirement:
 https://numfocus.org/code-of-conduct
 
 Your Name (First & Last): This question is required. *
+
 Russell Stoneback
 
 Your Email: This question is required. *
