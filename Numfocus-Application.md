@@ -10,7 +10,7 @@ Your project's website:
 (if applicable)
 
 Please provide a summary description of your project in a few sentences: This question is required. *
- - pysat is designed to make working with a variety of datasets easy by abstracting away all of the tedious file and data handling issues. While incubated in a space science environment, pysat is capable of interacting with the world's data. In addition, pysat is capable of creating a functional metapackage from an almost arbitrary grouping of subpackages by functioning as a nexus, enabling high-level functionality from packages developed with no specific cross integration in mind.  
+ - pysat is designed to make working with a variety of datasets easy by abstracting away all of the tedious file, data handling, and processing issues. While incubated in a space science environment, pysat is capable of interacting with the world's data. Further, pysat is capable of creating a functional metapackage from an almost arbitrary grouping of subpackages by functioning as a nexus, enabling high-level functionality from packages developed with no specific cross integration in mind.  
 
 Does your project have a logo? This question is required. *
  - Yes.
