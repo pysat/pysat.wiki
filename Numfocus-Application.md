@@ -19,8 +19,7 @@ Your project's Twitter handle or other social media handles/urls:
 (if applicable)
 
 Why do you want your project to join NumFOCUS? This question is required. *
- - The recent pysat v3.0 release enables pysat as a community building framework. 
- - pysat is part of the pythonHelioPhysics community, along with SunPy. Focus on heliophysics space science. pysat includes space science as a primary data mission but is capable of operating within a larger data community. An association with Numfocus would help pysat achieve its mission of making loading, processing, and analyzing the world's data easier.
+ - pysat is currently part of the pythonHelioPhysics community, along with SunPy, with a focus on heliophysics space science. pysat includes space science as a primary data mission but is capable of operating within a larger data community. An association with Numfocus would help pysat achieve its mission of making loading, processing, and analyzing the world's data easier.
  - The founder and lead developer is also leaving a tenure-track position to start a sole proprietorship. A planned proposal to the NSF, along with the pythonHeliophysics community, but led by pysat, is not currently possible without an associated non-profit entity capable of submitting NSF proposals.
  - While integration with the larger Numfocus community has been intended for several years, the previous pysat v2.x series contained all of the data sources and analysis tools within a single monolithic package. The transition to v3.0 has focused on making community adoption and use a priority. 
 
@@ -31,6 +30,7 @@ For more information, see https://numfocus.org/projects-overview
 How does your project relate to or integrate with the existing ecosystem of NumFOCUS tools? This question is required. *
  - Uses numpy, scipy, pandas, xarray.
  - pysat incubated within the near-Earth space environment and direct work on satellite missions. Comes from a scientific group not currently represented by Astropy and Sunpy.
+ - The recent pysat v3.0 release enables pysat as a community building framework. 
 
 Describe how your project furthers the NumFOCUS mission: This question is required. *
 https://numfocus.org/community/mission
