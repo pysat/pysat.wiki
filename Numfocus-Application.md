@@ -24,7 +24,7 @@ Why do you want your project to join NumFOCUS? This question is required. *
 
  - pysat is currently part of the pythonHelioPhysics community, along with SunPy, with a focus on heliophysics space science. pysat includes space science as a primary data mission but is capable of operating within a larger data community. An association with Numfocus would help pysat achieve its mission of making loading, processing, and analyzing the world's data easier.
  - The founder and lead developer is leaving a tenure-track position to start a sole proprietorship. A planned proposal to the NSF to expand pysat's capability to easily form metapackages across multiple science domains, using the pythonHeliophysics community as the initial testing ground, is not currently possible without an associated non-profit entity capable of submitting NSF proposals. This planned proposal is in direct collaboration with pyhc.
- - While integration with the larger Numfocus community has been intended for several years, the previous pysat v2.x series contained all of the data sources and analysis tools within a single monolithic package. The transition to v3.0 has focused on making community adoption and use a priority. 
+ - While integration with the larger Numfocus community has been intended for several years, the previous pysat v2.x series contained all of the data sources and analysis tools within a single monolithic package. The transition to v3.0 has focused on making community adoption and use a priority, thus making an application now more appropriate. 
 
 Are you applying for Fiscal Sponsorship or Affiliation? This question is required. *
 For more information, see https://numfocus.org/projects-overview
