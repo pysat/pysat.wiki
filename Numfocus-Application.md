@@ -1,18 +1,28 @@
 What is the name of your project? This question is required. *
 
+ - pysat
+
 Please provide the url of your project's (primary) repo:
+
+ - https://github.com/pysat/pysat
 
 Your project's website:
 (if applicable)
 
-Please provide a summary description of your project in a few sentences:This question is required. *
+Please provide a summary description of your project in a few sentences: This question is required. *
+ - pysat is designed to make working with a variety of datasets easy by abstracting away all of the tedious file and data handling issues. While incubated in a space science environment, pysat is capable of interacting with the world's data. In addition, pysat is capable of creating a functional metapackage from an almost arbitrary grouping of subpackages by functioning as a nexus, enabling high-level functionality from packages developed with no specific cross integration.  
 
-Does your project have a logo?This question is required. *
+Does your project have a logo? This question is required. *
+ - Yes.
 
 Your project's Twitter handle or other social media handles/urls:
 (if applicable)
 
-Why do you want your project to join NumFOCUS?This question is required. *
+Why do you want your project to join NumFOCUS? This question is required. *
+ - The recent pysat v3.0 release enables pysat as a community building framework. 
+ - pysat is part of the pythonHelioPhysics community, along with SunPy. Focus on heliophysics space science. pysat includes space science as a primary data mission but is capable of operating within a larger data community. An association with Numfocus would help pysat achieve its mission of making loading, processing, and analyzing the world's data easier.
+ - The founder and lead developer is also leaving a tenure-track position to start a sole proprietorship. A planned proposal to the NSF, along with the pythonHeliophysics community, but led by pysat, is not currently possible without an associated non-profit entity capable of submitting NSF proposals.
+ - While integration with the larger Numfocus community has been intended for several years, the previous pysat v2.x series contained all of the data sources and analysis tools within a single monolithic package. The transition to v3.0 has focused on making community adoption and use a priority. 
 
 Are you applying for Fiscal Sponsorship or Affiliation?This question is required. *
 For more information, see https://numfocus.org/projects-overview
