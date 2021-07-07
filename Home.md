@@ -10,6 +10,8 @@ Welcome to the pysat wiki!
 
 [Archive of pysat meeting notes](https://github.com/rstoneback/pysat/wiki/Meeting_Archive)
 
+[Funding Opportunities](https://github.com/rstoneback/pysat/wiki/Funding_Opportunities)
+
 [Proposed Reorganization](https://github.com/rstoneback/pysat/wiki/Proposed-Division-of-pysat-functions)
 
 [Splitting off repositories](https://github.com/pysat/pysat/wiki/Splitting-off-repositories)
