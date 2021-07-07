@@ -77,38 +77,6 @@ pysatCDF
      - .. image:: https://readthedocs.org/projects/pysatcdf/badge/?version=develop
          :target: http://pysatcdf.readthedocs.io/en/develop/
 
-pysatKamodo (pre-release)
------------
-.. image:: https://img.shields.io/pypi/v/pysat-kamodo.svg?style=for-the-badge
-    :alt: PyPI Package latest release
-    :target: https://pypi.python.org/pypi/pysat-kamodo
-.. image:: https://img.shields.io/github/issues-raw/pysat/pysatKamodo?style=for-the-badge
-    :target: https://github.com/pysat/pysatKamodo/issues
-.. image:: https://img.shields.io/github/issues-pr-raw/pysat/pysatKamodo?style=for-the-badge
-    :target: https://github.com/pysat/pysatKamodo/pulls
-
-.. list-table::
-   :header-rows: 1
-
-   * - branch
-     - CI
-     - Coveralls
-     - ReadTheDocs
-   * - master
-     - .. image:: https://travis-ci.org/pysat/pysatKamodo.svg?branch=master
-         :target: https://travis-ci.org/pysat/pysatKamodo
-     - .. image:: https://coveralls.io/repos/github/pysat/pysatKamodo/badge.svg?branch=master
-         :target: https://coveralls.io/github/pysat/pysatKamodo?branch=master
-     - .. image:: https://readthedocs.org/projects/pysatkamodo/badge/?version=master
-         :target: http://pysatkamodo.readthedocs.io/en/master/
-   * - develop
-     - .. image:: https://travis-ci.org/pysat/pysatKamodo.svg?branch=develop
-         :target: https://travis-ci.org/pysat/pysatKamodo
-     - .. image:: https://coveralls.io/repos/github/pysat/pysatKamodo/badge.svg?branch=develop
-         :target: https://coveralls.io/github/pysat/pysatKamodo?branch=develop
-     - .. image:: https://readthedocs.org/projects/pysatkamodo/badge/?version=develop
-         :target: http://pysatkamodo.readthedocs.io/en/develop/
-
 Analysis Codes
 ==============
 
@@ -219,38 +187,6 @@ pysatSeasons (pre-release)
 
 Instrument Libraries
 ====================
-
-pysatAMISR (pre-release)
-----------
-.. image:: https://img.shields.io/pypi/v/pysatAMISR.svg?style=for-the-badge
-    :alt: PyPI Package latest release
-    :target: https://pypi.python.org/pypi/pysatAMISR
-.. image:: https://img.shields.io/github/issues-raw/pysat/pysatAMISR?style=for-the-badge
-    :target: https://github.com/pysat/pysatAMISR/issues
-.. image:: https://img.shields.io/github/issues-pr-raw/pysat/pysatAMISR?style=for-the-badge
-    :target: https://github.com/pysat/pysatAMISR/pulls
-
-.. list-table::
-   :header-rows: 1
-
-   * - branch
-     - CI
-     - Coveralls
-     - ReadTheDocs
-   * - main
-     - .. image:: https://travis-ci.com/pysat/pysatAMISR.svg?branch=main
-         :target: https://travis-ci.com/pysat/pysatAMISR
-     - .. image:: https://coveralls.io/repos/github/pysat/pysatAMISR/badge.svg?branch=main
-         :target: https://coveralls.io/github/pysat/pysatAMISR?branch=main
-     - .. image:: https://readthedocs.org/projects/pysatamisr/badge/?version=master
-         :target: http://pysatamisr.readthedocs.io/en/master/
-   * - develop
-     - .. image:: https://travis-ci.org/pysat/pysatAMISR.svg?branch=develop
-         :target: https://travis-ci.org/pysat/pysatAMISR
-     - .. image:: https://coveralls.io/repos/github/pysat/pysatAMISR/badge.svg?branch=develop
-         :target: https://coveralls.io/github/pysat/pysatAMISR?branch=develop
-     - .. image:: https://readthedocs.org/projects/pysatamisr/badge/?version=develop
-         :target: http://pysatamisr.readthedocs.io/en/develop/
 
 pysatCDAAC (pre-release)
 ---------------------------
@@ -411,3 +347,69 @@ pysatIncubator (pre-release)
          :target: https://coveralls.io/github/pysat/pysatIncubator?branch=develop
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatincubator/v0.0.1/develop
 
+
+pysatKamodo (pre-release)
+-----------
+.. image:: https://img.shields.io/pypi/v/pysat-kamodo.svg?style=for-the-badge
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysat-kamodo
+.. image:: https://img.shields.io/github/issues-raw/pysat/pysatKamodo?style=for-the-badge
+    :target: https://github.com/pysat/pysatKamodo/issues
+.. image:: https://img.shields.io/github/issues-pr-raw/pysat/pysatKamodo?style=for-the-badge
+    :target: https://github.com/pysat/pysatKamodo/pulls
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - CI
+     - Coveralls
+     - ReadTheDocs
+   * - master
+     - .. image:: https://travis-ci.org/pysat/pysatKamodo.svg?branch=master
+         :target: https://travis-ci.org/pysat/pysatKamodo
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatKamodo/badge.svg?branch=master
+         :target: https://coveralls.io/github/pysat/pysatKamodo?branch=master
+     - .. image:: https://readthedocs.org/projects/pysatkamodo/badge/?version=master
+         :target: http://pysatkamodo.readthedocs.io/en/master/
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatKamodo.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatKamodo
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatKamodo/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatKamodo?branch=develop
+     - .. image:: https://readthedocs.org/projects/pysatkamodo/badge/?version=develop
+         :target: http://pysatkamodo.readthedocs.io/en/develop/
+
+
+
+pysatAMISR (pre-release)
+----------
+.. image:: https://img.shields.io/pypi/v/pysatAMISR.svg?style=for-the-badge
+    :alt: PyPI Package latest release
+    :target: https://pypi.python.org/pypi/pysatAMISR
+.. image:: https://img.shields.io/github/issues-raw/pysat/pysatAMISR?style=for-the-badge
+    :target: https://github.com/pysat/pysatAMISR/issues
+.. image:: https://img.shields.io/github/issues-pr-raw/pysat/pysatAMISR?style=for-the-badge
+    :target: https://github.com/pysat/pysatAMISR/pulls
+
+.. list-table::
+   :header-rows: 1
+
+   * - branch
+     - CI
+     - Coveralls
+     - ReadTheDocs
+   * - main
+     - .. image:: https://travis-ci.com/pysat/pysatAMISR.svg?branch=main
+         :target: https://travis-ci.com/pysat/pysatAMISR
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatAMISR/badge.svg?branch=main
+         :target: https://coveralls.io/github/pysat/pysatAMISR?branch=main
+     - .. image:: https://readthedocs.org/projects/pysatamisr/badge/?version=master
+         :target: http://pysatamisr.readthedocs.io/en/master/
+   * - develop
+     - .. image:: https://travis-ci.org/pysat/pysatAMISR.svg?branch=develop
+         :target: https://travis-ci.org/pysat/pysatAMISR
+     - .. image:: https://coveralls.io/repos/github/pysat/pysatAMISR/badge.svg?branch=develop
+         :target: https://coveralls.io/github/pysat/pysatAMISR?branch=develop
+     - .. image:: https://readthedocs.org/projects/pysatamisr/badge/?version=develop
+         :target: http://pysatamisr.readthedocs.io/en/develop/
