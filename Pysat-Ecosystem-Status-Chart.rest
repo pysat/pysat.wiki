@@ -1,5 +1,5 @@
 #. pysat_
-#. inst_
+#. Instrument Libraries_
 #. interface_
 #. analysis_
 #. develop_
