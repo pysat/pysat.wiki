@@ -1,8 +1,8 @@
 #. pysat_
 #. `Instrument Libraries`_
-#. interface_
-#. analysis_
-#. development-area_
+#. `Interface Codes`_
+#. `Analysis Codes`_
+#. `Development Area`_
 
 
 pysat 
