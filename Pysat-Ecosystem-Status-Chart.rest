@@ -5,7 +5,7 @@
 #. develop_
 
 
-.. _pysat:
+.. _pysat::
 
 pysat 
 =====
@@ -185,7 +185,7 @@ pysatSpaceWeather (pre-release)
 
 
 
-.. _interface:
+.. _interface::
 
 Interface Codes
 ===============
