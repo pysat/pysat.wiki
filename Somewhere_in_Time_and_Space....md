@@ -18,4 +18,3 @@ Assign Existing Issue
 
 Action Items
 ------------
-- 324, decided to go down `inst_module` pathway
