@@ -43,7 +43,7 @@ How does your project relate to or integrate with the existing ecosystem of NumF
 Describe how your project furthers the NumFOCUS mission: This question is required. *
 https://numfocus.org/community/mission
 
- - pysat directly promotes the open development and use of freely available software when processing scientific measurements for use in publications. The pysat ethos is more completely described in its publication in the Journal of Geophysical Research - Space Physics as the cover article in June 2018, https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JA025297. JGR-Space Physics is a leading journal in the field and has not traditionally been a journal for software publications.
+ - pysat directly enables the open development and use of open-source software when processing scientific measurements for use in publications, consistent with the NumFOCUS mission to 'promote open practices in research, data, and scientific computing.' The pysat ethos is more completely described in its publication in the Journal of Geophysical Research - Space Physics as the cover article in June 2018, https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JA025297. JGR-Space Physics is a leading journal in the field and has not traditionally been a journal for software publications.
 
  - A relationship with NumFOCUS could present pysat to a wider community and contribute to 'make impactful discoveries for a better world' using open source technologies. pysat's feature set has been developed and refined for more than a decade and is a highly capable package for working with data. While the content of space science data may be different than in other industries, the general challenges when working with data scale across domains.
 
@@ -81,7 +81,7 @@ Does your project have a contributor Code of Conduct? This question is required.
 Projects must adopt the NumFOCUS Code of Conduct or one similar in spirit. Please tell us how you plan to meet this requirement:
 https://numfocus.org/code-of-conduct
 
-Our current code of conduct originates from the GitHub community and is in similar spirit to NumFOCUS. pysat will continue to be a good community member in the future and to follow appropriate best practices commensurate with resources available to the pysat team.
+ - Our current code of conduct originates from the GitHub community and is in similar spirit to NumFOCUS. pysat will continue to be a good community member in the future and to follow appropriate best practices commensurate with resources available to the pysat team.
 
 Your Name (First & Last): This question is required. *
 
