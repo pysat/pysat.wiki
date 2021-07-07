@@ -1,5 +1,7 @@
 [2020-06-10](https://github.com/pysat/pysat/wiki/2020_06_10)
 
+[2020-05-27](https://github.com/pysat/pysat/wiki/2020_05_27)
+
 [2020-05-13](https://github.com/pysat/pysat/wiki/2020_05_13)
 
 [2020-04-08](https://github.com/pysat/pysat/wiki/2020_04_08)
