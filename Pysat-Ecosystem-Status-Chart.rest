@@ -70,8 +70,8 @@ pysatCDAAC (pre-release)
      - Coveralls
      - Commits
    * - main
-     - .. image:: https://travis-ci.com/pysat/pysatCDAAC.svg?branch=main
-         :target: https://travis-ci.com/pysat/pysatCDAAC
+     - .. image:: https://github.com/pysat/pysatCDAAC/actions/workflows/main.yml/badge.svg?branch=main
+         :target: https://github.com/pysat/pysatCDAAC/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatCDAAC/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatCDAAC?branch=main
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/v0.0.1/main
