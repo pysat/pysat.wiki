@@ -6,13 +6,12 @@ Welcome to the pysat wiki!
 
 [Guidelines for Data Sets](https://github.com/pysat/pysat/wiki/Guidelines-for-Data-Sets)
 
+[Archive of pysat meeting notes](https://github.com/rstoneback/pysat/wiki/Meeting_Archive)
+
 [Release Checklist](https://github.com/pysat/pysat/wiki/Checklist-for-Release)
 
-[Archive of pysat meeting notes](https://github.com/rstoneback/pysat/wiki/Meeting_Archive)
+[Release Text](https://github.com/pysat/pysat/wiki/Release-Text)
 
 [Funding Opportunities](https://github.com/rstoneback/pysat/wiki/Funding_Opportunities)
 
-[Proposed Reorganization](https://github.com/rstoneback/pysat/wiki/Proposed-Division-of-pysat-functions)
-
-[Splitting off repositories](https://github.com/pysat/pysat/wiki/Splitting-off-repositories)
-
+[Misc](https://github.com/pysat/pysat/wiki/Miscellaneous)
