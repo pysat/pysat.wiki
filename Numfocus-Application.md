@@ -13,6 +13,8 @@ Please provide a summary description of your project in a few sentences: This qu
 
  - pysat is designed to make working with a variety of datasets easy by abstracting away all of the tedious file, data handling, and processing issues. While incubated in a space science environment, pysat is capable of interacting with the world's data. Further, pysat is capable of creating a functional metapackage from an almost arbitrary grouping of subpackages by functioning as a nexus, enabling high-level functionality from packages developed with no specific cross integration in mind.  
 
+ - pysat implements the general process of space science data analysis, from beginning to end, in an instrument-independent manner. This toolkit uses an Instrument object that enables systematic analysis of science data from a variety of platforms within a single easy-to-use interface, abstracting away all of the tedious file, data handling, and processing issues. Basic functions such as downloading, loading, and cleaning are included for all supported instruments. While incubated in a space science environment, pysat is capable of interacting with the world's data.  
+
 Does your project have a logo? This question is required. *
 
  - Yes.
