@@ -1,1 +1,14 @@
 Text for each release
+
+[v2.2.1](https://github.com/pysat/pysat/wiki/v2.2.1-Release-Text)
+
+[v2.2.2](https://github.com/pysat/pysat/wiki/v2.2.2-Release-Text)
+
+[v2.3](https://github.com/pysat/pysat/wiki/v2.3-Release-Text)
+
+[v3.0](https://github.com/pysat/pysat/wiki/v3.0-Release-Text)
+
+[v3.0.1](https://github.com/pysat/pysat/wiki/v3.0.1-Release-Text)
+
+
+
