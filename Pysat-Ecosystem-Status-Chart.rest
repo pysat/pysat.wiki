@@ -5,8 +5,6 @@
 #. develop_
 
 
-.. _pysat::
-
 pysat 
 =====
 .. image:: https://img.shields.io/pypi/v/pysat.svg?style=for-the-badge
