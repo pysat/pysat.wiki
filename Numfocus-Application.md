@@ -24,8 +24,8 @@ Your project's Twitter handle or other social media handles/urls:
 
 Why do you want your project to join NumFOCUS? This question is required. *
 
- - pysat is currently part of the pythonHelioPhysics community, along with SunPy, with a focus on heliophysics space science. pysat includes space science as a primary data mission but is capable of operating within a larger data community. An association with Numfocus would help pysat achieve its mission of making loading, processing, and analyzing the world's data easier.
- - The founder and lead developer is leaving a tenure-track position to start a sole proprietorship. A planned proposal to the NSF to expand pysat's capability to easily form metapackages across multiple science domains, using the pythonHeliophysics community as the initial testing ground, is not currently possible without an associated non-profit entity capable of submitting NSF proposals. This planned proposal is in direct collaboration with pyhc.
+ - pysat is currently part of the pythonHelioPhysics Community (pyHC), along with Sunpy, with a focus on heliophysics space science. pysat includes space science as a primary data mission but is capable of operating within a larger data community. An association with Numfocus would help pysat achieve its mission of making loading, processing, and analyzing the world's data easier.
+ - The founder and lead developer is leaving a tenure-track position to start a sole proprietorship. A planned proposal to the NSF to expand pysat's capability to easily form metapackages across multiple science domains, using pyHC as the initial testing ground, is not currently possible without an associated non-profit entity capable of submitting NSF proposals. This planned proposal is in direct collaboration with pyHC.
  - While integration with the larger Numfocus community has been intended for several years, the previous pysat v2.x series contained all of the data sources and analysis tools within a single monolithic package. The transition to v3.0 has focused on making community adoption and use a priority, thus making an application now more appropriate. 
 
 Are you applying for Fiscal Sponsorship or Affiliation? This question is required. *
@@ -35,14 +35,16 @@ For more information, see https://numfocus.org/projects-overview
 
 How does your project relate to or integrate with the existing ecosystem of NumFOCUS tools? This question is required. *
 
- - Uses numpy, scipy, pandas, xarray.
- - pysat incubated within the near-Earth space environment and direct work on satellite missions. Comes from a scientific group not currently represented by Astropy and Sunpy.
+ - pysat builds upon numpy, scipy, pandas, and xarray packages.
+ - pysat incubated within the near-Earth space environment involving direct work on satellite missions, a scientific group not currently represented by Astropy and Sunpy.
  - The recent pysat v3.0 release enables pysat as a community building framework. 
 
 Describe how your project furthers the NumFOCUS mission: This question is required. *
 https://numfocus.org/community/mission
 
- - pysat directly promotes the open development of software used when processing scientific measurements that form the basis of many publications. This ethos expressed in pysat publication. Cover article in top journal. Helped establish the publication of software as science. 
+ - pysat directly promotes the open development and use of freely available software used when processing scientific measurements that form the basis of many publications. The pysat ethos is more completely described in its publication in the Journal of Geophysical Research - Space Physics as the cover article, https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JA025297. 
+
+ - pysat is used for processing scientific satellite measurements for multiple missions, NASA ICON, NOAA/NSPO COSMIC-2, CINDI on C/NOFS, as well as upcoming CubeSat missions. pysat is also being used as a foundational tool for integrating a variety of data sets into a next generation space weather prediction system.
 
 How many active contributors does your project currently have? This question is required. *
 
@@ -62,8 +64,8 @@ Where do you host conversations about project development and governance (e.g. m
 
  - GitHub wiki used to store meeting information and notes
  - Slack channel, ours isn't really public at the moment since it isn't a simple as clicking a checkbox somewhere.
- - Snakes on a Spaceship CEDAR session. Over 80 participants in the most recent meeting.
- - ???
+ - Snakes on a Spaceship annual CEDAR session. Over 80 participants in the most recent meeting, http://cedarweb.vsp.ucar.edu/wiki/index.php/2021_Workshop:Python_for_Space_Science
+
 
 What license(s) does your project currently use? This question is required. *
 
