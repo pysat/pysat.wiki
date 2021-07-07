@@ -74,13 +74,13 @@ pysatCDAAC (pre-release)
          :target: https://github.com/pysat/pysatCDAAC/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatCDAAC/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatCDAAC?branch=main
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/v0.0.1/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/v0.0.2/main
    * - develop
      - .. image:: https://github.com/pysat/pysatCDAAC/actions/workflows/main.yml/badge.svg?branch=develop
          :target: https://github.com/pysat/pysatCDAAC/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatCDAAC/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatCDAAC?branch=develop
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/v0.0.1/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/v0.0.2/develop
 
 pysatMadrigal (pre-release)
 ---------------------------
