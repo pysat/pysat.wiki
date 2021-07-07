@@ -1,3 +1,12 @@
+#. pysat_
+#. inst_
+#. interface_
+#. analysis_
+#. develop_
+
+
+.. _pysat:
+
 pysat 
 =====
 .. image:: https://img.shields.io/pypi/v/pysat.svg?style=for-the-badge
@@ -40,6 +49,8 @@ pysat
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=develop-2
          :target: http://pysat.readthedocs.io/en/develop-2
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.3.0/develop-2
+
+.. _inst:
 
 Instrument Libraries
 ====================
@@ -141,7 +152,7 @@ pysatNASA (pre-release)
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatnasa/v0.0.2/develop
 
 pysatSpaceWeather (pre-release)
----------------------------
+-------------------------------
 .. image:: https://img.shields.io/pypi/v/pysatSpaceWeather.svg?style=for-the-badge
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysatSpaceWeather
@@ -170,6 +181,8 @@ pysatSpaceWeather (pre-release)
          :target: https://coveralls.io/github/pysat/pysatSpaceWeather?branch=develop
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatspaceweather/v0.0.4/develop
 
+
+.. _interface:
 
 Interface Codes
 ===============
@@ -205,6 +218,8 @@ pysatCDF
          :target: https://coveralls.io/github/pysat/pysatCDF?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatcdf/badge/?version=develop
          :target: http://pysatcdf.readthedocs.io/en/develop/
+
+.. _analysis:
 
 Analysis Codes
 ==============
@@ -248,7 +263,7 @@ pysatMissions (pre-release)
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/v0.2.2/develop
 
 pysatModels (pre-release)
------------
+-------------------------
 .. image:: https://img.shields.io/pypi/v/pysatModels.svg?style=for-the-badge
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysatModels
@@ -314,6 +329,9 @@ pysatSeasons (pre-release)
          :target: http://pysatseasons.readthedocs.io/en/develop/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.3/develop
 
+
+.. _develop:
+
 Development Area
 ================
 
@@ -349,7 +367,7 @@ pysatIncubator (pre-release)
 
 
 pysatKamodo (pre-release)
------------
+-------------------------
 .. image:: https://img.shields.io/pypi/v/pysat-kamodo.svg?style=for-the-badge
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysat-kamodo
@@ -383,7 +401,7 @@ pysatKamodo (pre-release)
 
 
 pysatAMISR (pre-release)
-----------
+------------------------
 .. image:: https://img.shields.io/pypi/v/pysatAMISR.svg?style=for-the-badge
     :alt: PyPI Package latest release
     :target: https://pypi.python.org/pypi/pysatAMISR
