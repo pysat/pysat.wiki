@@ -10,12 +10,4 @@
 
 [Funding Opportunities](https://github.com/rstoneback/pysat/wiki/Funding_Opportunities)
 
-[Proposed Reorganization](https://github.com/rstoneback/pysat/wiki/Proposed-Division-of-pysat-functions)
-
-[Splitting off repositories](https://github.com/pysat/pysat/wiki/Splitting-off-repositories)
-
-[Version Release Text](https://github.com/pysat/pysat/wiki/Release-Text)
-
-[Version Restrictions](https://github.com/pysat/pysat/wiki/Version-Restrictions)
-
-[Versioning Philosophy](https://github.com/pysat/pysat/wiki/Versioning-Philosophy)
+[Misc](https://github.com/pysat/pysat/wiki/Miscellaneous)
