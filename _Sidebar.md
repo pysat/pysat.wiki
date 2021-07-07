@@ -14,6 +14,8 @@
 
 [Splitting off repositories](https://github.com/pysat/pysat/wiki/Splitting-off-repositories)
 
+[Version Release Text](https://github.com/pysat/pysat/wiki/Release-Text)
+
 [Version Restrictions](https://github.com/pysat/pysat/wiki/Version-Restrictions)
 
 [Versioning Philosophy](https://github.com/pysat/pysat/wiki/Versioning-Philosophy)
