@@ -47,7 +47,7 @@ https://numfocus.org/community/mission
 
  - A relationship with NumFOCUS could present pysat to a wider community and contribute to 'make impactful discoveries for a better world' using open source technologies. pysat's feature set has been developed and refined for more than a decade and is a highly capable package for working with data. While the content of space science data may be different than in other industries, the general challenges when working with data scale across domains.
 
-pysat is/has been used for processing scientific satellite measurements for multiple missions, including NASA ICON, NOAA/NSPO COSMIC-2, CINDI on C/NOFS, NASA SORTIE CubeSat, as well as upcoming CubeSat missions. pysat is also being used as a foundational tool for integrating a variety of data sets into a next generation space weather prediction system as part of DARPA funded work managed at the Naval Research Laboratory (NRL). 
+ - (TO BE DELETED) pysat is/has been used for processing scientific satellite measurements for multiple missions, including NASA ICON, NOAA/NSPO COSMIC-2, CINDI on C/NOFS, NASA SORTIE CubeSat, as well as upcoming CubeSat missions. pysat is also being used as a foundational tool for integrating a variety of data sets into a next generation space weather prediction system as part of DARPA funded work managed at the Naval Research Laboratory (NRL). 
 
 How many active contributors does your project currently have? This question is required. *
 
