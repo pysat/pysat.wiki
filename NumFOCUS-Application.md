@@ -24,7 +24,7 @@ Your project's Twitter handle or other social media handles/urls:
 
 Why do you want your project to join NumFOCUS? This question is required. *
 
- - pysat is currently part of the pythonHelioPhysics Community (pyHC), along with Sunpy and others, with a focus on heliophysics space science. pysat currently includes space science as a primary data mission but is capable of operating within a larger data community. An association with NumFOCUS would help pysat achieve its mission of making loading, processing, and analyzing the world's data easier.
+ - pysat is currently part of the pythonHelioPhysics Community (pyHC), along with SunPy and others, with a focus on heliophysics space science. pysat currently includes space science as a primary data mission but is capable of operating within a larger data community. An association with NumFOCUS would help pysat achieve its mission of making loading, processing, and analyzing the world's data easier.
  - The founder and lead developer is leaving a tenure-track position to start a sole proprietorship. A planned proposal to the NSF, in collaboration with pyHC, to expand pysat's capability to easily form metapackages across multiple science domains, using pyHC as the initial testing ground, is not currently possible without an associated non-profit entity capable of submitting NSF proposals. 
  - While integration with the larger NumFOCUS community has been intended for several years, the previous pysat v2.x and earlier series contained all of the data sources and analysis tools within a single monolithic package. The transition to v3.0 has focused on making community adoption and use a priority, thus making an application now more appropriate. The most recent release, v3.0.1, now includes better windows support due to expanded platform availability during unit testing.
 
@@ -36,7 +36,7 @@ For more information, see https://numfocus.org/projects-overview
 How does your project relate to or integrate with the existing ecosystem of NumFOCUS tools? This question is required. *
 
  - pysat builds upon numpy, scipy, pandas, and xarray packages.
- - pysat incubated within the near-Earth space environment, a space science group not currently represented by Astropy and Sunpy.
+ - pysat incubated within the near-Earth space environment, a space science group not currently represented by Astropy and SunPy.
  - The recent pysat v3.0 release enables pysat as a community building framework. 
  - pysat can load and interact with all kinds of data, not just space science
 
