@@ -45,7 +45,7 @@ https://numfocus.org/community/mission
 
  - pysat directly promotes the open development and use of freely available software when processing scientific measurements for use in publications. The pysat ethos is more completely described in its publication in the Journal of Geophysical Research - Space Physics as the cover article in June 2018, https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JA025297. 
 
- - pysat is/has been used for processing scientific satellite measurements for multiple missions, NASA ICON, NOAA/NSPO COSMIC-2, CINDI on C/NOFS, as well as upcoming CubeSat missions. pysat is also being used as a foundational tool for integrating a variety of data sets into a next generation space weather prediction system as part of DARPA funded work managed at the Naval Research Laboratory (NRL). A relationship between NumFocus and pysat could help distribute these investments to a wider community and 'make impactful discoveries for a better world.'
+ - pysat is/has been used for processing scientific satellite measurements for multiple missions, NASA ICON, NOAA/NSPO COSMIC-2, CINDI on C/NOFS, as well as upcoming CubeSat missions. pysat is also being used as a foundational tool for integrating a variety of data sets into a next generation space weather prediction system as part of DARPA funded work managed at the Naval Research Laboratory (NRL). A relationship between NumFocus and pysat could distribute these investments to a wider community and help 'make impactful discoveries for a better world' using open source technologies.
 
 How many active contributors does your project currently have? This question is required. *
 
