@@ -13,3 +13,5 @@
 [Proposed Reorganization](https://github.com/rstoneback/pysat/wiki/Proposed-Division-of-pysat-functions)
 
 [Splitting off repositories](https://github.com/pysat/pysat/wiki/Splitting-off-repositories)
+
+[Version Restrictions](https://github.com/pysat/pysat/wiki/Version-Restrictions)
