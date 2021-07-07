@@ -2,7 +2,7 @@
 #. instrument-libraries_
 #. interface_
 #. analysis_
-#. develop_
+#. development-area_
 
 
 pysat 
@@ -48,9 +48,6 @@ pysat
          :target: http://pysat.readthedocs.io/en/develop-2
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v2.3.0/develop-2
 
-
-
-.. _inst:
 
 Instrument Libraries
 ====================
@@ -183,8 +180,6 @@ pysatSpaceWeather (pre-release)
 
 
 
-.. _interface::
-
 Interface Codes
 ===============
 
@@ -221,8 +216,6 @@ pysatCDF
          :target: http://pysatcdf.readthedocs.io/en/develop/
 
 
-
-.. _analysis:
 
 Analysis Codes
 ==============
@@ -333,8 +326,6 @@ pysatSeasons (pre-release)
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.3/develop
 
 
-
-.. _develop:
 
 Development Area
 ================
