@@ -9,6 +9,7 @@ Please provide the url of your project's (primary) repo:
 Your project's website:
 (if applicable)
 https://github.com/pysat/pysat/wiki/pysat-Ecosystem-Status-Chart
+AGB: I think the readthedocs link or https://github.com/pysat would be a better webpage link.
 
 Please provide a summary description of your project in a few sentences: This question is required. *
 
@@ -37,14 +38,16 @@ For more information, see https://numfocus.org/projects-overview
 How does your project relate to or integrate with the existing ecosystem of NumFOCUS tools? This question is required. *
 
  - pysat builds upon numpy, scipy, pandas, and xarray packages.
- - pysat incubated within the near-Earth space environment, a space science group not directly represented in NumFOCUS through Astropy or SunPy.
- - pysat can load and interact with all kinds of data, not just space science
- - The recent pysat v3.0 release enables pysat as a community building framework. 
+ - pysat incubated within the near-Earth space environment, a space science group not directly represented in NumFOCUS through Astropy or SunPy.  AGB: "pysat serves the near-Earth space environment, a space science community whose research and development needs are not currently represented in NumFOCUS through Astropy or SunPy."
+ - pysat can load and interact with all kinds of time-dependent data, not just near-Earth space data sets
+ - The recent pysat v3.0 release re-scoped pysat to enable it to act as a framework for disparate data management and analysis projects. 
 
 Describe how your project furthers the NumFOCUS mission: This question is required. *
 https://numfocus.org/community/mission
 
  - pysat directly enables the open development and use of open-source software when processing scientific measurements from satellite and ground-based missions for use in publications, consistent with the NumFOCUS mission to 'promote open practices in research, data, and scientific computing.' pysat is/has been used for processing scientific satellite measurements for multiple missions, including outputs from the Ion Velocity Meter on the NASA ICON, NOAA/NSPO COSMIC-2, NASA CINDI on C/NOFS, NASA SORTIE CubeSat, as well as upcoming CubeSat missions. pysat is also being used as a foundational tool for integrating a variety of data sets into a next generation space weather prediction system as part of DARPA funded work managed at the Naval Research Laboratory (NRL). The pysat ethos and original feature set is more completely described in the Journal of Geophysical Research - Space Physics as the cover article in June 2018, https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JA025297. JGR-Space Physics is a leading journal in the field and has not traditionally been a journal for software publications.
+
+AGB: Need to define all acronyms
 
  - A relationship with NumFOCUS could introduce pysat to a wider community and contribute to 'make impactful discoveries for a better world' using open source technologies. pysat's feature set has been developed and refined for more than a decade and is a highly capable package for working with data. The current pysat ecosystem includes data source support plugins for pysat such as pysatNASA, pysatMadrigal, pysatCDAAC, pysatModels, and pysatSpaceWeather, as well as some analysis (pysatSeasons), visualization (pysatKomodo), and satellite mission support (pysatMissions) packages that build on top of pysat. While the content of space science data may be different than in other industries, the general challenges when working with data scales across domains. pysat's design enables interaction with, and analysis of, data from almost any source. Expanding pysat's features and range of readily available data support packages directly furthers the NumFOCUS mission of promoting 'open practices in research, data, and scientific computing.'
 
@@ -57,17 +60,27 @@ Any comments you’d like to make on the number of your active contributors:
 
 What is your project doing to attract and/or mentor new contributors and maintainers? This question is required. *
 
- - We host the 'Snakes on a Spaceship' annual session at the CEDAR Workshop. This Python focused session was founded by the pysat team in 2016. We include tutorials in each session to help students and scientists improve their development skills as well as provide a platform for other community packages to share their results.
+ - Some of the pysat developers host the 'Snakes on a Spaceship' annual session at the CEDAR Workshop. This Python focused session was founded by the pysat team in 2016 and has continued on to involve non-pysat members of the ionospheric Python community. This session include tutorials in each session to help students and scientists improve their development skills as well as provide a platform for other community packages to share their results.
  - One founding pysat member on session committee already replaced with a non-pysat developer. An additional seat just vacated with an open call made at last session.
  - First overview of community developed Python packages in our field was led by a pysat core developer, https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JA025877
  - v3.x development focused on making pysat easier for the community to build upon
  - Community oriented presentations. The next workshop is planned with a Python group at NASA Goddard Space Flight Center after the release of v3.0.1 to cover, in depth, how to add new instrument data sets to pysat.
 
+AGB: I reworded this a bit, but I think it's missing the point.  What are we doing at CEDAR/GEM/MIST/NASA to get more people involved in *pysat* I think is the real question.  I don't think founding the Snakes session is really applicable since it's goal is to share all python tools with CEDAR, not to sell a single package.  So participating in Snakes is good for us, but we aren't trying to have a session where we make everyone use one tool (like the GEM SPEDAS session).  Perhaps refocus a bit (ideas below): 
+- Share pysat updates and research successes at community conferences
+- Participated in ionospheric community hackathons
+- Did you work with Asher to get pysat in Resen?
+- Participated in the Snakes paper
+- v3.x addressed community concerns about overhead, making pysat suitable for space physics research and space weather operations
+- Reaching out to developers of other projects where collaboration may be possible (e.g., SPRINTS, Kamodo, Resen)
+- Mention the UTD student contribtutions 
+
 Where do you host conversations about project development and governance (e.g. mailing lists, forums, etc.), and how many participants do you have?
 
  - GitHub wiki used to store meeting information and notes
  - Slack channel [Public Invitation Support In Progress]
- - Snakes on a Spaceship annual CEDAR session. Over 80 participants in the most recent meeting, http://cedarweb.vsp.ucar.edu/wiki/index.php/2021_Workshop:Python_for_Space_Science
+ - Fortnightly developer meetings [MAYBE WE SHOULD ANNOUNCE THESE ON THE SLACK CHANNEL SO PEOPLE CAN REQUEST LOG-ON INFO]
+ - Snakes on a Spaceship annual CEDAR session. Over 80 participants in the most recent meeting, http://cedarweb.vsp.ucar.edu/wiki/index.php/2021_Workshop:Python_for_Space_Science <- Again, I don't think this is accurate.  We don't do pysat-specific conversations, discuss pysat development, or pysat governance at the Snakes session.
 
 
 What license(s) does your project currently use? This question is required. *
@@ -81,7 +94,7 @@ Does your project have a contributor Code of Conduct? This question is required.
 Projects must adopt the NumFOCUS Code of Conduct or one similar in spirit. Please tell us how you plan to meet this requirement:
 https://numfocus.org/code-of-conduct
 
- - Our current code of conduct originates from the GitHub community and is in similar spirit to NumFOCUS. pysat will continue to be a good community member in the future and to follow appropriate best practices commensurate with resources available to the pysat team.
+ - Our current code of conduct is adapted from the Contributor Covenant version 1.4, and is in similar spirit to NumFOCUS. pysat will continue to be a good community member in the future and to follow appropriate best practices commensurate with resources available to the pysat team.
 
 Your Name (First & Last): This question is required. *
 
