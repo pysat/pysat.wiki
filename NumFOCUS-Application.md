@@ -56,7 +56,7 @@ Any comments you’d like to make on the number of your active contributors:
 
 What is your project doing to attract and/or mentor new contributors and maintainers? This question is required. *
 
- - We host the 'Snakes on a Spaceship' annual session at the CEDAR Workshop. This Python focused session was founded by the pysat team. Each session we include tutorials to help students and scientists improve their development skills as well as provide a platform for other community packages to share their results.
+ - We host the 'Snakes on a Spaceship' annual session at the CEDAR Workshop. This Python focused session was founded by the pysat team in 2016. We include tutorials in each session to help students and scientists improve their development skills as well as provide a platform for other community packages to share their results.
  - One founding pysat member on session committee already replaced with a non-pysat developer. An additional seat just vacated with an open call made at last session.
  - v3.x development focused on making pysat easier for the community to build upon
  - Community oriented presentations. The next workshop is planned with a Python group at NASA Goddard Space Flight Center after the release of v3.0.1 to cover, in depth, how to add new instrument data sets to pysat.
