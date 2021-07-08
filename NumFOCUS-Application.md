@@ -66,7 +66,7 @@ What is your project doing to attract and/or mentor new contributors and maintai
 Where do you host conversations about project development and governance (e.g. mailing lists, forums, etc.), and how many participants do you have?
 
  - GitHub wiki used to store meeting information and notes
- - Slack channel, ours isn't really public at the moment since it isn't a simple as clicking a checkbox somewhere.
+ - Slack channel [Public Invitation Support In Progress]
  - Snakes on a Spaceship annual CEDAR session. Over 80 participants in the most recent meeting, http://cedarweb.vsp.ucar.edu/wiki/index.php/2021_Workshop:Python_for_Space_Science
 
 
