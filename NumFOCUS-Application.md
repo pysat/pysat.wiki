@@ -8,8 +8,11 @@ Please provide the url of your project's (primary) repo:
 
 Your project's website:
 (if applicable)
-https://github.com/pysat/pysat/wiki/pysat-Ecosystem-Status-Chart
+https://github.com/pysat
+
 AGB: I think the readthedocs link or https://github.com/pysat would be a better webpage link.
+
+RAS: Updated
 
 Please provide a summary description of your project in a few sentences: This question is required. *
 
