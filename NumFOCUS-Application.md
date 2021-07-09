@@ -88,8 +88,7 @@ Where do you host conversations about project development and governance (e.g. m
 
  - GitHub wiki used to store meeting information and notes
  - Slack channel [Public Invitation Support In Progress]
- - Fortnightly developer meetings [MAYBE WE SHOULD ANNOUNCE THESE ON THE SLACK CHANNEL SO PEOPLE CAN REQUEST LOG-ON INFO]
- - Snakes on a Spaceship annual CEDAR session. Over 80 participants in the most recent meeting, http://cedarweb.vsp.ucar.edu/wiki/index.php/2021_Workshop:Python_for_Space_Science <- Again, I don't think this is accurate.  We don't do pysat-specific conversations, discuss pysat development, or pysat governance at the Snakes session.
+ - Fortnightly developer meetings [MAYBE WE SHOULD ANNOUNCE THESE ON THE SLACK CHANNEL SO PEOPLE CAN REQUEST LOG-ON INFO][Sounds good]
 
 
 What license(s) does your project currently use? This question is required. *
