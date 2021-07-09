@@ -69,6 +69,11 @@ Any comments you’d like to make on the number of your active contributors:
 
 What is your project doing to attract and/or mentor new contributors and maintainers? This question is required. *
 
+ - Dr. Angeline Burrell was pysat's first external user and first installed the package while at the University of Leicester supporting measurements from the Super Dual Auroral Radar Network (SuperDARN), an international collaboration of resources and scientists. 
+
+ - Dr. Jonathan Smith used pysat as a student for his dissertation in space science at the University of Texas at Dallas. He has since moved on to work alongside NASA scientists as part of his appointment at the Catholic University of America (double check). He started developing with the team by attending the pysat developer meetings and then, later, contributing code to the pysatNASA package, replacing support for pysatCDF in favor of CDFLib when loading CDF files. At the last meeting, he volunteered/was assigned his first core pysat task, adding performance tracking. 
+
+
  - Some of the pysat developers host the 'Snakes on a Spaceship' annual session at the CEDAR Workshop. This Python focused session was founded by the pysat team in 2016 and has continued on to involve non-pysat members of the ionospheric Python community. This session include tutorials in each session to help students and scientists improve their development skills as well as provide a platform for other community packages to share their results.
  - One founding pysat member on session committee already replaced with a non-pysat developer. An additional seat just vacated with an open call made at last session.
  - First overview of community developed Python packages in our field was led by a pysat core developer, https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JA025877
