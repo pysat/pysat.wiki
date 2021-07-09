@@ -41,14 +41,18 @@ For more information, see https://numfocus.org/projects-overview
 How does your project relate to or integrate with the existing ecosystem of NumFOCUS tools? This question is required. *
 
  - pysat builds upon numpy, scipy, pandas, and xarray packages.
- - pysat serves the near-Earth space environment, a space science community whose research and development needs are not currently represented in NumFOCUS through Astropy or SunPy.  AGB: "pysat serves the near-Earth space environment, a space science community whose research and development needs are not currently represented in NumFOCUS through Astropy or SunPy."
+ - pysat serves the near-Earth space environment, a space science community whose research and development needs are not currently represented in NumFOCUS through Astropy or SunPy.  
  - pysat can load and interact with all kinds of time-dependent data, not just near-Earth space data sets
  - The recent pysat v3.0 release re-scoped pysat to enable it to act as a framework for disparate data management and analysis projects. 
+
+AGB: "pysat serves the near-Earth space environment, a space science community whose research and development needs are not currently represented in NumFOCUS through Astropy or SunPy."
+
+RAS: Thanks
 
 Describe how your project furthers the NumFOCUS mission: This question is required. *
 https://numfocus.org/community/mission
 
- - pysat directly enables the open development and use of open-source software when processing scientific measurements from satellite and ground-based missions for use in publications, consistent with the NumFOCUS mission to 'promote open practices in research, data, and scientific computing.' pysat is/has been used for processing scientific satellite measurements for multiple missions, including outputs from the Ion Velocity Meter on the NASA ICON, NOAA/NSPO COSMIC-2, NASA CINDI on C/NOFS, NASA SORTIE CubeSat, as well as upcoming CubeSat missions. pysat is also being used as a foundational tool for integrating a variety of data sets into a next generation space weather prediction system as part of DARPA funded work managed at the Naval Research Laboratory (NRL). The pysat ethos and original feature set is more completely described in the Journal of Geophysical Research - Space Physics as the cover article in June 2018, https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JA025297. JGR-Space Physics is a leading journal in the field and has not traditionally been a journal for software publications.
+ - pysat directly enables the open development and use of open-source software when processing scientific measurements from satellite and ground-based missions for use in publications, consistent with the NumFOCUS mission to 'promote open practices in research, data, and scientific computing.' pysat is/has been used for processing scientific satellite measurements for multiple missions, including outputs from the Ion Velocity Meter on the NASA Ionospheric Connections Explorer (ICON), NOAA/NSPO Constellation Observing System for Meteorology, Ionosphere, and Climate-2 (COSMIC-2), NASA Coupled Ion Neutral Dynamics Investigation (CINDI) on the Communication/Navigation Outage Forecasting System (C/NOFS), NASA Scintillation Observations and Response of the Ionosphere to Electrodynamics (SORTIE) CubeSat, as well as upcoming CubeSat missions. pysat is also being used as a foundational tool for integrating a variety of data sets into a next generation space weather prediction system as part of Defense Advanced Research Projects Agency (DARPA) funded work managed at the Naval Research Laboratory (NRL). The pysat ethos and original feature set is more completely described in the Journal of Geophysical Research - Space Physics as the cover article in June 2018, https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JA025297. JGR-Space Physics is a leading journal in the field and has not traditionally been a journal for software publications.
 
 AGB: Need to define all acronyms
 
