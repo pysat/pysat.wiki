@@ -41,7 +41,7 @@ For more information, see https://numfocus.org/projects-overview
 How does your project relate to or integrate with the existing ecosystem of NumFOCUS tools? This question is required. *
 
  - pysat builds upon numpy, scipy, pandas, and xarray packages.
- - pysat incubated within the near-Earth space environment, a space science group not directly represented in NumFOCUS through Astropy or SunPy.  AGB: "pysat serves the near-Earth space environment, a space science community whose research and development needs are not currently represented in NumFOCUS through Astropy or SunPy."
+ - pysat serves the near-Earth space environment, a space science community whose research and development needs are not currently represented in NumFOCUS through Astropy or SunPy.  AGB: "pysat serves the near-Earth space environment, a space science community whose research and development needs are not currently represented in NumFOCUS through Astropy or SunPy."
  - pysat can load and interact with all kinds of time-dependent data, not just near-Earth space data sets
  - The recent pysat v3.0 release re-scoped pysat to enable it to act as a framework for disparate data management and analysis projects. 
 
