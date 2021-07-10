@@ -56,7 +56,7 @@ Any comments you’d like to make on the number of your active contributors:
  - Contributions distributed across pysat itself as well as the penumbra of packages that provide pysat with data sources, or those that use pysat as an Instrument independent analysis tool.
 
 What is your project doing to attract and/or mentor new contributors and maintainers? This question is required. *
- - Dr. Jonathan Smith used pysat as a student for his dissertation in space science at the University of Texas at Dallas. After graduating he started working with the team by attending the pysat developer meetings and later, started making code contributions to the pysatNASA package, replacing support for pysatCDF in favor of CDFLib when loading CDF files. At a recent development meeting he volunteered/was assigned his first core pysat task, adding performance tracking.
+ - Dr. Jonathon Smith used pysat as a student for his dissertation in space science at the University of Texas at Dallas. (Should I mention I wasn't on his committee?) After graduating he started working with the team by attending the pysat developer meetings and later, started making code contributions to the pysatNASA package, replacing support for pysatCDF in favor of CDFLib when loading CDF files. At a recent development meeting he volunteered/was assigned his first core pysat task, adding performance tracking.
  - Participated in heliospheric community hackathons
  - Reaching out to developers of other projects where collaboration may be possible (e.g., SPRINTS, Kamodo, Resen). Worked with Asher Reimer to get pysat integrated into Resen, a package intended to make creating reproducible scientific environments easier. Worked with Asher Pembroke, the originator of Kamodo, a NASA Community Coordinated Modeling Center (CCMC) tool for access, interpolation, and visualization of space weather models and data in python, which resulted in pysatKamodo, a coupling of pysat as a generalized data source within Kamodo. Initial talks have begun with SPRINTS as part of a potential collaborative funding proposal.
  - Several pysat developers first started as pysat users. A longer term plan for attracting additional contributors starts with attracting new users. Thus, we share pysat updates and research successes at community conferences. The next workshop is planned with a Python group at NASA Goddard Space Flight Center after the release of v3.0.1 to cover, in depth, how to add new instrument data sets to pysat.
@@ -105,7 +105,7 @@ Questions or Comments:
 
 
 
-OLD:
+OLD/MAYBE:
 
  - Some of the pysat developers host the 'Snakes on a Spaceship' annual session at the CEDAR Workshop. This Python focused session was founded by the pysat team in 2016 and has continued on to involve non-pysat members of the ionospheric Python community. This session include tutorials in each session to help students and scientists improve their development skills as well as provide a platform for other community packages to share their results.
 
@@ -113,6 +113,6 @@ OLD:
 
 
 
- - Dr. Angeline Burrell was pysat's first external user and first additional core developer. Dr. Burrell first installed the package while at the University of Leicester supporting measurements from the Super Dual Auroral Radar Network (SuperDARN), an international collaboration of resources and scientists. Development began as part of funded work at The University of Texas at Dallas with Dr. Russell Stoneback. Dr. Burrell continued to use pysat as part of her scientific toolset while at NRL and continues work on pysat as part of the DARPA effort.
+ - Dr. Angeline Burrell was pysat's first external user and first additional core developer. Dr. Burrell first installed the package while at the University of Leicester supporting measurements from the Super Dual Auroral Radar Network (SuperDARN), an international collaboration of resources and scientists. Development began as part of funded work at The University of Texas at Dallas with Dr. Russell Stoneback. Dr. Burrell continued to use pysat as part of her scientific toolset while at NRL which eventually resulted in the coupling of pysat to NRL's research as part of the DARPA effort.
 
  - Dr. Jeff Klenzing (I forgot the precipitating event for pysat work. Sorry!)
