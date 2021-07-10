@@ -10,10 +10,6 @@ Your project's website:
 (if applicable)
 https://github.com/pysat
 
-AGB: I think the readthedocs link or https://github.com/pysat would be a better webpage link.
-
-RAS: Updated
-
 Please provide a summary description of your project in a few sentences: This question is required. *
 
 
@@ -44,10 +40,6 @@ How does your project relate to or integrate with the existing ecosystem of NumF
  - pysat serves the near-Earth space environment, a space science community whose research and development needs are not currently represented in NumFOCUS through Astropy or SunPy.  
  - pysat can load and interact with all kinds of time-dependent data, not just near-Earth space data sets
  - The recent pysat v3.0 release re-scoped pysat to enable it to act as a framework for disparate data management and analysis projects. 
-
-AGB: "pysat serves the near-Earth space environment, a space science community whose research and development needs are not currently represented in NumFOCUS through Astropy or SunPy."
-
-RAS: Thanks
 
 Describe how your project furthers the NumFOCUS mission: This question is required. *
 https://numfocus.org/community/mission
