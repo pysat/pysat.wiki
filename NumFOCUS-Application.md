@@ -1,6 +1,6 @@
 What is the name of your project? This question is required. *
 
- - pysat
+ - Python Satellite Analysis Toolkit (pysat)
 
 Please provide the url of your project's (primary) repo:
 
