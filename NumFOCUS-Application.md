@@ -58,29 +58,18 @@ Any comments you’d like to make on the number of your active contributors:
 What is your project doing to attract and/or mentor new contributors and maintainers? This question is required. *
  - Dr. Jonathon Smith used pysat as a student for his dissertation in space science at the University of Texas at Dallas (UTD). (Should I mention I wasn't on his committee?) After graduating he started working with the team by attending the pysat developer meetings and later, started making code contributions to the pysatNASA package, replacing support for pysatCDF in favor of CDFLib when loading CDF files. At a recent development meeting he volunteered/was assigned his first core pysat task, adding performance tracking.
  - Participated in heliospheric community hackathons
- - Reaching out to developers of other projects where collaboration may be possible (e.g., SPRINTS, Kamodo, Resen). Worked with Asher Reimer to get pysat integrated into Resen, a package intended to make creating reproducible scientific environments easier. Worked with Asher Pembroke, the originator of Kamodo, a NASA Community Coordinated Modeling Center (CCMC) tool for access, interpolation, and visualization of space weather models and data in python, which resulted in pysatKamodo, a coupling of pysat as a generalized data source within Kamodo. Initial talks have begun with SPRINTS as part of a potential collaborative funding proposal.
- - Several pysat developers first started as pysat users. A longer term plan for attracting additional contributors starts with attracting new users. Thus, we share pysat updates and research successes at community conferences. The next workshop is planned with a Python group at NASA Goddard Space Flight Center after the release of v3.0.1 to cover, in depth, how to add new instrument data sets to pysat.
+ - Reaching out to developers of other projects where collaboration may be possible (e.g., SPRINTS, Kamodo, Resen). Worked with Dr. Ashton Reimer (SRI International) to get pysat integrated into Resen, a package intended to make creating reproducible scientific environments easier. Worked with Asher Pembroke, the originator of Kamodo, a NASA Community Coordinated Modeling Center (CCMC) tool for access, interpolation, and visualization of space weather models and data in python, which resulted in pysatKamodo, a coupling of pysat as a generalized data source within Kamodo. Initial talks have begun with SPRINTS as part of a potential collaborative funding proposal.
+ - Encourage contributions from pysat users, ensuring long-term relevance and sustainability. To support this, we share pysat updates and research successes at community conferences. The next workshop is planned with a Python group at NASA Goddard Space Flight Center after the release of v3.0.1 to cover, in depth, how to add new instrument data sets to pysat.
  - In a similar vein, attracting new developers requires both a pool of interested scientists as well as a coupling of software development efforts to more traditional areas of career credit. While more established scientists may be able to couple existing projects with open source development this can present a greater challenge for students and early career researchers. The first overview of community developed Python packages in our field was led by Dr. Angeline Burrell, a pysat core developer, https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JA025877. Some of the pysat also developers host the 'Snakes on a Spaceship' annual session at the CEDAR Workshop. This Python focused session was founded by the pysat team in 2016 and has continued on to involve non-pysat members of the ionospheric Python community. This session include tutorials in each session to help students and scientists improve their development skills as well as provide a platform for other community packages to share their results. There were 4 independent workshop events at this years CEDAR covering Python and open, reproducible science. In 2016 there was only one. 
  - v3.x addressed community concerns about overhead, making pysat suitable for space physics research and space weather operations
  - Worked with senior undergraduate CS students at UTD to extend pysat as part of their final design project. The group constructed the first incarnation of the Constellation class, intended to making working with a group of data sets easier.
  - Mentored Gayatri Iyer (graduate student) during a summer project to couple satellite measurements into an assimilative modeling system Thermosphere-Ionosphere-Electrodynamics General Circulation Model (TIE-GCM) at the University Corporation for Atmospheric Research (UCAR) in Colorado using pysat. Gayatri is now working at a fintech startup as a data scientist. Gayatri just recently emailed me about her latest position, noting "I would like to thank you for your guidance and patience with me when I was working on your projects. I learnt from you to be resilient, to try my best to learn anything I do not understand well and to have fun while doing that. May you continue to inspire and encourage more students."
 
-
-AGB: I reworded this a bit, but I think it's missing the point.  What are we doing at CEDAR/GEM/MIST/NASA to get more people involved in *pysat* I think is the real question.  I don't think founding the Snakes session is really applicable since it's goal is to share all python tools with CEDAR, not to sell a single package.  So participating in Snakes is good for us, but we aren't trying to have a session where we make everyone use one tool (like the GEM SPEDAS session).  Perhaps refocus a bit (ideas below): 
-- Share pysat updates and research successes at community conferences
-- Participated in ionospheric community hackathons
-- Did you work with Asher to get pysat in Resen?
-- Participated in the Snakes paper
-- v3.x addressed community concerns about overhead, making pysat suitable for space physics research and space weather operations
-- Reaching out to developers of other projects where collaboration may be possible (e.g., SPRINTS, Kamodo, Resen)
-- Mention the UTD student contribtutions 
-
 Where do you host conversations about project development and governance (e.g. mailing lists, forums, etc.), and how many participants do you have?
 
  - GitHub wiki used to store meeting information and notes
  - Slack channel [Public Invitation Support In Progress]
- - Fortnightly developer meetings [MAYBE WE SHOULD ANNOUNCE THESE ON THE SLACK CHANNEL SO PEOPLE CAN REQUEST LOG-ON INFO][Sounds good]
-
+ - Fortnightly developer meetings, which are announced on the slack channel and may be attended upon request.
 
 What license(s) does your project currently use? This question is required. *
 
@@ -113,6 +102,8 @@ OLD/MAYBE:
  - One founding pysat member on session committee already replaced with a non-pysat developer. An additional seat just vacated with an open call made at last session.
 
 
+
+AGB: I think these two points are a bit too "story telling" and less informative.  I like the examples of Gayatri, as that is a clear example that demonstrates mentorship.  I made a few adjustments to the wording above (couldn't find the SRI acronym definition, but it's a company name so maybe it's ok?  I added it to show pysat usage in industry, government, and academia.
 
  - Dr. Angeline Burrell was pysat's first external user and first additional core developer. Dr. Burrell first installed the package while at the University of Leicester supporting measurements from the Super Dual Auroral Radar Network (SuperDARN), an international collaboration of resources and scientists. Development began as part of funded work at The University of Texas at Dallas with Dr. Russell Stoneback. Dr. Burrell continued to use pysat as part of her scientific toolset while at NRL which eventually resulted in the coupling of pysat to NRL's research as part of the DARPA effort.
 
