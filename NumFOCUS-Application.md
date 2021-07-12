@@ -51,7 +51,7 @@ https://numfocus.org/community/mission
 
 How many active contributors does your project currently have? This question is required. *
 
- - Four
+ - Four.
 
 Any comments you’d like to make on the number of your active contributors:
  - Contributions distributed across pysat itself as well as the penumbra of packages that provide pysat with data sources, or those that use pysat as an Instrument independent analysis tool.
@@ -74,7 +74,7 @@ Where do you host conversations about project development and governance (e.g. m
 
 What license(s) does your project currently use? This question is required. *
 
- - BSD 3-Clause "New" or "Revised" License
+ - BSD 3-Clause "New" or "Revised" License.
 
 Does your project have a contributor Code of Conduct? This question is required. *
 
@@ -93,19 +93,3 @@ Your Email: This question is required. *
 
 
 Questions or Comments:
-
-
-
-OLD/MAYBE:
-
- - Some of the pysat developers host the 'Snakes on a Spaceship' annual session at the CEDAR Workshop. This Python focused session was founded by the pysat team in 2016 and has continued on to involve non-pysat members of the ionospheric Python community. This session include tutorials in each session to help students and scientists improve their development skills as well as provide a platform for other community packages to share their results.
-
- - One founding pysat member on session committee already replaced with a non-pysat developer. An additional seat just vacated with an open call made at last session.
-
-
-
-AGB: I think these two points are a bit too "story telling" and less informative.  I like the examples of Gayatri, as that is a clear example that demonstrates mentorship.  I made a few adjustments to the wording above (couldn't find the SRI acronym definition, but it's a company name so maybe it's ok?  I added it to show pysat usage in industry, government, and academia.
-
- - Dr. Angeline Burrell was pysat's first external user and first additional core developer. Dr. Burrell first installed the package while at the University of Leicester supporting measurements from the Super Dual Auroral Radar Network (SuperDARN), an international collaboration of resources and scientists. Development began as part of funded work at The University of Texas at Dallas with Dr. Russell Stoneback. Dr. Burrell continued to use pysat as part of her scientific toolset while at NRL which eventually resulted in the coupling of pysat to NRL's research as part of the DARPA effort.
-
- - Dr. Jeff Klenzing (I forgot the precipitating event for pysat work. Sorry!)
