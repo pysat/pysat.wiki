@@ -39,7 +39,7 @@ How does your project relate to or integrate with the existing ecosystem of NumF
 
  - pysat builds upon numpy, scipy, pandas, and xarray packages.
  - pysat serves the near-Earth space environment, a space science community whose research and development needs are not currently represented in NumFOCUS through Astropy or SunPy.  
- - pysat can load and interact with all kinds of time-dependent data, not just near-Earth space data sets
+ - pysat can load and interact with all kinds of time-dependent data, not just near-Earth space data sets.
  - The recent pysat v3.0 release re-scoped pysat to enable it to act as a framework for disparate data management and analysis projects. 
 
 Describe how your project furthers the NumFOCUS mission: This question is required. *
@@ -58,7 +58,7 @@ Any comments you’d like to make on the number of your active contributors:
 
 What is your project doing to attract and/or mentor new contributors and maintainers? This question is required. *
  - Dr. Jonathon Smith used pysat as a student for his dissertation in space science at the University of Texas at Dallas (UTD). (Should I mention I wasn't on his committee?) After graduating he started working with the team by attending the pysat developer meetings and later, started making code contributions to the pysatNASA package, replacing support for pysatCDF in favor of CDFLib when loading CDF files. At a recent development meeting he volunteered/was assigned his first core pysat task, adding performance tracking.
- - Participated in heliospheric community hackathons
+ - Participated in heliospheric community hackathons.
  - Reaching out to developers of other projects where collaboration may be possible (e.g., SPRINTS, Kamodo, Resen). Worked with Dr. Ashton Reimer (SRI International) to get pysat integrated into Resen, a package intended to make creating reproducible scientific environments easier. Worked with Asher Pembroke, the originator of Kamodo, a NASA Community Coordinated Modeling Center (CCMC) tool for access, interpolation, and visualization of space weather models and data in python, which resulted in pysatKamodo, a coupling of pysat as a generalized data source within Kamodo. Initial talks have begun with SPRINTS as part of a potential collaborative funding proposal.
  - Encourage contributions from pysat users, ensuring long-term relevance and sustainability. To support this, we share pysat updates and research successes at community conferences. The next workshop is planned with a Python group at NASA Goddard Space Flight Center after the release of v3.0.1 to cover, in depth, how to add new instrument data sets to pysat.
  - In a similar vein, attracting new developers requires both a pool of interested scientists as well as a coupling of software development efforts to more traditional areas of career credit. While more established scientists may be able to couple existing projects with open source development this can present a greater challenge for students and early career researchers. The first overview of community developed Python packages in our field was led by Dr. Angeline Burrell, a pysat core developer, https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JA025877. Some of the pysat also developers host the 'Snakes on a Spaceship' annual session at the CEDAR Workshop. This Python focused session was founded by the pysat team in 2016 and has continued on to involve non-pysat members of the ionospheric Python community. This session include tutorials in each session to help students and scientists improve their development skills as well as provide a platform for other community packages to share their results. There were 4 independent workshop events at this years CEDAR covering Python and open, reproducible science. In 2016 there was only one. 
@@ -68,8 +68,8 @@ What is your project doing to attract and/or mentor new contributors and maintai
 
 Where do you host conversations about project development and governance (e.g. mailing lists, forums, etc.), and how many participants do you have?
 
- - GitHub wiki used to store meeting information and notes
- - Slack channel [Public Invitation Support In Progress]
+ - GitHub wiki used to store meeting information and notes.
+ - Slack channel. [Public Invitation Support In Progress]
  - Fortnightly developer meetings, which are announced on the slack channel and may be attended upon request.
 
 What license(s) does your project currently use? This question is required. *
