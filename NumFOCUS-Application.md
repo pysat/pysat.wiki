@@ -22,7 +22,8 @@ Does your project have a logo? This question is required. *
 
 Your project's Twitter handle or other social media handles/urls:
 (if applicable)
-@pysatDevelopers
+
+ - @pysatDevelopers
 
 Why do you want your project to join NumFOCUS? This question is required. *
 
@@ -33,7 +34,7 @@ Why do you want your project to join NumFOCUS? This question is required. *
 Are you applying for Fiscal Sponsorship or Affiliation? This question is required. *
 For more information, see https://numfocus.org/projects-overview
 
- - Fiscal Sponsorship
+ - Fiscal Sponsorship.
 
 How does your project relate to or integrate with the existing ecosystem of NumFOCUS tools? This question is required. *
 
@@ -62,7 +63,7 @@ What is your project doing to attract and/or mentor new contributors and maintai
  - Reaching out to developers of other projects where collaboration may be possible (e.g., SPRINTS, Kamodo, Resen). Worked with Dr. Ashton Reimer (SRI International) to get pysat integrated into Resen, a package intended to make creating reproducible scientific environments easier. Worked with Asher Pembroke, the originator of Kamodo, a NASA Community Coordinated Modeling Center (CCMC) tool for access, interpolation, and visualization of space weather models and data in python, which resulted in pysatKamodo, a coupling of pysat as a generalized data source within Kamodo. Initial talks have begun with SPRINTS as part of a potential collaborative funding proposal.
  - Encourage contributions from pysat users, ensuring long-term relevance and sustainability. To support this, we share pysat updates and research successes at community conferences. The next workshop is planned with a Python group at NASA Goddard Space Flight Center after the release of v3.0.1 to cover, in depth, how to add new instrument data sets to pysat.
  - In a similar vein, attracting new developers requires both a pool of interested scientists as well as a coupling of software development efforts to more traditional areas of career credit. While more established scientists may be able to couple existing projects with open source development this can present a greater challenge for students and early career researchers. The first overview of community developed Python packages in our field was led by Dr. Angeline Burrell, a pysat core developer, https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JA025877. Some of the pysat also developers host the 'Snakes on a Spaceship' annual session at the CEDAR Workshop. This Python focused session was founded by the pysat team in 2016 and has continued on to involve non-pysat members of the ionospheric Python community. This session include tutorials in each session to help students and scientists improve their development skills as well as provide a platform for other community packages to share their results. There were 4 independent workshop events at this years CEDAR covering Python and open, reproducible science. In 2016 there was only one. 
- - v3.x addressed community concerns about overhead, making pysat suitable for space physics research and space weather operations
+ - v3.x addressed community concerns about overhead, making pysat suitable for space physics research and space weather operations.
  - Worked with senior undergraduate CS students at UTD to extend pysat as part of their final design project. The group constructed the first incarnation of the Constellation class, intended to making working with a group of data sets easier.
  - Mentored Ms. Gayatri Iyer (graduate student) during a summer project to couple satellite measurements into an assimilative modeling system Thermosphere-Ionosphere-Electrodynamics General Circulation Model (TIE-GCM) at the University Corporation for Atmospheric Research (UCAR) in Colorado using pysat. Gayatri is now working at a fintech startup as a data scientist. Ms. Iyer recently emailed me about her latest position, noting "I would like to thank you for your guidance and patience with me when I was working on your projects. I learnt from you to be resilient, to try my best to learn anything I do not understand well and to have fun while doing that. May you continue to inspire and encourage more students."
 
