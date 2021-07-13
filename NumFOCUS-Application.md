@@ -91,7 +91,7 @@ Your Name (First & Last): This question is required. *
 Russell Stoneback
 
 Your Email: This question is required. *
-
+ - Intentionally left blank here
 
 Questions or Comments:
  - A formatted version of this application may be found at https://github.com/pysat/pysat/wiki/NumFOCUS-Application.
