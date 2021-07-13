@@ -88,7 +88,7 @@ https://numfocus.org/code-of-conduct
 
 Your Name (First & Last): This question is required. *
 
-Russell Stoneback
+ - Dr. Russell Stoneback
 
 Your Email: This question is required. *
  - Intentionally left blank on web based version
