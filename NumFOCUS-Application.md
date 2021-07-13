@@ -94,3 +94,5 @@ Your Email: This question is required. *
 
 
 Questions or Comments:
+ - A formatted version of this application may be found at https://github.com/pysat/pysat/wiki/NumFOCUS-Application.
+ - pysat v3.0.1 is in the final stages of a release candidate at the time of application. Notably windows support is improved. The pull request for the release candidate may be found at https://github.com/pysat/pysat/pull/821.
