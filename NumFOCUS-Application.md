@@ -70,8 +70,9 @@ What is your project doing to attract and/or mentor new contributors and maintai
 Where do you host conversations about project development and governance (e.g. mailing lists, forums, etc.), and how many participants do you have?
 
  - GitHub wiki used to store meeting information and notes.
- - Slack channel. [Public Invitation Support In Progress]
+ - Slack channel.
  - Fortnightly developer meetings, which are announced on the slack channel and may be attended upon request.
+ - Four developers regularly attend meetings.
 
 What license(s) does your project currently use? This question is required. *
 
