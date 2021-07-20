@@ -10,6 +10,7 @@
 
 [Release Text](https://github.com/pysat/pysat/wiki/Release-Text)
 
+[Roadmap](https://github.com/pysat/pysat/wiki/Roadmap-(Draft))
 
 [Funding Opportunities](https://github.com/rstoneback/pysat/wiki/Funding_Opportunities)
 
