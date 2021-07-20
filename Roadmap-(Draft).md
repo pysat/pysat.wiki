@@ -1,4 +1,4 @@
-The longer term vision for pysat is to generalize the current data handling/processing capabilities, as well as expand features intended for working with multiple data sets, to make pysat suitable for working with any combination of data. As pysat is intended to support the development of highly robust, and verifiable, scientific analysis and processing packages, pysat must produce each of its features with high quality unit tests and documentation.
+The longer term vision for pysat is to make the package suitable for working with any combination of data. To achieve this goal, pysat must at least generalize the current data handling/processing capabilities, as well as expand features intended for working with multiple data sets. As pysat is intended to support the development of highly robust, and verifiable, scientific analysis and processing packages, pysat must produce each of its features with high quality unit tests and documentation.
 
 # Instrument Class
  ## Data Support
