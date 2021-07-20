@@ -3,7 +3,7 @@ The longer term vision for pysat is to make the package suitable for working wit
 This document provides a broad and long term vision of pysat. Specific tasks associated with this roadmap may be found within the posted Issues as well as the Projects tab.
 
  ## Generality
-pysat was initially designed for space-science data sets however pysat's feature set works well on other types of data as well. Thus, space-science specific features, such as orbit iteration, will be upgraded to operate as a generalized real-time data pagination based upon custom user supplied conditions.
+pysat was initially designed for space-science data sets however pysat's feature set works well on other types of data as well. Thus, space-science specific features will be generalized as appropriate. For instance, pysat's orbit iteration will be upgraded to operate as a generalized real-time data pagination based upon custom user supplied conditions.
 
  ## User Experience
 
