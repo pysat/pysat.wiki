@@ -27,7 +27,7 @@ Providing a consistent, versatile, and easy to use interface is a core feature f
  While it is critical for scientific outputs to be correct, results that are equally correct but calculated quicker make it easier for scientists to fully explore a data set. A benchmarking solution will be implemented and used to identify areas with slow performance that could potentially be improved upon. 
 
  ## Documentation
-Robust, accurate, consistent, comprehensive, and easy to understand documentation is essential for any project presented to the community to build upon.
+Robust, accurate, consistent, comprehensive, and easy to understand documentation is essential for any project presented to the community to build upon. While great strides were made with the release of pysat v3.0, additional review and expansion of examples and discussion would be helpful to users. 
 
  ## Testing
 Unit tests confirming pysat behaves as expected is fundamental to the scientific goals of the project. While unit test coverage is high,  a general review of all the unit tests needs to be performed. In particular, unit tests written early in the project need to be brought up to project standards. The test suite needs additional organization as many files are too long. Further, tests need to be expanded to ensure that more combinations of features are engaged at once to ensure interoperability. 
