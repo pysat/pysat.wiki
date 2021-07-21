@@ -11,6 +11,8 @@ pysat was initially designed for space-science data sets however pysat's feature
  ## Multiple Data Sources
  The Instrument class is designed to work on a single data source at a time. For multiple data sources pysat is developing a Constellation class that operates on multiple Instrument objects and will include methods designed to assist in merging multiple data sets together. The Constellation class will feature compatibility with the simpler Instrument object when possible, however, given the additional complexity when working with multiple sources this may not always be possible. Long term we intend on providing functionality that can merge a Constellation into a 'live' Instrument object for greatest compatibility.
 
+ ## Metapackage
+
  ## File Support
 
  ## Data Iteration
@@ -27,4 +29,3 @@ Providing a consistent, versatile, and easy to use interface is a core feature f
  ## Testing
 
 
-# Metapackage
