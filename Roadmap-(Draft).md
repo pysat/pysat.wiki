@@ -32,3 +32,5 @@ Robust, accurate, consistent, comprehensive, and easy to understand documentatio
  ## Testing
 The unit test suite 
 
+ ## pysatPenumbra
+The development of analysis packages built on pysat has historically revealed areas for improvement. Active engagement with these publicly developed packages helps ensure pysat's solutions are practical and responsive to community requirements. 
