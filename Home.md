@@ -2,6 +2,8 @@ Welcome to the pysat wiki!
 
 [Ecosystem Status Chart](https://github.com/pysat/pysat/wiki/Pysat-Ecosystem-Status-Chart)
 
+[Roadmap](https://github.com/pysat/pysat/wiki/Roadmap-(Draft))
+
 [Frequently Asked Questions](https://github.com/rstoneback/pysat/wiki/FAQ)
 
 [Guidelines for Data Sets](https://github.com/pysat/pysat/wiki/Guidelines-for-Data-Sets)
