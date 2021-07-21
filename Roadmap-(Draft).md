@@ -6,16 +6,25 @@ This document provides a broad and long term vision of pysat. Specific tasks ass
 pysat was initially designed for space-science data sets however pysat's feature set works well on other types of data as well. Thus, space-science specific features will be generalized as appropriate. For instance, pysat's orbit iteration will be upgraded to operate as a generalized real-time data pagination based upon custom user supplied conditions.
 
  ## Data Support
- The instrument class current supports both pandas and xarray formats, covering one and multi-dimensional data that can be loaded into memory. Even larger data sets would require that pysat integrate a data format such as Dask. To cover the needs of any potential user, an ideal solution would be for pysat to implement a clear public mechanism for users to add their own data formats. Commonalities observed after integrating dask, pandas, and xarray should provide a viable path forward for this generalization.
+ The Instrument class current supports both pandas and xarray formats, covering one and multi-dimensional data that can be loaded into memory. Even larger data sets would require that pysat integrate a data format such as Dask. To cover the needs of any potential user, an ideal solution would be for pysat to implement a clear public mechanism for users to add their own data formats. Commonalities observed after integrating dask, pandas, and xarray should provide a viable path forward for this generalization.
+
+ ## Multiple Data Sources
+ The Instrument class is designed to work on a single data source at a time. For multiple data sources pysat is developing a Constellation class that operates on multiple Instrument objects and will include methods designed to assist in merging multiple data sets together. The Constellation class will feature compatibility with the simpler Instrument object when possible, however, given the additional complexity when working with multiple sources this may not always be possible. Long term we intend on providing functionality that can merge a Constellation into a 'live' Instrument object for greatest compatibility, with all of the requisite data loading, access, and iteration capabilities.
+
+ ## File Support
 
  # User Experience
+Providing a consistent, versatile, and easy to use interface is a core feature for pysat. Historically speaking, the general public has not had access to the same 
 
  ## Performance
  While it is critical for scientific outputs to be correct, results that are equally correct but calculated quicker make it easier for scientists to fully explore a data set. A benchmarking solution will be implemented and used to identify areas with slow performance that could potentially be improved upon. 
 
+ ## Documentation
+
+ ## Testing
 
 
- ## File Support
+
 
 
 
