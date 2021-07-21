@@ -20,6 +20,9 @@ pysat currently supports both data and metadata as well as the ability to create
  ## Data Iteration
  pysat currently features orbit iteration, a feature that transparently provides complete orbits (across day/file breaks) calculated in real time. A variety of orbit types are supported, each of which maps to a method looking for a particular signal in the data to trigger upon. Improving access to this area enables generalized real-time data pagination based upon custom user supplied conditions. Ensuring good performance under a variety of conditions requires upgrading and generalizing pysat's data cacheing.
 
+
+***
+
  # User Experience
 Providing a consistent, versatile, and easy to use interface is a core feature for pysat. The user experience encompasses all interactions with the package, from the code itself, to the unit tests that help ensure robustness, as well as the available documentation.
 
