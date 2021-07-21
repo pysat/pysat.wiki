@@ -27,6 +27,7 @@ Providing a consistent, versatile, and easy to use interface is a core feature f
  While it is critical for scientific outputs to be correct, results that are equally correct but calculated quicker make it easier for scientists to fully explore a data set. A benchmarking solution will be implemented and used to identify areas with slow performance that could potentially be improved upon. 
 
  ## Documentation
+Robust, accurate, consistent, comprehensive, and easy to understand documentation is essential for any project presented to the community to build upon.
 
  ## Testing
 
