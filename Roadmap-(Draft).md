@@ -30,7 +30,7 @@ Providing a consistent, versatile, and easy to use interface is a core feature f
 Robust, accurate, consistent, comprehensive, and easy to understand documentation is essential for any project presented to the community to build upon.
 
  ## Testing
-The unit test suite 
+Unit tests confirming pysat behaves as expected is fundamental to the scientific goals of the project. While unit test coverage is high,  a general review of all the unit tests needs to be performed. In particular, unit tests written early in the project need to be brought up to project standards. The test suite needs additional organization as many files are too long. Further, tests need to be expanded to ensure that more combinations of features are engaged at once to ensure interoperability. 
 
  ## pysatPenumbra
 The development of analysis packages built on pysat has historically revealed areas for improvement. Active engagement with these publicly developed packages helps ensure pysat's solutions are practical and responsive to community requirements. 
