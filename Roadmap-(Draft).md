@@ -27,9 +27,4 @@ Providing a consistent, versatile, and easy to use interface is a core feature f
  ## Testing
 
 
-
-
-
-
-# Constellation Class
-
+# Metapackage
