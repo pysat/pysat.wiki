@@ -14,7 +14,7 @@ pysat was initially designed for space-science data sets however pysat's feature
  ## File Support
 
  ## Data Iteration
- pysat currently features orbit iteration, a feature that transparently provides complete orbits (across day/file breaks) calculated in real time. A variety of orbit types are supported, each of which maps to a method looking for a particular signal in the data to trigger upon. Improving access to this area enables generalized real-time data pagination based upon custom user supplied conditions.
+ pysat currently features orbit iteration, a feature that transparently provides complete orbits (across day/file breaks) calculated in real time. A variety of orbit types are supported, each of which maps to a method looking for a particular signal in the data to trigger upon. Improving access to this area enables generalized real-time data pagination based upon custom user supplied conditions. Ensuring good performance under a variety of conditions requires upgrading and generalizing pysat's data cacheing.
 
  # User Experience
 Providing a consistent, versatile, and easy to use interface is a core feature for pysat. Historically speaking, the general public has not had access to the same 
