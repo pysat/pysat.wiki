@@ -5,26 +5,38 @@ This document provides a broad and long term vision of pysat. Specific tasks ass
  # Generality
 pysat was initially designed for space-science data sets however pysat's feature set works well on other types of data as well. Where appropriate, space-science specific features will be generalized for a wider audience. 
 
+AGB: does it matter where we started?
+
  ## Data Support
  The Instrument class currently supports both pandas and xarray formats, covering one and multi-dimensional data that can be loaded into memory. Even larger data sets would require that pysat integrate a data format such as Dask. To cover the needs of any potential user, an ideal solution would be for pysat to implement a clear public mechanism for users to add their own data formats. Commonalities observed after integrating dask, pandas, and xarray should provide a viable path forward for this generalization.
 
+AGB: "an ideal solution would be for pysat to implement a clear public mechanism for users to add their own data formats" <- This seems like a lot of work and hard to support.
+
  ## Multiple Data Sources
- The Instrument class is designed to work on a single data source at a time. For multiple data sources pysat is developing a Constellation class that operates on multiple Instrument objects and will include methods designed to assist in merging multiple data sets together. The Constellation class will feature compatibility with the simpler Instrument object when possible, however, given the additional complexity when working with multiple sources this may not always be possible. Long term we intend on providing functionality that can merge a Constellation into a 'live' Instrument object for greatest compatibility.
+ The Instrument class is designed to work on a single data source at a time. For multiple data sources pysat is developing a Constellation class that operates on multiple Instrument objects and will include methods designed to assist in merging multiple data sets together. The Constellation class will feature compatibility with the simpler Instrument object when possible. However, given the additional complexity when working with multiple sources this may not always be possible. Long term, we intend on providing functionality that can merge a Constellation into a 'live' Instrument object for greatest compatibility.
 
  ## Metapackage
 The minimal barriers to entry in open source software allows for a large variety of packages, each with its own approach to a problem. A disadvantage of the setup is the variety of packages may not have been developed with interoperability in mind, presenting challenges when attempting to combine these disparate packages towards a common goal. pysat's versatility when coupling to data sources may be used to connect these isolated packages together using pysat an intermediary. Once a package is connected to pysat then that functionality becomes available to all packages that incorporate pysat as a source. The value and functionality of this large scale pysat metapackage increases exponentially with every new connection. 
 
+AGB: This just describes what happens when you have community buy-in for a package.  How is this describing where we're going?
+
  ## File Support
-pysat currently supports both data and metadata as well as the ability to create netCDF4 files, via underlying packages, to satisfy the formatting requirements for NASA satellite missions. This support needs to be equalized across all underlying data formats, and support for customized user files needs to be maintained. To ensure the widest compatibility with the world's data sources pysat's filename parser should be upgraded for additional generality. 
+pysat currently supports DOING WHAT TO both data and metadata as well as the ability to create netCDF4 files, via underlying packages, to satisfy the formatting requirements for NASA satellite missions. This support needs to be equalized across all underlying data formats, and support for customized user files needs to be maintained. To ensure the widest compatibility with the world's data sources pysat's filename parser should be upgraded for additional generality (SPECIFY WHAT IS MISSING). 
+
+AGB: "the formatting requirements for NASA satellite missions" <- does this have a name?
+AGB: "equalized across all underlying data formats" <- ?
 
  ## Data Iteration
  pysat currently features orbit iteration, a feature that transparently provides complete orbits (across day/file breaks) calculated in real time. A variety of orbit types are supported, each of which maps to a method looking for a particular signal in the data to trigger upon. Improving access to this area enables generalized real-time data pagination based upon custom user supplied conditions. Ensuring good performance under a variety of conditions requires upgrading and generalizing pysat's data cacheing.
 
+AGB: Should non-orbit data iteration possibilities be considered here?  What would that look like?
 
 ***
 
  # User Experience
 Providing a consistent, versatile, and easy to use interface is a core feature for pysat. The user experience encompasses all interactions with the package, from the code itself, to the unit tests that help ensure robustness, as well as the available documentation.
+
+AGB: This scope seems too big.  At a minimum, I wouldn't include unit tests here.  I also think performance should be separate.
 
  ## Performance
  While it is critical for scientific outputs to be correct, results that are equally correct but calculated quicker make it easier for scientists to fully explore a data set. A benchmarking solution will be implemented and used to identify areas with slow performance that could potentially be improved upon. 
@@ -37,3 +49,5 @@ Unit tests confirming pysat behaves as expected is fundamental to the scientific
 
  ## pysatPenumbra Modules
 The development of analysis packages built on pysat has historically revealed areas for improvement. Active engagement with these publicly developed packages helps ensure pysat's solutions are practical and responsive to community requirements. 
+
+AGB: Throughout, the roadmap seems very general; I expected it to provide the desired destination and expected path to get there.  That might be a misunderstanding on my part.
