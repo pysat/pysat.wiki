@@ -6,12 +6,14 @@ This document provides a broad and long term vision of pysat. Specific tasks ass
 pysat was initially designed for space-science data sets however pysat's feature set works well on other types of data as well. Where appropriate, space-science specific features will be generalized for a wider audience. 
 
 AGB: does it matter where we started?
+
 RAS: Officially, no. For fun though, 'I'm still Jenny from the block.'
 
  ## Data Support
  The Instrument class currently supports both pandas and xarray formats, covering one and multi-dimensional data that can be loaded into memory. Even larger data sets would require that pysat integrate a data format such as Dask. To cover the needs of any potential user, an ideal solution would be for pysat to implement a clear public mechanism for users to add their own data formats. Commonalities observed after integrating dask, pandas, and xarray should provide a viable path forward for this generalization.
 
 AGB: "an ideal solution would be for pysat to implement a clear public mechanism for users to add their own data formats" <- This seems like a lot of work and hard to support.
+
 RAS: "The intent was to outline a long-term vision of work that doesn't require much in the way of continual updating"
 
  ## Multiple Data Sources
@@ -21,6 +23,7 @@ RAS: "The intent was to outline a long-term vision of work that doesn't require 
 The minimal barriers to entry in open source software allows for a large variety of packages, each with its own approach to a problem. A disadvantage of the setup is the variety of packages may not have been developed with interoperability in mind, presenting challenges when attempting to combine these disparate packages towards a common goal. pysat's versatility when coupling to data sources may be used to connect these isolated packages together using pysat an intermediary. Once a package is connected to pysat then that functionality becomes available to all packages that incorporate pysat as a source. The value and functionality of this large scale pysat metapackage increases exponentially with every new connection. 
 
 AGB: This just describes what happens when you have community buy-in for a package.  How is this describing where we're going?
+
 RAS: The plan above doesn't actually require buy-in for pysat to integrate a suite of tools into a larger functional package. Being able to use pysat as a tool to address one of the fundamental issues in open source development is a valuable feature.
 
  ## File Support
@@ -28,13 +31,15 @@ pysat currently supports DOING WHAT TO both data and metadata as well as the abi
 
 AGB: "the formatting requirements for NASA satellite missions" <- does this have a name?
 AGB: "equalized across all underlying data formats" <- ?
+
 RAS: array is a hanger on in terms of writing files. Your current pull is addressing this type of thing.
 
  ## Data Iteration
  pysat currently features orbit iteration, a feature that transparently provides complete orbits (across day/file breaks) calculated in real time. A variety of orbit types are supported, each of which maps to a method looking for a particular signal in the data to trigger upon. Improving access to this area enables generalized real-time data pagination based upon custom user supplied conditions. Ensuring good performance under a variety of conditions requires upgrading and generalizing pysat's data cacheing.
 
 AGB: Should non-orbit data iteration possibilities be considered here?  What would that look like?
-RAS: I'm not exactly sure. Any discrete event. This is a forward looking generalization of pysat.
+
+RAS: I'm not exactly sure. Any discrete event. This is a forward looking generalization of pysat and I was thinking of non-space science data sets. 
 ***
 
  # User Experience
@@ -55,6 +60,7 @@ Unit tests confirming pysat behaves as expected is fundamental to the scientific
 The development of analysis packages built on pysat has historically revealed areas for improvement. Active engagement with these publicly developed packages helps ensure pysat's solutions are practical and responsive to community requirements. 
 
 AGB: Throughout, the roadmap seems very general; I expected it to provide the desired destination and expected path to get there.  That might be a misunderstanding on my part.
+
 RAS: I looked at numpy (https://numpy.org/neps/roadmap.html) and pandas (https://pandas.pydata.org/about/roadmap.html) for examples of NumFocus approved roadmaps. I thought a general, high-level view would be a place to start. For more specific breakdowns my thinking was/is that the projects and issues tracker in GitHub are better for that than a wiki.
 
 The NumFocus docs on roadmap are 'A project roadmap is an important document for fiscally sponsored projects because it shows that the project is mature enough to have a longer-term vision. This is also a crucial item for attracting significant funding to a project.'
