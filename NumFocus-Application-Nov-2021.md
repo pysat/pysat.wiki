@@ -97,10 +97,9 @@ Does your project have a contributor Code of Conduct? This question is required.
 
  - Yes.
 
-Projects must adopt the NumFOCUS Code of Conduct or one similar in spirit. Please tell us how you plan to meet this requirement:
-https://numfocus.org/code-of-conduct
+Please provide a link to your Code of Conduct:
 
- - Our current code of conduct is adapted from the Contributor Covenant version 1.4, and is in similar spirit to NumFOCUS. pysat will continue to be a good community member in the future and to follow appropriate best practices commensurate with resources available to the pysat team.
+ - https://github.com/pysat/pysat/blob/main/CODE_OF_CONDUCT.md
 
 Your Name (First & Last): This question is required. *
 
