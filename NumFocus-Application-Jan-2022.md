@@ -23,20 +23,20 @@ Does your project have a logo? This question is required. *
 Your project's Twitter handle or other social media handles/urls:
 (if applicable)
 
- - @pysatDevelopers
+ - @pysatDevelopers @DrRussStoneback
 
 Why do you want your project to join NumFOCUS? This question is required. *
 
- - pysat is currently part of the pythonHelioPhysics Community (pyHC), along with SunPy and others, with a focus on heliophysics space science. pysat currently includes space science as a primary data mission but is capable of operating within a larger data community. An association with NumFOCUS would help pysat achieve its mission of making loading, processing, and analyzing the world's data easier.
+ - pysat is currently part of the Python in HelioPhysics Community (PyHC), along with SunPy and others, with a focus on heliophysics space science. pysat currently includes space science as a primary data mission but is capable of operating within a larger data community. An association with NumFOCUS would help pysat achieve its mission of making loading, processing, and analyzing the world's data easier.
 
- - The founder and lead developer is leaving a tenure-track position to start a sole proprietorship. A planned proposal to the NSF, in collaboration with pyHC, to expand pysat's capability to easily form metapackages across multiple science domains, using pyHC as the initial testing ground, is not currently possible without an associated non-profit entity capable of submitting NSF proposals. 
+ - The founder and lead developer is leaving a tenure-track position to start a sole proprietorship. A planned proposal to the NSF, in collaboration with pyHC, to expand pysat's capability to easily form metapackages across multiple science domains, using pyHC as the initial testing ground, is not currently possible without an associated non-profit entity capable of submitting NSF proposals. While pysat is not currently applying for fiscal sponsorship pysat may do so in the future. 
 
  - While integration with the larger NumFOCUS community has been intended for several years, the previous pysat v2.x and earlier series contained all of the data sources and analysis tools within a single monolithic package. The transition to v3.0 has focused on making community adoption and use a priority, thus making an application now more appropriate. 
 
 Are you applying for Fiscal Sponsorship or Affiliation? This question is required. *
 For more information, see https://numfocus.org/projects-overview
 
- - Fiscal Sponsorship.
+ - Affiliation.
 
 How does your project relate to or integrate with the existing ecosystem of NumFOCUS tools? This question is required. *
 
@@ -63,6 +63,8 @@ Any comments you’d like to make on the number of your active contributors:
  - Contributions distributed across pysat itself as well as the penumbra of packages that provide pysat with data sources, or those that use pysat as an Instrument independent analysis tool.
 
 What is your project doing to attract and/or mentor new contributors and maintainers? This question is required. *
+ - Engaging with the twitter community by posting jupyter notebook examples of how pysat can be used to solve space science problems.
+
  - Dr. Jonathon Smith independently used pysat as a student for his dissertation in space science at the University of Texas at Dallas (UTD). Dr. Smith started using pysat in early 2017 after asking non-committee member and pysat lead developer, Dr. Russell Stoneback, for a recommendation on Python tools adapted for space science. Dr. Smith spent several years as a helpful user reporting bugs and experiences, later progressed to attending the developer meetings to stay abreast of changes, and finally accepted his first developer assignment. 
 
  - Participated in heliospheric community hackathons.
@@ -109,6 +111,4 @@ Your Email: This question is required. *
  - Intentionally left blank on web based version
 
 Questions or Comments:
- - A formatted version of this application may be found at https://github.com/pysat/pysat/wiki/NumFOCUS-Application.
-
- - pysat v3.0.1 is in the final stages of a release candidate at the time of application. Notably windows support is improved. The pull request for the release candidate may be found at https://github.com/pysat/pysat/pull/821.
+ - A formatted version of this application may be found at https://github.com/pysat/pysat/wiki/NumFocus-Application-Jan-2022.
