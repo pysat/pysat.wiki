@@ -1,5 +1,7 @@
 [Next Meeting](https://github.com/pysat/pysat/wiki/Somewhere_in_Time_and_Space...)
 
+[2022_01_22](https://github.com/pysat/pysat/wiki/2022_01_12)
+
 [2021_12_08](https://github.com/pysat/pysat/wiki/2021_12_08)
 
 [2021_11_24](https://github.com/pysat/pysat/wiki/2021_11_24)
