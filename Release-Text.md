@@ -1,5 +1,7 @@
 Text for each release
 
+[pysatCDF 0.3.2](https://github.com/pysat/pysat/wiki/pysatCDF-v0.3.2-Release-Text)
+
 [pysatSeasons 0.2.0](http://github.com/pysat/pysat/wiki/pysatSeasonsv0.2.0-Release-Text)
 
 [v2.2.1](https://github.com/pysat/pysat/wiki/v2.2.1-Release-Text)
