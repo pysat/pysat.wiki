@@ -7,7 +7,8 @@ Name: v0.3.2
 pysatCDF leverages the NASA provided Common Data Format (CDF) libraries to provide fast access to 1D and 2D CDF data from Python.
 
 
-### Changelog
+[0.3.2] - 2022-05-13
+--------------------
 * New Features
   * Compatible with pysat v3.0+
 * Deprecations
