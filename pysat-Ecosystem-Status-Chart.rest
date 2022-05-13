@@ -201,15 +201,15 @@ pysatCDF
      - Coveralls
      - ReadTheDocs
    * - main
-     - .. image:: https://travis-ci.org/pysat/pysatCDF.svg?branch=main
-         :target: https://travis-ci.org/pysat/pysatCDF
+     - .. image:: https://github.com/pysat/pysatCDF/actions/workflows/main.yml/badge.svg?branch=main
+         :target: https://github.com/pysat/pysatCDF/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatCDF/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatCDF?branch=main
      - .. image:: https://readthedocs.org/projects/pysatcdf/badge/?version=main
          :target: http://pysatcdf.readthedocs.io/en/main/
    * - develop
-     - .. image:: https://travis-ci.org/pysat/pysatCDF.svg?branch=develop
-         :target: https://travis-ci.org/pysat/pysatCDF
+     - .. image:: https://github.com/pysat/pysatCDF/actions/workflows/main.yml/badge.svg?branch=develop
+         :target: https://github.com/pysat/pysatCDF/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatCDF/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatCDF?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatcdf/badge/?version=develop
