@@ -4,15 +4,17 @@ Text for each release
 
 [pysatSeasons 0.2.0](http://github.com/pysat/pysat/wiki/pysatSeasonsv0.2.0-Release-Text)
 
-[v2.2.1](https://github.com/pysat/pysat/wiki/v2.2.1-Release-Text)
+[pysat v2.2.1](https://github.com/pysat/pysat/wiki/v2.2.1-Release-Text)
 
-[v2.2.2](https://github.com/pysat/pysat/wiki/v2.2.2-Release-Text)
+[pysat v2.2.2](https://github.com/pysat/pysat/wiki/v2.2.2-Release-Text)
 
-[v2.3.0](https://github.com/pysat/pysat/wiki/v2.3.0-Release-Text)
+[pysat v2.3.0](https://github.com/pysat/pysat/wiki/v2.3.0-Release-Text)
 
-[v3.0](https://github.com/pysat/pysat/wiki/v3.0-Release-Text)
+[pysat v3.0](https://github.com/pysat/pysat/wiki/v3.0-Release-Text)
 
-[v3.0.1](https://github.com/pysat/pysat/wiki/v3.0.1-Release-Text)
+[pysat v3.0.1](https://github.com/pysat/pysat/wiki/v3.0.1-Release-Text)
+
+[pysat v3.0.2](https://github.com/pysat/pysat/wiki/v3.0.2-Release-Text)
 
 
 
