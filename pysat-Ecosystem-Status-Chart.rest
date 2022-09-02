@@ -275,8 +275,8 @@ pysatModels (pre-release)
      - Coveralls
      - ReadTheDocs
    * - main
-     - .. image:: https://travis-ci.com/pysat/pysatModels.svg?branch=main
-         :target: https://travis-ci.com/pysat/pysatModels
+     - .. image:: https://github.com/pysat/pysatModels/actions/workflows/main.yml/badge.svg?branch=main
+         :target: https://github.com/pysat/pysatModels/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatModels/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatModels?branch=main
      - .. image:: https://readthedocs.org/projects/pysatmodels/badge/?version=main
@@ -314,7 +314,7 @@ pysatSeasons (pre-release)
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=main
      - .. image:: https://readthedocs.org/projects/pysatseasons/badge/?version=main
          :target: http://pysatseasons.readthedocs.io/en/main/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.3/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.2.0/main
    * - develop
      - .. image:: https://github.com/pysat/pysatSeasons/actions/workflows/main.yml/badge.svg?branch=develop
          :target: https://github.com/pysat/pysatSeasons/actions/workflows/main.yml
@@ -322,7 +322,7 @@ pysatSeasons (pre-release)
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatseasons/badge/?version=develop
          :target: http://pysatseasons.readthedocs.io/en/develop/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.1.3/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.2.0/develop
 
 
 
