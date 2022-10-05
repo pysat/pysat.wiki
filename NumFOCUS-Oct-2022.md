@@ -1,0 +1,142 @@
+What is the name of your project? This question is required. *
+
+ - Python Satellite Data Analysis Toolkit (pysat)
+
+Please provide the url of your project's (primary) repo:
+
+ - https://github.com/pysat/pysat
+
+Your project's website:
+(if applicable)
+ - https://github.com/pysat
+ - https://pysat.readthedocs.io/en/latest/index.html
+
+Please provide a summary description of your project in a few sentences: This question is required. *
+
+
+ - pysat implements the general process of space science data analysis, from beginning to end, in an instrument-independent manner. This toolkit uses an Instrument object that enables systematic but versatile analysis of science data from a variety of platforms within a single easy-to-use interface, abstracting away all of the tedious file, data handling, and processing issues. Basic functions such as downloading, loading, and cleaning are included for all supported instruments/data sets. While incubated in a space science environment, pysat is capable of processing the world's data.  
+
+Does your project have a logo? This question is required. *
+
+ - Yes.
+
+Your project's Twitter handle or other social media handles/urls:
+(if applicable)
+
+ - @pysatDevelopers @DrRussStoneback
+
+Why do you want your project to join NumFOCUS? This question is required. *
+
+ - pysat is currently part of the Python in HelioPhysics Community (PyHC), along with SunPy and others, with a focus on heliophysics space science. pysat currently includes space science as a primary data mission but is capable of operating within a larger data community. An association with NumFOCUS would help pysat achieve its mission of making loading, processing, and analyzing the world's data easier.
+
+ - The founder and lead developer is leaving a tenure-track position to start a sole proprietorship. A planned proposal to the NSF, in collaboration with pyHC, to expand pysat's capability to easily form metapackages across multiple science domains, using pyHC as the initial testing ground, is not currently possible without an associated non-profit entity capable of submitting NSF proposals. While pysat is not currently applying for fiscal sponsorship pysat may do so in the future. 
+
+ - While integration with the larger NumFOCUS community has been intended for several years, the previous pysat v2.x and earlier series contained all of the data sources and analysis tools within a single monolithic package. The transition to v3.0 has focused on making community adoption and use a priority, thus making an application now more appropriate. 
+
+Are you applying for Fiscal Sponsorship or Affiliation? This question is required. *
+For more information, see https://numfocus.org/projects-overview
+
+ - fiscal.
+ - grantor - grantee
+
+governance document location
+
+roadmap location
+
+how to get started documentation
+
+names of addresses of document signers
+
+leadership body - the pysateers
+
+mailing address
+
+Please provide a short description of your project geared toward funders/grantors/non-expert audience:
+
+Please provide a short project description for developers/users:
+
+Please provide us with a a few sentences describing the known applications of your project:
+
+Please provide us with project Industry, Languages, and Applications tags:
+
+Any upcoming or annual events held by your project:
+
+Link to your project's blog or newsletter:
+(if applicable)
+
+
+
+How does your project relate to or integrate with the existing ecosystem of NumFOCUS tools? This question is required. *
+
+ - pysat builds upon numpy, scipy, pandas, and xarray packages.
+
+ - pysat serves the near-Earth space environment, a space science community whose research and development needs are not currently represented in NumFOCUS through Astropy or SunPy.
+  
+ - pysat can load and interact with all kinds of time-dependent data, not just near-Earth space data sets.
+
+ - The recent pysat v3.0 release re-scoped pysat to enable it to act as a framework for disparate data management and analysis projects. 
+
+Describe how your project furthers the NumFOCUS mission: This question is required. *
+https://numfocus.org/community/mission
+
+ - pysat directly enables the open development and use of open-source software when processing scientific measurements from satellite and ground-based missions for use in publications, consistent with the NumFOCUS mission to 'promote open practices in research, data, and scientific computing.' pysat is/has been used for processing scientific satellite measurements for multiple missions, including outputs from the Ion Velocity Meter on the National Aeronautics and Space Administration (NASA) Ionospheric Connections Explorer (ICON), National Oceanic and Atmospheric Administration (NOAA)/National Space Organization (NSPO) Constellation Observing System for Meteorology, Ionosphere, and Climate-2 (COSMIC-2), NASA Coupled Ion Neutral Dynamics Investigation (CINDI) on the Communication/Navigation Outage Forecasting System (C/NOFS), NASA Scintillation Observations and Response of the Ionosphere to Electrodynamics (SORTIE) CubeSat, as well as upcoming CubeSat missions. pysat is also being used as a foundational tool for integrating a variety of data sets into a next generation space weather prediction system as part of Defense Advanced Research Projects Agency (DARPA) funded work managed at the Naval Research Laboratory (NRL). The pysat ethos and original feature set is more completely described in the Journal of Geophysical Research - Space Physics as the cover article in June 2018, https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JA025297. JGR-Space Physics is a leading journal in the field and has not traditionally been a journal for software publications.
+
+ - A relationship with NumFOCUS could introduce pysat to a wider community and contribute to 'make impactful discoveries for a better world' using open source technologies. pysat's feature set has been developed and refined for more than a decade and is a highly capable package for working with data. The current pysat ecosystem includes data source support plugins for pysat such as pysatNASA, pysatMadrigal, pysatCDAAC, pysatModels, and pysatSpaceWeather, as well as some analysis (pysatSeasons, pysatModels), visualization (pysatKamodo), and satellite mission support (pysatMissions) packages that build on top of pysat. While the content of space science data may be different than in other industries, the general challenges when working with data scales across domains. pysat's design enables interaction with, and analysis of, data from almost any source. Expanding pysat's features and range of readily available data support packages directly furthers the NumFOCUS mission of promoting 'open practices in research, data, and scientific computing.'
+
+How many active contributors does your project currently have? This question is required. *
+
+ - Four.
+
+Any comments you’d like to make on the number of your active contributors:
+ - Contributions distributed across pysat itself as well as the penumbra of packages that provide pysat with data sources, or those that use pysat as an Instrument independent analysis tool.
+
+What is your project doing to attract and/or mentor new contributors and maintainers? This question is required. *
+ - Engaging with the twitter community by posting jupyter notebook examples of how pysat can be used to solve space science problems.
+
+ - Dr. Jonathon Smith independently used pysat as a student for his dissertation in space science at the University of Texas at Dallas (UTD). Dr. Smith started using pysat in early 2017 after asking non-committee member and pysat lead developer, Dr. Russell Stoneback, for a recommendation on Python tools adapted for space science. Dr. Smith spent several years as a helpful user reporting bugs and experiences, later progressed to attending the developer meetings to stay abreast of changes, and finally accepted his first developer assignment. 
+
+ - Participated in heliospheric community hackathons.
+
+ - Reaching out to developers of other projects where collaboration may be possible (e.g., SPRINTS, Kamodo, Resen). Worked with Dr. Ashton Reimer (SRI International) to get pysat integrated into Resen, a package intended to make creating reproducible scientific environments easier. Worked with Mr. Asher Pembroke (Predictive Science), the originator of Kamodo, a NASA Community Coordinated Modeling Center (CCMC) tool for access, interpolation, and visualization of space weather models and data in Python, which resulted in pysatKamodo, a coupling of pysat as a generalized data source within Kamodo. Initial talks have begun with Mr. Alec Engell (NextGen Federal Systems) for including SPRINTS as part of a potential collaborative funding proposal.
+
+ - Encourage contributions from pysat users, ensuring long-term relevance and sustainability. To support this, we share pysat updates and research successes at community conferences. The next workshop is planned with a Python group at NASA Goddard Space Flight Center after the release of v3.0.1 to cover, in depth, how to add new instrument data sets to pysat.
+
+ - In a similar vein, attracting new developers requires both a pool of interested scientists as well as a coupling of software development efforts to more traditional areas of career credit. While more established scientists may be able to couple existing projects with open source development this can present a greater challenge for students and early career researchers. The first overview of community developed Python packages in our field was led by Dr. Angeline Burrell, a pysat core developer, https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JA025877. Some of the pysat also developers host the 'Snakes on a Spaceship' annual session at the CEDAR Workshop. This Python focused session was founded by the pysat team in 2016 and has continued on to involve non-pysat members of the ionospheric Python community. This session include tutorials in each session to help students and scientists improve their development skills as well as provide a platform for other community packages to share their results. There were 4 independent workshop events at this years CEDAR covering Python and open, reproducible science. In 2016 there was only one. 
+
+ - v3.x addressed community concerns about overhead, making pysat suitable for space physics research and space weather operations.
+
+ - Worked with senior undergraduate CS students at UTD to extend pysat as part of their final design project. The group constructed the first incarnation of the Constellation class, intended to making working with a group of data sets easier.
+
+ - Mentored Ms. Gayatri Iyer (graduate student) during a summer project to couple satellite measurements into an assimilative modeling system Thermosphere-Ionosphere-Electrodynamics General Circulation Model (TIE-GCM) at the University Corporation for Atmospheric Research (UCAR) in Colorado using pysat. Gayatri is now working at a fintech startup as a data scientist. Ms. Iyer recently emailed me about her latest position, noting "I would like to thank you for your guidance and patience with me when I was working on your projects. I learnt from you to be resilient, to try my best to learn anything I do not understand well and to have fun while doing that. May you continue to inspire and encourage more students."
+
+Where do you host conversations about project development and governance (e.g. mailing lists, forums, etc.), and how many participants do you have?
+
+ - GitHub wiki used to store meeting information and notes.
+
+ - Slack channel.
+
+ - Fortnightly developer meetings, which are announced on the slack channel and may be attended upon request.
+
+ - Four developers regularly attend meetings.
+
+What license(s) does your project currently use? This question is required. *
+
+ - BSD 3-Clause "New" or "Revised" License.
+
+Does your project have a contributor Code of Conduct? This question is required. *
+
+ - Yes.
+
+Please provide a link to your Code of Conduct:
+
+ - https://github.com/pysat/pysat/blob/main/CODE_OF_CONDUCT.md
+
+Your Name (First & Last): This question is required. *
+
+ - Dr. Russell Stoneback
+
+Your Email: This question is required. *
+ - Intentionally left blank on web based version
+
+Questions or Comments:
+ - A formatted version of this application may be found at https://github.com/pysat/pysat/wiki/NumFocus-Application-Jan-2022.
