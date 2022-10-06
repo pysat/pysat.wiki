@@ -6,7 +6,7 @@ The pysat project is an open source software project with a goal of making scien
 
 # Governance
 
-Traditionally, project leadership has been provided by a BDFL and a Core Team off long term contributors. In general, all project decisions are made via Core Team consensus. While the BDFL may override these decisions with a veto, this has yet to happen. We view this document as a formalization of what the project has already beed doing.
+Traditionally, project leadership has been provided by a BDFL and a Core Team off long term contributors. In general, all project decisions are made via Core Team consensus. While the BDFL may override these decisions with a veto, this has yet to happen. We view this document as a formalization of what the project has already been doing.
 
 # BDFL
 
