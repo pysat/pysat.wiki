@@ -2,6 +2,8 @@
 
 [Roadmap](https://github.com/pysat/pysat/wiki/Roadmap-(Draft))
 
+[Governance](https://github.com/pysat/pysat/wiki/Governance)
+
 [Frequently Asked Questions](https://github.com/rstoneback/pysat/wiki/FAQ)
 
 [Guidelines for Data Sets](https://github.com/pysat/pysat/wiki/Guidelines-for-Data-Sets)
