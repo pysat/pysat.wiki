@@ -2,19 +2,21 @@ The longer term vision for pysat is to make the package suitable for working wit
 
 This document provides a broad and long term vision of pysat. Specific tasks associated with this roadmap may be found within the posted [Issues](https://github.com/pysat/pysat/issues) and [Projects](https://github.com/pysat/pysat/projects).
 
+An item being on the roadmap does not mean that it will necessarily happen. During the implementation or testing periods we may discover issues that limit the feature.
+
  # Generality
-pysat was initially designed for space-science data sets however pysat's feature set works well on other types of data as well. Where appropriate, space-science specific features will be generalized for a wider audience. 
+pysat's data support is currently focused on space-science data sets, however, pysat's feature set works well on other types of data as well. Where appropriate, space-science specific features will be generalized for a wider audience. 
 
 AGB: does it matter where we started?
 
-RAS: Officially, no. For fun though, 'I'm still Jenny from the block.'
+RAS: Updated
 
  ## Data Support
  The Instrument class currently supports both pandas and xarray formats, covering one and multi-dimensional data that can be loaded into memory. Even larger data sets would require that pysat integrate a data format such as Dask. To cover the needs of any potential user, an ideal solution would be for pysat to implement a clear public mechanism for users to add their own data formats. Commonalities observed after integrating dask, pandas, and xarray should provide a viable path forward for this generalization.
 
 AGB: "an ideal solution would be for pysat to implement a clear public mechanism for users to add their own data formats" <- This seems like a lot of work and hard to support.
 
-RAS: "The intent was to outline a long-term vision of work that doesn't require much in the way of continual updating"
+RAS: "This is a long term vision document, and as noted it is an ideal. Like pandas, I've added a note that just because it is here doesn't mean users should hold their breath in anticipation"
 
  ## Multiple Data Sources
  The Instrument class is designed to work on a single data source at a time. For multiple data sources pysat is developing a Constellation class that operates on multiple Instrument objects and will include methods designed to assist in merging multiple data sets together. The Constellation class will feature compatibility with the simpler Instrument object when possible. However, given the additional complexity when working with multiple sources this may not always be possible. Long term, we intend on providing functionality that can merge a Constellation into a 'live' Instrument object for greatest compatibility.
@@ -24,37 +26,37 @@ The minimal barriers to entry in open source software allows for a large variety
 
 AGB: This just describes what happens when you have community buy-in for a package.  How is this describing where we're going?
 
-RAS: The plan above doesn't actually require buy-in for pysat to integrate a suite of tools into a larger functional package. Being able to use pysat as a tool to address one of the fundamental issues in open source development is a valuable feature.
+RAS: The plan above doesn't actually require buy-in for pysat to integrate a suite of tools into a larger functional package. It reflects pysat's design and technical capabilities. Being able to use pysat as a tool to address one of the fundamental issues in open source development is a valuable feature.
 
  ## File Support
-pysat currently supports DOING WHAT TO both data and metadata as well as the ability to create netCDF4 files, via underlying packages, to satisfy the formatting requirements for NASA satellite missions. This support needs to be equalized across all underlying data formats, and support for customized user files needs to be maintained. To ensure the widest compatibility with the world's data sources pysat's filename parser should be upgraded for additional generality (SPECIFY WHAT IS MISSING). 
+pysat currently supports tracking both data and metadata, as well as the ability to create netCDF4 files, and is capable of maintaining compliance with the SPDF/ISTP formatting requirements for NASA satellite missions. Support for creating different types of files, as well as a variety of file standards, needs to be enhanced to support a broader array of research areas.  
 
 AGB: "the formatting requirements for NASA satellite missions" <- does this have a name?
 AGB: "equalized across all underlying data formats" <- ?
 
-RAS: array is a hanger on in terms of writing files. Your current pull is addressing this type of thing.
+RAS: Updated
 
  ## Data Iteration
- pysat currently features orbit iteration, a feature that transparently provides complete orbits (across day/file breaks) calculated in real time. A variety of orbit types are supported, each of which maps to a method looking for a particular signal in the data to trigger upon. Improving access to this area enables generalized real-time data pagination based upon custom user supplied conditions. Ensuring good performance under a variety of conditions requires upgrading and generalizing pysat's data cacheing.
+ pysat currently features orbit iteration, a feature that transparently provides complete orbits (across day/file breaks) calculated in real time. A variety of orbit types are supported, each of which maps to a method looking for a particular signal in the data to trigger upon. However, the current variety of orbit types is insufficient to address community needs. The underlying class is capable of iterating over a wider variety conditions though this type of functionality is not currently available to users. Improving access to this area enables generalized real-time data pagination based upon custom user supplied conditions. Ensuring good performance under a variety of conditions requires upgrading and generalizing pysat's data cacheing as well as the orbit iteration interface.
 
 AGB: Should non-orbit data iteration possibilities be considered here?  What would that look like?
 
 RAS: I'm not exactly sure. Any discrete event. This is a forward looking generalization of pysat and I was thinking of non-space science data sets. 
 ***
 
+ ## Performance
+ While it is critical for scientific outputs to be correct, results that are equally correct but calculated quicker make it easier for scientists to fully explore a data set. A benchmarking solution will be implemented and used to identify areas with slow performance that could potentially be improved upon. 
+
+ ## Testing
+Unit tests confirming pysat behaves as expected is fundamental to the scientific goals of the project. While unit test coverage is high,  a general review of all the unit tests needs to be performed. In particular, unit tests written early in the project need to be brought up to project standards. The test suite needs additional organization as many files are too long. Further, tests need to be expanded to ensure that more combinations of features are engaged at once to ensure interoperability. 
+
  # User Experience
 Providing a consistent, versatile, and easy to use interface is a core feature for pysat. The user experience encompasses all interactions with the package, from the code itself, to the unit tests that help ensure robustness, as well as the available documentation.
 
 AGB: This scope seems too big.  At a minimum, I wouldn't include unit tests here.  I also think performance should be separate.
 
- ## Performance
- While it is critical for scientific outputs to be correct, results that are equally correct but calculated quicker make it easier for scientists to fully explore a data set. A benchmarking solution will be implemented and used to identify areas with slow performance that could potentially be improved upon. 
-
  ## Documentation
 Robust, accurate, consistent, comprehensive, and easy to understand documentation is essential for any project presented to the community to build upon. While great strides were made with the release of pysat v3.0, additional review and expansion of examples and discussion would be helpful to users. 
-
- ## Testing
-Unit tests confirming pysat behaves as expected is fundamental to the scientific goals of the project. While unit test coverage is high,  a general review of all the unit tests needs to be performed. In particular, unit tests written early in the project need to be brought up to project standards. The test suite needs additional organization as many files are too long. Further, tests need to be expanded to ensure that more combinations of features are engaged at once to ensure interoperability. 
 
  ## pysatPenumbra Modules
 The development of analysis packages built on pysat has historically revealed areas for improvement. Active engagement with these publicly developed packages helps ensure pysat's solutions are practical and responsive to community requirements. 
