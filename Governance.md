@@ -1,4 +1,4 @@
-This is the pysat governance document. (DRAFT AND INCOMPLETE)
+This is the pysat governance document. This document borrows heavily from the pandas governance document. (DRAFT)
 
 # The Project
 
@@ -11,4 +11,18 @@ Traditionally, project leadership has been provided by a BDFL and a Core Team of
 # BDFL
 
 The project will have a BDFL (Benevolent Dictator for Life), who is currently Dr. Russell Stoneback. The BDFL has the authority to make all final decisions for the project. As pysat is a community-oriented project, in practice the BDFL will defer that authority to the consensus of the core team. As an open source project, poor decisions by the BDFL could result in the wider community forking the pysat project, an event that 
+
+# Core Team
+
+ Core team membership requires a record of contributions of sufficient quality sustained over at least one year.
+
+# NumFOCUS Subcommittee
+
+One focused subcommittee will be maintained to manage interactions with NumFOCUS in the event pysat becomes a fiscally sponsored project. 
+ - The NumFOCUS committee is comprised of at least three people to ensure that project funding is spent in a manner consistent with any restrictions applied by the funding source.
+ - The subcommittee shall NOT make decisions about the direction, scope, or technical direction of the project.
+ 
+# Institutional Partners and Funding
+
+ No outside institution, individual, or legal entity has the ability to control, usurp, or influence the project other than through participation as a Core team member or as a code contributor.
 
