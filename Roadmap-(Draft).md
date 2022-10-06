@@ -16,7 +16,7 @@ RAS: Updated
 
 AGB: "an ideal solution would be for pysat to implement a clear public mechanism for users to add their own data formats" <- This seems like a lot of work and hard to support.
 
-RAS: "This is a long term vision document, and as noted it is an ideal. Like pandas, I've added a note that just because it is here doesn't mean users should hold their breath in anticipation"
+RAS: "This is a long term vision document, and as noted it is an ideal. We will use the exact same interface for pandas, xarray, and the like."
 
  ## Multiple Data Sources
  The Instrument class is designed to work on a single data source at a time. For multiple data sources pysat is developing a Constellation class that operates on multiple Instrument objects and will include methods designed to assist in merging multiple data sets together. The Constellation class will feature compatibility with the simpler Instrument object when possible. However, given the additional complexity when working with multiple sources this may not always be possible. Long term, we intend on providing functionality that can merge a Constellation into a 'live' Instrument object for greatest compatibility.
@@ -29,7 +29,7 @@ AGB: This just describes what happens when you have community buy-in for a packa
 RAS: The plan above doesn't actually require buy-in for pysat to integrate a suite of tools into a larger functional package. It reflects pysat's design and technical capabilities. Being able to use pysat as a tool to address one of the fundamental issues in open source development is a valuable feature.
 
  ## File Support
-pysat currently supports tracking both data and metadata, as well as the ability to create netCDF4 files, and is capable of maintaining compliance with the SPDF/ISTP formatting requirements for NASA satellite missions. Support for creating different types of files, as well as a variety of file standards, needs to be enhanced to support a broader array of research areas.  
+pysat currently supports tracking both data and metadata, as well as the ability to create netCDF4 files, and is capable of maintaining compliance with NASA's Space Physics Data Facility (SPDF/ISTP) formatting requirements for NASA satellite missions. Support for creating different types of files, as well as a variety of file standards, needs to be enhanced to support a broader array of research areas.  
 
 AGB: "the formatting requirements for NASA satellite missions" <- does this have a name?
 AGB: "equalized across all underlying data formats" <- ?
@@ -51,9 +51,10 @@ RAS: I'm not exactly sure. Any discrete event. This is a forward looking general
 Unit tests confirming pysat behaves as expected is fundamental to the scientific goals of the project. While unit test coverage is high,  a general review of all the unit tests needs to be performed. In particular, unit tests written early in the project need to be brought up to project standards. The test suite needs additional organization as many files are too long. Further, tests need to be expanded to ensure that more combinations of features are engaged at once to ensure interoperability. 
 
  # User Experience
-Providing a consistent, versatile, and easy to use interface is a core feature for pysat. The user experience encompasses all interactions with the package, from the code itself, to the unit tests that help ensure robustness, as well as the available documentation.
+Providing a consistent, versatile, and easy to use interface is a core feature for pysat. 
 
 AGB: This scope seems too big.  At a minimum, I wouldn't include unit tests here.  I also think performance should be separate.
+Updated.
 
  ## Documentation
 Robust, accurate, consistent, comprehensive, and easy to understand documentation is essential for any project presented to the community to build upon. While great strides were made with the release of pysat v3.0, additional review and expansion of examples and discussion would be helpful to users. 
