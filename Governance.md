@@ -2,7 +2,7 @@ This is the pysat governance document. (DRAFT AND INCOMPLETE)
 
 # The Project
 
-The pysat project is an open source software project with a goal of making scientific data analysis easier and more robust, across the whole life cycle, from data downloading through final analysis.
+The pysat project is an open source software project with a goal of making scientific data analysis easier and more robust, across the whole life cycle, from data download through final analysis.
 
 # Governance
 
