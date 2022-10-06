@@ -14,7 +14,7 @@ The project will have a BDFL (Benevolent Dictator for Life), who is currently Dr
 
 # Core Team
 
- Core team membership requires a record of contributions of sufficient quality sustained over at least one year.
+ Core team membership requires a record of contributions of sufficient quality sustained over at least one year. Admittance into the core team requires a majority vote from existing core team members.
 
 # NumFOCUS Subcommittee
 
