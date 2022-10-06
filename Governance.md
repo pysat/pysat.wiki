@@ -10,7 +10,7 @@ Traditionally, project leadership has been provided by a BDFL and a Core Team of
 
 # BDFL
 
-The project will have a BDFL (Benevolent Dictator for Life), who is currently Dr. Russell Stoneback. The BDFL has the authority to make all final decisions for the project. As pysat is a community-oriented project, in practice the BDFL will defer that authority to the consensus of the core team. As an open source project, poor decisions by the BDFL could result in the wider community forking the pysat project, an event that 
+The project will have a BDFL (Benevolent Dictator for Life), who is currently Dr. Russell Stoneback. The BDFL has the authority to make all final decisions for the project. As pysat is a community-oriented project, in practice the BDFL will defer that authority to the consensus of the core team. As an open source project, poor decisions by the BDFL could result in the wider community forking the pysat project. A pysat fork would split the user base and is not in line with Dr. Stoneback's goals of creating a community wide resource to make scientific data analysis more robust and more accessible.
 
 # Core Team
 
