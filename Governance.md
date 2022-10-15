@@ -1,4 +1,4 @@
-This is the pysat governance document. This document borrows heavily from the pandas governance document. (DRAFT)
+This is the pysat governance document. This document borrows heavily from the pandas governance document.
 
 # The Project
 
