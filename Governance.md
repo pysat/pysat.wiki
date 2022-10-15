@@ -28,3 +28,5 @@ One focused subcommittee will be maintained to manage interactions with NumFOCUS
 
  No outside institution, individual, or legal entity has the ability to control, usurp, or influence the project other than through participation as a Core team member or as a code contributor.
 
+$ Changing the Governance
+Changes to the governance are submitted as pull requests. After a period of comment and review, a core team member can propose that the changes are ratified. A supermajority of 80% of the core team must approve the changes for the proposed changes to go into effect.
