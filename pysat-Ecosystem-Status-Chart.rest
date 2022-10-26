@@ -30,7 +30,7 @@ pysat
          :target: https://coveralls.io/github/pysat/pysat?branch=main
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=main
          :target: http://pysat.readthedocs.io/en/main/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v3.0.4/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v3.0.5/main
    * - develop
      - .. image:: https://github.com/pysat/pysat/actions/workflows/main.yml/badge.svg?branch=develop
          :target: https://github.com/pysat/pysat/actions/workflows/main.yml
@@ -38,7 +38,7 @@ pysat
          :target: https://coveralls.io/github/pysat/pysat?branch=develop
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=develop
          :target: http://pysat.readthedocs.io/en/develop/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v3.0.4/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v3.0.5/develop
    * - develop-2
      - .. image:: https://travis-ci.com/pysat/pysat.svg?branch=develop-2
          :target: https://travis-ci.com/pysat/pysat
