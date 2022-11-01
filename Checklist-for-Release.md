@@ -9,7 +9,7 @@ The following tasks need to be performed before transitioning code in the develo
 5. From the RC branch, create a distribution using `python setup.py sdist`
 6. Upload the test distribution to the testPyPi server
 7. Send an email to developers or projects that rely on pysat and encourage them to run their unit tests with the RC branch
-8. Perform integration tests with downstream packages, as available.  These can be run locally, or through github actions (see instructions below).
+8. Perform integration tests with downstream packages, as available.  These can be run locally, or through GitHub Actions ([see instructions below](https://github.com/pysat/pysat/wiki/Checklist-for-Release#testing-downstream-packages)).
 9. Create a wiki page with the release text (name, summary of changes, changelog, etc.) and ensure items are consistent with Zenodo information. Include information that will also be used for community announcements (project location, pypi release status).
 10. A Release Candidate may not be merged into main branch and released until all principal developers agree
 11. Once merged:
