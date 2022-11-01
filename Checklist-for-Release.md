@@ -1,3 +1,5 @@
+# Checklist for Release
+
 The following tasks need to be performed before transitioning code in the develop towards public release.
 
 1. Create a Release Candidate (RC) branch from develop
@@ -33,4 +35,5 @@ For RC Pull Request, replace `- [ ] Make sure you are merging into the ``develop
 - [ ] After approval, confirm all changes from the RC pull are listed in the wiki release text.
 ```
 
+# Testing downstream packages
 To test with downstream packages, go directly to the github actions page of the desired project.  If tests are available online, you will see a "Test with pysat ecosystem RCs" option under the list of actions on the left.  Click on this, then look for the "Run workflow" button on the right hand side near the top of the "workflow run" list.  Note that this option will only be available once the ecosystem workflow has been fully merged into the `main` branch.
