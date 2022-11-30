@@ -1,6 +1,6 @@
 [Ecosystem Status Chart](https://github.com/pysat/pysat/wiki/Pysat-Ecosystem-Status-Chart)
 
-[Roadmap](https://github.com/pysat/pysat/wiki/Roadmap-(Draft))
+[Roadmap](https://github.com/pysat/pysat/wiki/Roadmap)
 
 [Governance](https://github.com/pysat/pysat/wiki/Governance)
 
