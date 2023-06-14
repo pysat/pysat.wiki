@@ -107,7 +107,7 @@ pysatMadrigal (pre-release)
          :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=main
      - .. image:: https://readthedocs.org/projects/pysatmadrigal/badge/?version=main
          :target: http://pysatmadrigal.readthedocs.io/en/main/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/v0.0.4/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/v0.1.0/main
    * - develop
      - .. image:: https://github.com/pysat/pysatMadrigal/actions/workflows/main.yml/badge.svg?branch=develop
          :target: https://github.com/pysat/pysatMadrigal/actions/workflows/main.yml
@@ -115,7 +115,7 @@ pysatMadrigal (pre-release)
          :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatmadrigal/badge/?version=develop
          :target: http://pysatmadrigal.readthedocs.io/en/develop/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/v0.0.4/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/v0.1.0/develop
 
 pysatNASA (pre-release)
 ---------------------------
