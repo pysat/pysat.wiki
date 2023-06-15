@@ -6,20 +6,22 @@ The following tasks need to be performed before transitioning code in the develo
 2. Update the version number
 3. Verify and update Zenodo information in `.zenodo.json`: https://jsonlint.com/
 4. Ensure that all tests are run: unit tests and doctests
-5. From the RC branch, create a distribution using `python setup.py sdist`
-6. Upload the test distribution to the testPyPi server
-7. Send an email to developers or projects that rely on pysat and encourage them to run their unit tests with the RC branch
-8. Perform integration tests with downstream packages, as available.  These can be run locally, or through GitHub Actions ([see instructions below](https://github.com/pysat/pysat/wiki/Checklist-for-Release#testing-downstream-packages)).
-9. Create a wiki page with the release text (name, summary of changes, changelog, etc.) and ensure items are consistent with Zenodo information. Include information that will also be used for community announcements (project location, pypi release status).
-10. A Release Candidate may not be merged into main branch and released until all principal developers agree
-11. Once merged:
+5. Add an RC number to your local branch (e.g., version = "X.X.Xrc0")
+6. From the RC branch, create a distribution using `python -m build --sdist`
+7. Check the build using `twine check dist/PACKAGENAME-X.X.Xrc0.tar.gz`
+8. Upload the test distribution to the testPyPi server (e.g., `twine upload --repository testpypi dist/PACKAGENAME-X.X.Xrc0.tar.gz`)
+9. Send an email to developers or projects that rely on pysat and encourage them to run their unit tests with the RC branch
+10. Perform integration tests with downstream packages, as available.  These can be run locally, or through GitHub Actions ([see instructions below](https://github.com/pysat/pysat/wiki/Checklist-for-Release#testing-downstream-packages)).
+11. Create a wiki page with the release text (name, summary of changes, changelog, etc.) and ensure items are consistent with Zenodo information. Include information that will also be used for community announcements (project location, pypi release status).
+12. A Release Candidate may not be merged into main branch and released until all principal developers agree
+13. Once merged:
     * Verify that ReadTheDocs documentation has the most recent updates and is appropriate
     * Verify that the Zenodo DOI is correct and all labels are appropriate
     * From `main`, remove your current `dist` directory (if present) and create a distribution using `python setup.py sdist`
     * Upload the distribution to PyPi using twine: `python -m twine upload dist/*`
     * Create a GitHub release using the name `vX.X.X` where X.X.X is the version number and the describtion is the text from task (8)
-12. Merge `main` back into `develop`
-13. Email developers that a release has been created and updated
+14. Merge `main` back into `develop`
+15. Email developers that a release has been created and updated
 
 For RC Pull Request, replace `- [ ] Make sure you are merging into the ``develop`` (not ``main``) branch` in PR checklist with:
 
@@ -34,6 +36,7 @@ For RC Pull Request, replace `- [ ] Make sure you are merging into the ``develop
 - [ ] Create a wiki page with the release text (put link here)
 - [ ] After approval, confirm all changes from the RC pull are listed in the wiki release text.
 ```
+
 
 # Testing downstream packages
 To test with downstream packages, go directly to the github actions page of the desired project.  If tests are available online, you will see a "Test with pysat ecosystem RCs" option under the list of actions on the left.  Click on this, then look for the "Run workflow" button on the right hand side near the top of the "workflow run" list.  Note that this option will only be available once the ecosystem workflow has been fully merged into the `main` branch.
