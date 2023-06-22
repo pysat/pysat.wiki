@@ -30,7 +30,7 @@ pysat
          :target: https://coveralls.io/github/pysat/pysat?branch=main
      - .. image:: https://readthedocs.org/projects/pysat/badge/?version=main
          :target: http://pysat.readthedocs.io/en/main/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/v3.0.6/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysat/latest/main
    * - develop
      - .. image:: https://github.com/pysat/pysat/actions/workflows/main.yml/badge.svg?branch=develop
          :target: https://github.com/pysat/pysat/actions/workflows/main.yml
@@ -74,13 +74,13 @@ pysatCDAAC (pre-release)
          :target: https://github.com/pysat/pysatCDAAC/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatCDAAC/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatCDAAC?branch=main
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/v0.0.3/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/latest/main
    * - develop
      - .. image:: https://github.com/pysat/pysatCDAAC/actions/workflows/main.yml/badge.svg?branch=develop
          :target: https://github.com/pysat/pysatCDAAC/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatCDAAC/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatCDAAC?branch=develop
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/v0.0.3/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/latest/develop
 
 pysatMadrigal (pre-release)
 ---------------------------
@@ -107,7 +107,7 @@ pysatMadrigal (pre-release)
          :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=main
      - .. image:: https://readthedocs.org/projects/pysatmadrigal/badge/?version=main
          :target: http://pysatmadrigal.readthedocs.io/en/main/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/v0.1.0/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/latest/main
    * - develop
      - .. image:: https://github.com/pysat/pysatMadrigal/actions/workflows/main.yml/badge.svg?branch=develop
          :target: https://github.com/pysat/pysatMadrigal/actions/workflows/main.yml
@@ -115,7 +115,7 @@ pysatMadrigal (pre-release)
          :target: https://coveralls.io/github/pysat/pysatMadrigal?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatmadrigal/badge/?version=develop
          :target: http://pysatmadrigal.readthedocs.io/en/develop/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/v0.1.0/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/latest/develop
 
 pysatNASA (pre-release)
 ---------------------------
@@ -139,13 +139,13 @@ pysatNASA (pre-release)
          :target: https://github.com/pysat/pysatNASA/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatNASA/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatNASA?branch=main
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatnasa/v0.0.4/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatnasa/latest/main
    * - develop
      - .. image:: https://github.com/pysat/pysatNASA/actions/workflows/main.yml/badge.svg?branch=develop
          :target: https://github.com/pysat/pysatNASA/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatNASA/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatNASA?branch=develop
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatnasa/v0.0.4/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatnasa/latest/develop
 
 pysatSpaceWeather (pre-release)
 -------------------------------
@@ -169,13 +169,13 @@ pysatSpaceWeather (pre-release)
          :target: https://github.com/pysat/pysatSpaceWeather/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatSpaceWeather/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatSpaceWeather?branch=main
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatspaceweather/v0.0.9/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatspaceweather/latest/main
    * - develop
      - .. image:: https://github.com/pysat/pysatSpaceWeather/actions/workflows/main.yml/badge.svg?branch=develop
          :target: https://github.com/pysat/pysatSpaceWeather/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatSpaceWeather/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatSpaceWeather?branch=develop
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatspaceweather/v0.0.9/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatspaceweather/latest/develop
 
 
 
@@ -247,7 +247,7 @@ pysatMissions (pre-release)
          :target: https://coveralls.io/github/pysat/pysatMissions?branch=main
      - .. image:: https://readthedocs.org/projects/pysatmissions/badge/?version=main
          :target: http://pysatmissions.readthedocs.io/en/main/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/v0.3.3/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/latest/main
    * - develop
      - .. image:: https://github.com/pysat/pysatMissions/actions/workflows/main.yml/badge.svg?branch=develop
          :target: https://github.com/pysat/pysatMissions/actions/workflows/main.yml
@@ -255,7 +255,7 @@ pysatMissions (pre-release)
          :target: https://coveralls.io/github/pysat/pysatMissions?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatmissions/badge/?version=develop
          :target: http://pysatmissions.readthedocs.io/en/develop/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/v0.3.3/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/latest/develop
 
 pysatModels (pre-release)
 -------------------------
@@ -282,7 +282,7 @@ pysatModels (pre-release)
          :target: https://coveralls.io/github/pysat/pysatModels?branch=main
      - .. image:: https://readthedocs.org/projects/pysatmodels/badge/?version=main
          :target: http://pysatmodels.readthedocs.io/en/main/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatModels/v0.1.0/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatModels/latest/main
    * - develop
      - .. image:: https://github.com/pysat/pysatModels/actions/workflows/main.yml/badge.svg?branch=develop
          :target: https://github.com/pysat/pysatModels/actions/workflows/main.yml
@@ -290,7 +290,7 @@ pysatModels (pre-release)
          :target: https://coveralls.io/github/pysat/pysatModels?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatmodels/badge/?version=develop
          :target: http://pysatmodels.readthedocs.io/en/develop/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatModels/v0.1.0/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatModels/latest/main
 
 pysatSeasons (pre-release)
 ------------
@@ -317,7 +317,7 @@ pysatSeasons (pre-release)
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=main
      - .. image:: https://readthedocs.org/projects/pysatseasons/badge/?version=main
          :target: http://pysatseasons.readthedocs.io/en/main/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.2.0/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/latest/main
    * - develop
      - .. image:: https://github.com/pysat/pysatSeasons/actions/workflows/main.yml/badge.svg?branch=develop
          :target: https://github.com/pysat/pysatSeasons/actions/workflows/main.yml
@@ -325,7 +325,7 @@ pysatSeasons (pre-release)
          :target: https://coveralls.io/github/pysat/pysatSeasons?branch=develop
      - .. image:: https://readthedocs.org/projects/pysatseasons/badge/?version=develop
          :target: http://pysatseasons.readthedocs.io/en/develop/
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/v0.2.0/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatSeasons/latest/develop
 
 
 
@@ -354,13 +354,13 @@ pysatIncubator (pre-release)
          :target: https://travis-ci.com/pysat/pysatIncubator
      - .. image:: https://coveralls.io/repos/github/pysat/pysatIncubator/badge.svg?branch=main
          :target: https://coveralls.io/github/pysat/pysatIncubator?branch=main
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatincubator/v0.0.1/main
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatincubator/latest/main
    * - develop
      - .. image:: https://github.com/pysat/pysatIncubator/actions/workflows/main.yml/badge.svg?branch=develop
          :target: https://github.com/pysat/pysatIncubator/actions/workflows/main.yml
      - .. image:: https://coveralls.io/repos/github/pysat/pysatIncubator/badge.svg?branch=develop
          :target: https://coveralls.io/github/pysat/pysatIncubator?branch=develop
-     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatincubator/v0.0.1/develop
+     - .. image:: https://img.shields.io/github/commits-since/pysat/pysatincubator/latest/develop
 
 
 pysatKamodo (pre-release)
