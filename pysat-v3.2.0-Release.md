@@ -4,7 +4,7 @@ Version: v3.2.0
 
 Name: v3.2.0
 
-The Python Satellite Data Analysis Toolkit (pysat) v3.2.0 adds multiple new features for data support, including custom dataset concatenation and improved metadata support.
+The Python Satellite Data Analysis Toolkit (pysat) v3.2.0 adds multiple new features for data support, including custom data set concatenation and improved metadata support.
 
 [3.2.0] - 2023-12-20
 --------------------
