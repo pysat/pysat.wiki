@@ -19,8 +19,8 @@ The following tasks need to be performed before transitioning code in the develo
     * Verify that the Zenodo DOI is correct and all labels are appropriate
     * From `main`, remove your current `dist` directory (if present) and create a distribution using `python setup.py sdist`
     * Upload the distribution to PyPi using twine: `python -m twine upload dist/*`
-    * Create a GitHub release using the name `vX.X.X` where X.X.X is the version number and the describtion is the text from task (8)
-14. Merge `main` back into `develop`
+    * Create a GitHub release using the name `vX.X.X` where X.X.X is the version number and the description is the text from task (8)
+14. Merge the release candidate branch (not `main`) back into `develop`
 15. Email developers that a release has been created and updated
 
 For RC Pull Request, replace `- [ ] Make sure you are merging into the ``develop`` (not ``main``) branch` in PR checklist with:
