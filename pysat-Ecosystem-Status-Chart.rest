@@ -44,7 +44,7 @@ pysat
 Instrument Libraries
 ====================
 
-pysatCDAAC (pre-release)
+pysatCDAAC (alpha)
 ---------------------------
 .. image:: https://img.shields.io/pypi/v/pysatCDAAC.svg?style=for-the-badge
     :alt: PyPI Package latest release
@@ -74,7 +74,7 @@ pysatCDAAC (pre-release)
          :target: https://coveralls.io/github/pysat/pysatCDAAC?branch=develop
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatcdaac/latest/develop
 
-pysatMadrigal (pre-release)
+pysatMadrigal (beta)
 ---------------------------
 .. image:: https://img.shields.io/pypi/v/pysatMadrigal.svg?style=for-the-badge
     :alt: PyPI Package latest release
@@ -109,7 +109,7 @@ pysatMadrigal (pre-release)
          :target: http://pysatmadrigal.readthedocs.io/en/develop/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/latest/develop
 
-pysatNASA (pre-release)
+pysatNASA (beta)
 ---------------------------
 .. image:: https://img.shields.io/pypi/v/pysatNASA.svg?style=for-the-badge
     :alt: PyPI Package latest release
@@ -139,7 +139,7 @@ pysatNASA (pre-release)
          :target: https://coveralls.io/github/pysat/pysatNASA?branch=develop
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatnasa/latest/develop
 
-pysatSpaceWeather (pre-release)
+pysatSpaceWeather (beta)
 -------------------------------
 .. image:: https://img.shields.io/pypi/v/pysatSpaceWeather.svg?style=for-the-badge
     :alt: PyPI Package latest release
@@ -211,7 +211,7 @@ pysatCDF
 Analysis Codes
 ==============
 
-pysatMissions (pre-release)
+pysatMissions (alpha)
 -------------
 .. image:: https://img.shields.io/pypi/v/pysatMissions.svg?style=for-the-badge
     :alt: PyPI Package latest release
