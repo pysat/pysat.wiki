@@ -109,7 +109,7 @@ pysatMadrigal (beta)
          :target: http://pysatmadrigal.readthedocs.io/en/develop/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatmadrigal/latest/develop
 
-pysatNASA (beta)
+pysatNASA (alpha)
 ---------------------------
 .. image:: https://img.shields.io/pypi/v/pysatNASA.svg?style=for-the-badge
     :alt: PyPI Package latest release
