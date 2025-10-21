@@ -211,7 +211,7 @@ pysatCDF
 Analysis Codes
 ==============
 
-pysatMissions (alpha)
+pysatMissions (beta)
 -------------
 .. image:: https://img.shields.io/pypi/v/pysatMissions.svg?style=for-the-badge
     :alt: PyPI Package latest release
@@ -249,7 +249,7 @@ pysatMissions (alpha)
          :target: http://pysatmissions.readthedocs.io/en/develop/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatMissions/latest/develop
 
-pysatModels (pre-release)
+pysatModels (alpha)
 -------------------------
 .. image:: https://img.shields.io/pypi/v/pysatModels.svg?style=for-the-badge
     :alt: PyPI Package latest release
@@ -284,7 +284,7 @@ pysatModels (pre-release)
          :target: http://pysatmodels.readthedocs.io/en/develop/
      - .. image:: https://img.shields.io/github/commits-since/pysat/pysatModels/latest/main
 
-pysatSeasons (pre-release)
+pysatSeasons (beta)
 ------------
 .. image:: https://img.shields.io/pypi/v/pysatSeasons.svg?style=for-the-badge
     :alt: PyPI Package latest release
