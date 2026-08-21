@@ -24,6 +24,8 @@ Text for each release
 
 [pysat v3.0.6](https://github.com/pysat/pysat/wiki/v3.0.6-Release-Text)
 
+[pysat v3.2.3](https://github.com/pysat/pysat/wiki/v3.2.3-Release-Text)
+
 
 
 
